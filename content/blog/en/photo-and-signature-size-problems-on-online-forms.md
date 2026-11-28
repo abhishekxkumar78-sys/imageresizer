@@ -10,13 +10,13 @@ metaDescription: "Fix rejected form photos and signatures: oversized cropped PNG
 readingTime: "6"
 ---
 
-When an online form rejects a photo or handwritten signature, the failure almost always traces back to five technical mismatches: file size exceeding a strict KB cap (or falling below a minimum threshold), cropping creating a bloated PNG file, choosing PNG or WebP instead of JPG, confusing 1,024-byte KB units, or entering wrong pixel Width and Height bounds. You can resolve every one of these issues locally in your browser using our [Image Resizer](https://www.freeeimageresizer.com/) without uploading personal documents to external servers.
+When an online form rejects a photo or handwritten signature, the failure almost always traces back to five technical mismatches: file size exceeding a strict KB cap (or falling below a minimum threshold), cropping creating a bloated PNG file, choosing PNG or WebP instead of JPG, different ways kilobytes are counted (Windows file properties and this tool count 1 KB as 1,024 bytes while some portals use 1,000 bytes), or entering wrong pixel Width and Height bounds. You can resolve every one of these issues locally in your browser using our [Image Resizer](https://www.freeeimageresizer.com/) without uploading personal documents to external servers.
 
 Submitting portraits and signatures to application portals, scholarships, and registration forms often turns frustrating when vague messages simply read "Invalid file" or "Size out of range." Understanding how portal validators inspect bytes, dimensions, and formats turns repeated trial and error into a predictable process.
 
 ## Problem 1: File weighs slightly too much (or fails a minimum size check)
 
-Many portal validators check exact byte counts rather than rounded kilobytes shown briefly in mobile galleries. Remember that operating systems like Windows file properties define 1 KB as 1,024 bytes, not 1,000 bytes, so a 20 KB limit equals 20,480 bytes and a 50 KB limit equals 51,200 bytes.
+Windows file properties count 1 KB as 1,024 bytes and this tool does the same, so a 20 KB target means 20,480 bytes and a 50 KB target means 51,200 bytes if the portal counts 1 KB as 1,024 bytes. A portal may count 1 KB differently (some use 1,000 bytes), so keep a safety margin and check the limit in your form's notice rather than relying on rounded mobile gallery figures.
 
 In our own tests starting from a 4000×3000 pixel JPG camera photo weighing 1,453,802 bytes:
 
@@ -26,11 +26,11 @@ In our own tests starting from a 4000×3000 pixel JPG camera photo weighing 1,45
 - Targeting 100 KB in JPG produced 100,609 bytes
 - Targeting 200 KB in JPG produced 204,074 bytes
 
-Because the compressor searches discrete JPG quality levels and pixel scaling steps instead of truncating bytes artificially, outputs across our JPG and WebP tests landed anywhere from 12% below to 6.8% above the typed target. Notice that 52,862 bytes exceeds a strict 51,200 byte cap even though we entered 50 KB, and 31,001 bytes sits slightly above 30 KB (30,720 bytes).
+Because the compressor searches discrete JPG quality levels and pixel scaling steps instead of truncating bytes artificially, outputs across our JPG and WebP tests landed anywhere from 12% below to 6.8% above the typed target. Notice that 52,862 bytes exceeds 51,200 bytes (50 KB if the portal counts 1 KB as 1,024 bytes) even though we entered 50 KB, and 31,001 bytes sits slightly above 30,720 bytes (30 KB if the portal counts 1 KB as 1,024 bytes).
 
 Fix for slightly oversized files: Enter a slightly lower margin in Target file size (optional). Type 18 or 19 for a strict 20 KB form, 45 for a strict 50 KB limit, or 90 for a tight 100 KB upload, select KB, and click Process Image. You can see specific advice for each tier in our guides to [reduce an image to 20 KB](https://www.freeeimageresizer.com/blog/reduce-image-size-to-20-kb), [reduce image size to 50 KB](https://www.freeeimageresizer.com/blog/reduce-image-size-to-50-kb), and [how to resize an image to 100 KB](https://www.freeeimageresizer.com/blog/how-to-resize-image-to-100-kb).
 
-Fix for files below a minimum limit: Some portals demand at least 10 KB or 20 KB so signatures are not unreadable. A small file cannot be inflated into a larger clean photo using Target file size (optional). In our test on an already compact screenshot measuring 242,571 bytes, setting targets of 500 KB and 1 MB left the file unchanged at 242,571 bytes. If a tight crop produced too few kilobytes, re-shoot your portrait or signature closer up in sharp daylight rather than compressing an already tiny screenshot.
+Fix for files below a minimum limit: Some portals demand at least 10 KB or 20 KB so signatures are not unreadable. A small file cannot be inflated into a larger clean photo using Target file size (optional). In our test a small PNG screenshot of 163,499 bytes, saved as JPG with a 500 KB target and again with a 1 MB target, came out at 242,571 bytes both times: the tool does not pad a small image up to a bigger target. If a tight crop produced too few kilobytes, re-shoot your portrait or signature closer up in sharp daylight rather than compressing an already tiny screenshot.
 
 ## Problem 2: Cropping made the file dramatically larger instead of smaller
 
@@ -89,11 +89,11 @@ Our Crop Image utility saves cropped-image.png as a lossless PNG so your framing
 
 ### Why didn't Target file size enlarge my small screenshot up to 500 KB or 1 MB?
 
-Resizing compresses big files downward but never invents extra data to inflate a small file. When we ran an already small 242,571 byte screenshot with targets of 500 KB and 1 MB, it stayed at 242,571 bytes. If a portal demands a larger minimum size, capture a fresh higher-resolution photo or scan with lighter cropping margins.
+Resizing compresses big files downward, but the tool does not pad a small image up to a bigger target. As shown in our PNG screenshot test in the section above, converting a lightweight PNG to JPG at a 500 KB target and again at a 1 MB target produced the exact same JPG output weight both times without adding extra data. If a portal demands a larger minimum size, capture a fresh higher-resolution photo or scan with lighter cropping margins.
 
 ### Why did my 20 KB or 50 KB file still fail the portal's limit?
 
-Because 1 KB equals 1,024 bytes and our compressor checks discrete quality and scaling steps, outputs ranged from 12% below to 6.8% above the target across JPG and WebP tests (for instance 52,862 bytes at a 50 KB target, or 20,576 bytes in WebP at 20 KB). Type a lower number like 18, 45, or 90 in Target file size (optional) and check exact file properties before uploading.
+Windows file properties count 1 KB as 1,024 bytes and this tool does the same, so a 20 KB target means 20,480 bytes and a 50 KB target means 51,200 bytes if the portal counts 1 KB as 1,024 bytes; a portal may count 1 KB differently (some use 1,000 bytes). Because our compressor checks discrete quality and scaling steps, outputs ranged from 12% below to 6.8% above the target across JPG and WebP tests (for instance 52,862 bytes at a 50 KB target, or 20,576 bytes in WebP at 20 KB). Keep a safety margin by entering a slightly lower target such as 18 or 19 for 20 KB, 45 for 50 KB, or 90 for 100 KB, and check the limit in your form's notice alongside file properties before uploading.
 
 ### Does this website upload my photo or signature to a server?
 

@@ -10,13 +10,13 @@ metaDescription: "Atasi gagal unggah foto dan tanda tangan di formulir: PNG memb
 readingTime: "6"
 ---
 
-Saat formulir daring menolak foto atau pindaian tanda tangan Anda, penyebabnya hampir selalu bermuara pada lima masalah teknis nyata: ukuran berkas sedikit melampaui batas KB atau berada di bawah syarat minimal, pemotongan gambar menghasilkan berkas PNG berukuran sangat besar, memakai PNG atau WebP alih-alih JPG, hitungan biner 1.024 byte per KB, atau ukuran Lebar dan Tinggi piksel tidak tepat. Semua kendala tersebut bisa Anda bereskan langsung di peramban lewat alat [Ubah Ukuran Gambar](https://www.freeeimageresizer.com/id/) tanpa mengirim dokumen pribadi ke server luar.
+Saat formulir daring menolak foto atau pindaian tanda tangan Anda, penyebabnya hampir selalu bermuara pada lima masalah teknis nyata: ukuran berkas sedikit melampaui batas KB atau berada di bawah syarat minimal, pemotongan gambar menghasilkan berkas PNG berukuran sangat besar, memakai PNG atau WebP alih-alih JPG, perbedaan cara menghitung kilobyte (properti berkas Windows dan alat ini menghitung 1 KB sebagai 1.024 byte sedangkan sebagian portal memakai 1.000 byte), atau ukuran Lebar dan Tinggi piksel tidak tepat. Semua kendala tersebut bisa Anda bereskan langsung di peramban lewat alat [Ubah Ukuran Gambar](https://www.freeeimageresizer.com/id/) tanpa mengirim dokumen pribadi ke server luar.
 
 Banyak portal pendaftaran hanya menampilkan pesan singkat seperti "Berkas tidak sesuai" atau "Ukuran di luar batas" tanpa menjelaskan letak kekeliruannya. Mengetahui cara sistem formulir memeriksa byte, format, dan resolusi piksel membantu Anda menyelesaikan unggahan dalam sekali coba.
 
 ## Masalah 1: Ukuran melewati batas sedikit saja atau kurang dari ukuran minimal
 
-Validator formulir memeriksa jumlah byte persis dan bukan angka pembulatan kasar di galeri ponsel. Karena properti berkas Windows dan sistem web menghitung 1 KB sama dengan 1.024 byte dan bukan 1.000 byte, batas 20 KB berarti maksimal 20.480 byte sedangkan batas 50 KB setara 51.200 byte.
+Properti berkas Windows menghitung 1 KB sebagai 1.024 byte dan alat ini melakukan hal sama, sehingga target 20 KB berarti 20.480 byte dan target 50 KB berarti 51.200 byte apabila portal menghitung 1 KB sebagai 1.024 byte. Sebuah portal bisa menghitung 1 KB secara berbeda (ada yang memakai 1.000 byte), maka sisakan batas aman dan periksa ketentuan di pengumuman formulir alih-alih mengandalkan angka pembulatan galeri.
 
 Pengujian kami memakai satu foto JPG kamera 4000×3000 piksel sebesar 1.453.802 byte memperlihatkan rincian angka berikut:
 
@@ -26,11 +26,11 @@ Pengujian kami memakai satu foto JPG kamera 4000×3000 piksel sebesar 1.453.802 
 - Target 100 KB pada JPG: 100.609 byte
 - Target 200 KB pada JPG: 204.074 byte
 
-Karena kompresor menguji tingkat mutu JPG serta skala piksel tertentu ketimbang memotong byte secara paksa, hasil seluruh pengujian JPG dan WebP berkisar mulai dari 12% di bawah hingga 6,8% di atas target yang diketik. Terlihat bahwa 52.862 byte melewati batas ketat 51.200 byte meski target disetel ke 50 KB, dan 31.001 byte pun melampaui 30.720 byte untuk 30 KB.
+Karena kompresor menguji tingkat mutu JPG serta skala piksel tertentu ketimbang memotong byte secara paksa, hasil seluruh pengujian JPG dan WebP berkisar mulai dari 12% di bawah hingga 6,8% di atas target yang diketik. Terlihat bahwa 52.862 byte melewati 51.200 byte (50 KB jika portal menghitung 1 KB sebagai 1.024 byte) meski target disetel ke 50 KB, dan 31.001 byte sedikit melampaui 30.720 byte (30 KB jika portal menghitung 1 KB sebagai 1.024 byte).
 
 Cara mengatasi berkas yang sedikit kebesaran: Ketik angka batas aman sedikit lebih kecil di kolom Target file size (optional). Masukkan 18 atau 19 untuk batas 20 KB ketat, 45 untuk batas 50 KB, atau 90 untuk batas 100 KB pada satuan KB lalu klik Proses gambar. Panduan terperinci per batas ukuran tersedia di artikel [cara mengecilkan ukuran foto menjadi 20 KB](https://www.freeeimageresizer.com/id/blog/cara-mengecilkan-ukuran-foto-menjadi-20-kb), [cara mengecilkan ukuran foto menjadi 50 KB](https://www.freeeimageresizer.com/id/blog/cara-mengecilkan-ukuran-foto-menjadi-50-kb), dan [cara mengubah ukuran foto menjadi 100 KB](https://www.freeeimageresizer.com/id/blog/cara-mengubah-ukuran-foto-menjadi-100-kb).
 
-Cara mengatasi berkas di bawah batas minimal: Sejumlah formulir mewajibkan ukuran paling tidak 10 KB atau 20 KB agar dokumen terbaca jelas. Target file size (optional) tidak akan membesarkan gambar yang sudah kecil. Dalam uji memakai tangkapan layar kecil berukuran 242.571 byte, pengisian target 500 KB maupun 1 MB tetap menghasilkan ukuran persis 242.571 byte. Bila tanda tangan Anda terlalu ringan, potret ulang dalam pencahayaan cerah dan resolusi lebih tinggi sebelum memotong bagian tepinya.
+Cara mengatasi berkas di bawah batas minimal: Sejumlah formulir mewajibkan ukuran paling tidak 10 KB atau 20 KB agar dokumen terbaca jelas. Target file size (optional) tidak akan membesarkan gambar yang sudah kecil. Dalam pengujian kami, sebuah tangkapan layar PNG kecil berukuran 163.499 byte, saat disimpan sebagai JPG dengan target 500 KB lalu diulang dengan target 1 MB, keluar menjadi 242.571 byte pada kedua percobaan: alat ini tidak menambah data pada gambar kecil untuk mencapai target lebih besar. Bila tanda tangan Anda terlalu ringan, potret ulang dalam pencahayaan cerah dan resolusi lebih tinggi sebelum memotong bagian tepinya.
 
 ## Masalah 2: Pemotongan gambar justru memperbesar ukuran berkas berkali lipat
 
@@ -88,11 +88,11 @@ Alat Potong Gambar menyimpan cropped-image.png dalam format PNG tanpa kehilangan
 
 ### Mengapa Target file size tidak membesarkan tangkapan layar kecil menjadi 500 KB atau 1 MB?
 
-Alat ini memadatkan berkas besar ke bawah, namun tidak pernah menciptakan data palsu untuk membesarkan berkas yang memang ringan. Dalam uji memakai tangkapan layar 242.571 byte, target 500 KB maupun 1 MB membiarkan ukurannya tetap 242.571 byte. Apabila portal meminta ukuran minimal lebih besar, ambil ulang foto atau pindaian dengan resolusi lebih tinggi.
+Alat ini memadatkan berkas besar ke bawah, tetapi tidak menambah data pada gambar kecil agar mencapai target yang lebih besar. Seperti terlihat pada uji tangkapan layar PNG di bagian atas, menyimpan PNG kecil sebagai JPG dengan target 500 KB lalu mengulanginya dengan target 1 MB menghasilkan bobot byte JPG yang persis sama pada kedua percobaan. Apabila portal meminta ukuran minimal lebih besar, ambil ulang foto atau pindaian dengan resolusi lebih tinggi.
 
 ### Mengapa portal masih menolak berkas saya meski sudah mengisi 20 atau 50 KB?
 
-Karena 1 KB bernilai 1.024 byte dan kompresor bekerja dengan langkah mutu serta skala bertahap, hasil JPG dan WebP bisa berkisar antara 12% di bawah hingga 6,8% di atas target (seperti 52.862 byte saat target 50 KB, atau 20.576 byte pada WebP 20 KB). Masukkan nilai lebih rendah seperti 18, 45, atau 90 lalu cek angka byte pada properti berkas.
+Properti berkas Windows menghitung 1 KB sebagai 1.024 byte dan alat ini menghitung demikian, jadi target 20 KB berarti 20.480 byte dan 50 KB berarti 51.200 byte jika portal juga memakai 1.024 byte per KB; portal lain dapat menghitung 1 KB secara berbeda (sebagian memakai 1.000 byte). Selain itu, langkah mutu dan skala bertahap membuat hasil JPG serta WebP berkisar dari 12% di bawah hingga 6,8% di atas target (seperti 52.862 byte saat target 50 KB, atau 20.576 byte pada WebP 20 KB). Sisakan batas aman dengan memasukkan target lebih rendah seperti 18 atau 19 untuk 20 KB, 45 untuk 50 KB, atau 90 untuk 100 KB, lalu cek ketentuan di pengumuman formulir bersama properti berkas.
 
 ### Apakah foto atau tanda tangan saya dikirimkan ke server?
 

@@ -18,13 +18,13 @@ Muchos portales de registro, becas, solicitudes de empleo y trámites administra
 
 Un archivo de 20 KB tiene apenas una quinta parte del espacio de datos de uno de 100 KB y menos de la mitad que un archivo de 50 KB. Cada margen vacío alrededor del rostro o cada franja de papel blanco en blanco alrededor de una firma desperdicia bytes que deberían destinarse a conservar bordes definidos y texto legible.
 
-Al fijar un objetivo de 20 KB en una fotografía grande de cámara, bajar solo el nivel de compresión JPG casi nunca basta. Una imagen de miles de píxeles de ancho contiene demasiada información para caber en 20.480 bytes. Por eso la herramienta combina reducción de calidad con escalado proporcional de píxeles hasta acercar el archivo final al límite deseado.
+Al fijar un objetivo de 20 KB en una fotografía grande de cámara, bajar solo el nivel de compresión JPG casi nunca basta. Una imagen de miles de píxeles de ancho contiene demasiada información para caber en 20 KB (20.480 bytes si el portal cuenta 1 KB como 1.024 bytes). Por eso la herramienta combina reducción de calidad con escalado proporcional de píxeles hasta acercar el archivo final al límite deseado.
 
-Algunos formularios establecen además un peso mínimo permitido, como 10 KB o 20 KB, por lo que conviene verificar ambos límites antes de subir el archivo. Ten en cuenta también que una imagen que ya pesa menos que el objetivo no puede ampliarse para generar más kilobytes.
+Algunos formularios establecen además un peso mínimo permitido, como 10 KB, por lo que conviene verificar ambos límites antes de subir el archivo. Ten en cuenta también que una imagen que ya pesa menos que el objetivo no puede ampliarse para generar más kilobytes.
 
 ## Datos reales medidos a 20 KB y 30 KB
 
-Probamos el compresor en navegador con una fotografía JPG de cámara de 4000×3000 píxeles y 1.453.802 bytes (aproximadamente 1,42 MB). Usando Target file size (optional) en KB, donde 1 KB equivale a 1.024 bytes tal como muestran las propiedades de archivo en Windows, obtuvimos resultados muy distintos según el formato elegido:
+Probamos el compresor en navegador con una fotografía JPG de cámara de 4000×3000 píxeles y 1.453.802 bytes (aproximadamente 1,42 MB). Las propiedades de archivo en Windows cuentan 1 KB como 1.024 bytes y esta herramienta hace lo mismo en Target file size (optional) al seleccionar KB; cada formato arrojó resultados muy distintos:
 
 - JPG con objetivo de 20 KB: 19.152 bytes (18,7 KB) y 1216×912 píxeles
 - JPG con objetivo de 30 KB: 31.001 bytes (30,3 KB) y 1753×1314 píxeles
@@ -40,16 +40,16 @@ WebP alcanzó 20.576 bytes con 1267×950 píxeles y conservó algo más de nitid
 Seguir este orden evita borrosidades innecesarias y rechazos al subir documentos:
 
 1. Recorta los bordes antes de comprimir: Abre nuestra utilidad [Recortar imagen](https://www.freeeimageresizer.com/es/crop), pulsa Subir imagen, selecciona Libre o una relación de retrato, ajusta el recuadro justo alrededor de la cara o la firma y haz clic en Descargar recorte. La página guarda cropped-image.png en formato PNG limpio; por ejemplo, un recorte de 400×400 mide 15.402 bytes. Abre ese archivo descargado en Redimensionar imagen usando Seleccionar imágenes para dedicar cada byte al sujeto principal.
-2. Selecciona JPG en Salida: Si partes de una captura PNG o una foto HEIC, elegir JPG en Formato realiza la conversión y compresión a la vez. También puedes cambiar formatos previamente en nuestro [Convertidor de imágenes](https://www.freeeimageresizer.com/es/convert).
+2. Selecciona JPG en Salida: Si tu imagen es una captura PNG u otro archivo de imagen compatible, ajusta Formato en JPG dentro de Salida; también puedes convertirla antes con nuestro [Convertidor de imágenes](https://www.freeeimageresizer.com/es/convert).
 3. Define píxeles exactos si el portal los pide: Si el formulario exige medidas fijas como 400×400 píxeles o un ancho determinado, abre Redimensionar por en la sección de ajuste, introduce Ancho y Alto y mantén activada la casilla No ampliar nunca.
 4. Escribe 20 en Target file size (optional): Selecciona KB como unidad y haz clic en Procesar imagen. En instantes verás la vista previa junto al tamaño calculado en pantalla.
 5. Verifica antes de descargar: Amplía la vista previa al zoom completo para comprobar que ojos o trazos se lean sin dificultad, pulsa Descargar y revisa las propiedades del archivo final en tu dispositivo.
 
 ## Qué hacer si el portal rechaza un archivo cercano a 20 KB
 
-Aunque introduzcas 20 en Target file size (optional), el resultado puede situarse ligeramente por encima de 20.480 bytes. En todas nuestras pruebas con JPG y WebP, los archivos obtenidos oscilaron entre un 12% por debajo y un 6,8% por encima del valor marcado, ya que el compresor evalúa saltos discretos de calidad JPG y escalado en píxeles en lugar de recortar bytes exactos.
+Aunque introduzcas 20 en Target file size (optional), el resultado puede situarse ligeramente por encima de 20 KB (20.480 bytes si el portal cuenta 1 KB como 1.024 bytes). En todas nuestras pruebas con JPG y WebP, los archivos obtenidos oscilaron entre un 12% por debajo y un 6,8% por encima del valor marcado, ya que el compresor evalúa saltos discretos de calidad JPG y escalado en píxeles en lugar de recortar bytes exactos.
 
-Si el portal bloquea cualquier documento por encima de 20.480 bytes, vuelve a Target file size (optional), escribe 18 o 19 en vez de 20, mantén KB seleccionado y vuelve a pulsar Procesar imagen. Comprueba siempre los bytes exactos en las propiedades del archivo antes de adjuntarlo. Para resolver otros errores frecuentes como proporciones deformadas o recortes pesados, consulta nuestra guía de [problemas de tamaño de foto y firma en formularios en línea](https://www.freeeimageresizer.com/es/blog/problemas-tamano-foto-y-firma-en-formularios-en-linea).
+Un portal puede contar 1 KB de otra manera (algunos usan 1.000 bytes), así que deja un margen de seguridad y revisa el límite en las instrucciones de tu formulario: vuelve a Target file size (optional), escribe 18 o 19 en vez de 20, mantén KB seleccionado y vuelve a pulsar Procesar imagen. Comprueba siempre los bytes exactos en las propiedades del archivo antes de adjuntarlo. Para resolver otros errores frecuentes como proporciones deformadas o recortes pesados, consulta nuestra guía de [problemas de tamaño de foto y firma en formularios en línea](https://www.freeeimageresizer.com/es/blog/problemas-tamano-foto-y-firma-en-formularios-en-linea).
 
 Cuando un trámite pide comprimir documentos PDF escaneados junto con las fotos, la versión en inglés de nuestro [Compresor de imágenes](https://www.freeeimageresizer.com/compress) incluye el mismo campo de tamaño objetivo para imágenes y PDF página por página.
 
@@ -65,11 +65,11 @@ Recorta primero los márgenes vacíos con la herramienta de recorte, guarda ese 
 
 ### ¿Por qué el archivo PNG quedó por encima de 61 KB o el JPG superó por poco los 20 KB?
 
-Los navegadores no aplican calidad variable con pérdida al formato PNG, de modo que nuestra foto de prueba de 4000×3000 cayó hasta 205×153 píxeles pesando todavía 61.667 bytes. En JPG y WebP, los saltos discretos de calidad y escala producen tamaños entre un 12% por debajo y un 6,8% por encima del objetivo, y 1 KB equivale a 1.024 bytes. Si el límite no admite margen extra, prueba con 18 o 19 y revisa las propiedades del archivo.
+Los navegadores no aplican calidad variable con pérdida al formato PNG, de modo que nuestra foto de prueba de 4000×3000 cayó hasta 205×153 píxeles pesando todavía 61.667 bytes. Las propiedades de archivo de Windows cuentan 1 KB como 1.024 bytes y esta herramienta hace lo mismo, de modo que 20 KB equivalen a 20.480 bytes si el portal también usa 1.024 bytes; un portal puede contar 1 KB de forma distinta (algunos usan 1.000 bytes), y los saltos discretos en JPG y WebP sitúan las salidas entre un 12% por debajo y un 6,8% por encima del objetivo. Mantén un margen, comprueba el aviso del formulario y escribe 18 o 19 en vez de 20 cuando haga falta.
 
 ### ¿Conviene usar JPG, PNG o WebP para un límite de 20 KB?
 
-Conviene usar JPG en casi todos los formularios en línea. En nuestras mediciones, JPG obtuvo 19.152 bytes a 1216×912 píxeles con amplia aceptación en portales, mientras que WebP dio 20.576 bytes (1267×950) y suele ser rechazado por plataformas antiguas. PNG no alcanza fácilmente los 20 KB en fotografías detalladas y encoge demasiado los píxeles.
+Elige JPG para subir imágenes a formularios. Muchos portales piden JPG y los sistemas de carga antiguos pueden rechazar WebP. En nuestras pruebas, JPG logró 19.152 bytes con 1216×912 píxeles, WebP quedó en 20.576 bytes (1267×950) y PNG terminó en 61.667 bytes.
 
 ### ¿Se envía mi foto o mi firma a algún servidor?
 

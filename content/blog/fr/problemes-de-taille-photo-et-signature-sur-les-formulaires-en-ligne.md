@@ -10,13 +10,13 @@ metaDescription: "Résolvez les refus de photos et signatures : PNG alourdi apr�
 readingTime: "6"
 ---
 
-Lorsqu'un formulaire en ligne rejette votre photo ou votre signature numérisée, le blocage vient presque toujours de cinq écarts techniques précis : un poids légèrement supérieur au plafond en Ko (ou inférieur au plancher exigé), la création d'un PNG volumineux après recadrage, l'emploi de PNG ou WebP à la place de JPG, le calcul binaire à 1 024 octets par Ko, ou de mauvaises valeurs de Largeur et Hauteur en pixels. Vous pouvez corriger chacun de ces points directement dans votre navigateur grâce à notre outil pour [Redimensionner une image](https://www.freeeimageresizer.com/fr/) sans envoyer vos documents vers un serveur externe.
+Lorsqu'un formulaire en ligne rejette votre photo ou votre signature numérisée, le blocage vient presque toujours de cinq écarts techniques précis : un poids légèrement supérieur au plafond en Ko (ou inférieur au plancher exigé), la création d'un PNG volumineux après recadrage, l'emploi de PNG ou WebP à la place de JPG, les différences de comptage des kilo-octets (les propriétés Windows et cet outil comptent 1 Ko comme 1 024 octets tandis que certains portails utilisent 1 000 octets), ou de mauvaises valeurs de Largeur et Hauteur en pixels. Vous pouvez corriger chacun de ces points directement dans votre navigateur grâce à notre outil pour [Redimensionner une image](https://www.freeeimageresizer.com/fr/) sans envoyer vos documents vers un serveur externe.
 
 Beaucoup de sites d'inscription se contentent d'afficher « Fichier invalide » ou « Poids hors limite » sans expliquer la cause exacte. Comprendre comment les portails vérifient les octets, le format et les dimensions permet d'éviter les essais infructueux.
 
 ## Problème 1 : Le fichier dépasse de peu la limite ou manque de poids minimal
 
-Les plateformes contrôlent le volume réel en octets plutôt que la valeur arrondie affichée dans la galerie du téléphone. Comme les propriétés de fichier Windows comptent 1 Ko égal à 1 024 octets et non 1 000, un plafond de 20 Ko autorise au maximum 20 480 octets et un seuil de 50 Ko correspond à 51 200 octets.
+Les propriétés de fichier Windows comptent 1 Ko comme 1 024 octets et cet outil fait de même : une cible de 20 Ko représente 20 480 octets et une cible de 50 Ko correspond à 51 200 octets si le portail compte 1 Ko comme 1 024 octets. Un portail peut compter 1 Ko autrement (certains utilisent 1 000 octets) ; gardez donc une marge de sécurité et vérifiez la limite dans la notice de votre formulaire plutôt que de vous fier aux valeurs arrondies du téléphone.
 
 Nos mesures sur une photo JPG d'appareil photo de 4000×3000 pixels et 1 453 802 octets illustrent cet écart :
 
@@ -26,11 +26,11 @@ Nos mesures sur une photo JPG d'appareil photo de 4000×3000 pixels et 1 453 802
 - Cible 100 Ko en JPG : 100 609 octets
 - Cible 200 Ko en JPG : 204 074 octets
 
-Le compresseur teste des paliers prédéfinis de qualité JPG et de réduction en pixels au lieu de couper brutalement des octets ; nos résultats en JPG et WebP ont donc varié de 12% en dessous à 6,8% au-dessus de la cible demandée. On voit ainsi que 52 862 octets dépasse le plafond strict de 51 200 octets même en demandant 50 Ko, tout comme 31 001 octets excède 30 720 octets.
+Le compresseur teste des paliers prédéfinis de qualité JPG et de réduction en pixels au lieu de couper brutalement des octets ; nos résultats en JPG et WebP ont donc varié de 12% en dessous à 6,8% au-dessus de la cible demandée. On voit ainsi que 52 862 octets dépasse 51 200 octets (50 Ko si le portail compte 1 Ko comme 1 024 octets) même en demandant 50 Ko, tout comme 31 001 octets dépasse légèrement 30 720 octets (30 Ko si le portail compte 1 Ko comme 1 024 octets).
 
 Solution si le fichier dépasse de peu : Saisissez une valeur légèrement inférieure dans Target file size (optional). Entrez 18 ou 19 pour une limite stricte à 20 Ko, 45 pour 50 Ko ou 90 pour 100 Ko, laissez KB coché puis cliquez sur Traiter l'image. Retrouvez tous les détails par seuil dans nos guides pour [réduire la taille d'une image à 20 Ko](https://www.freeeimageresizer.com/fr/blog/reduire-la-taille-d-une-image-a-20-ko), [réduire la taille d'une image à 50 Ko](https://www.freeeimageresizer.com/fr/blog/reduire-la-taille-d-une-image-a-50-ko) et [comment redimensionner une image à 100 Ko](https://www.freeeimageresizer.com/fr/blog/comment-redimensionner-une-image-a-100-ko).
 
-Solution si le fichier reste sous le minimum exigé : Plusieurs dossiers imposent au moins 10 Ko ou 20 Ko afin d'éviter des images trop pauvres. Target file size (optional) n'agrandit jamais un fichier déjà léger pour le gonfler artificiellement. Sur une petite capture d'écran de 242 571 octets, demander 500 Ko ou 1 Mo a laissé le poids intact à 242 571 octets. Si votre signature pèse trop peu, reprenez la photo de plus près en pleine lumière avant de recadrer.
+Solution si le fichier reste sous le minimum exigé : Plusieurs dossiers imposent au moins 10 Ko ou 20 Ko afin d'éviter des images trop pauvres. Target file size (optional) n'agrandit jamais un fichier déjà léger pour le gonfler artificiellement. Lors de notre test, une petite capture d'écran PNG de 163 499 octets, enregistrée en JPG avec une cible de 500 Ko puis avec une cible de 1 Mo, est sortie à 242 571 octets les deux fois : l'outil ne gonfle pas une petite image jusqu'à une cible plus grande. Si votre signature pèse trop peu, reprenez la photo de plus près en pleine lumière avant de recadrer.
 
 ## Problème 2 : Le recadrage a multiplié le poids du fichier au lieu de le réduire
 
@@ -88,11 +88,11 @@ L'outil pour Recadrer une image enregistre cropped-image.png en PNG sans perte a
 
 ### Pourquoi Target file size n'a-t-il pas augmenté une petite capture d'écran vers 500 Ko ou 1 Mo ?
 
-Le compresseur réduit les images volumineuses mais ne crée jamais de fausses données pour gonfler un fichier léger. Lors de notre test avec une capture de 242 571 octets, les cibles de 500 Ko et 1 Mo ont laissé la taille inchangée à 242 571 octets. Si le portail exige un poids minimal plus élevé, prenez une nouvelle photo ou numérisation en résolution plus haute.
+Le redimensionneur réduit les images volumineuses, mais ne gonfle jamais une petite image jusqu'à une cible plus grande. Comme le montre le test sur capture PNG dans la section ci-dessus, enregistrer un PNG léger en JPG avec une cible de 500 Ko puis de 1 Mo a produit exactement le même volume en octets les deux fois sans ajouter de données. Si le portail exige un poids minimal plus élevé, prenez une nouvelle photo ou numérisation en résolution plus haute.
 
 ### Pourquoi mon fichier réglé à 20 Ko ou 50 Ko a-t-il quand même été refusé par le portail ?
 
-Parce que 1 Ko vaut 1 024 octets et que les paliers discrets de compression donnent en JPG et WebP un poids situé entre 12% en dessous et 6,8% au-dessus de la cible (comme 52 862 octets pour 50 Ko demandés, ou 20 576 octets en WebP pour 20 Ko). Indiquez une marge plus basse telle que 18, 45 ou 90 et vérifiez le total d'octets dans les propriétés du fichier.
+Les propriétés de fichier Windows comptent 1 Ko comme 1 024 octets et cet outil fait de même : 20 Ko valent 20 480 octets et 50 Ko valent 51 200 octets si le portail compte 1 Ko comme 1 024 octets ; un portail peut compter 1 Ko autrement (certains utilisent 1 000 octets). De plus, les paliers discrets de compression placent les résultats JPG et WebP entre 12% en dessous et 6,8% au-dessus de la cible (comme 52 862 octets pour 50 Ko demandés, ou 20 576 octets en WebP pour 20 Ko). Gardez une marge de sécurité en indiquant une cible légèrement plus basse telle que 18 ou 19 pour 20 Ko, 45 pour 50 Ko, ou 90 pour 100 Ko, et vérifiez la limite dans la notice du formulaire ainsi que les propriétés du fichier.
 
 ### Ma photo ou ma signature est-elle envoyée sur un serveur ?
 

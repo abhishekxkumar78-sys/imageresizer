@@ -18,13 +18,13 @@ A 20 KB file ceiling is common on online registration portals, grant application
 
 A 20 KB file holds one fifth the data of a 100 KB upload and less than half the space allowed at 50 KB. Every extra margin of blank wall around a portrait or empty paper around a handwritten signature consumes precious kilobytes that should preserve edges and contrast instead.
 
-When the resizer targets 20 KB, compressing JPG quality alone is rarely enough on a full camera picture. Even at heavy compression settings, thousands of pixels wide contain too much visual detail to fit into 20,480 bytes. The tool solves this by combining quality reduction with proportional pixel scaling, shrinking both resolution and file weight until the output stays near the requested cap.
+When the resizer targets 20 KB, compressing JPG quality alone is rarely enough on a full camera picture. Even at heavy compression settings, thousands of pixels wide contain too much visual detail to fit within 20 KB (20,480 bytes if the portal counts 1 KB as 1,024 bytes). The tool solves this by combining quality reduction with proportional pixel scaling, shrinking both resolution and file weight until the output stays near the requested cap.
 
-Some portals also enforce a minimum weight alongside the ceiling, such as 10 KB to 20 KB, so check both limits in your form instructions before submitting. Also remember that a picture that is already smaller than the target cannot be enlarged to create extra kilobytes.
+Some portals also enforce a minimum weight alongside the ceiling, such as 10 KB, so check both limits in your form instructions before submitting. Also remember that a picture that is already smaller than the target cannot be enlarged to create extra kilobytes.
 
 ## Tested 20 KB and 30 KB measurements
 
-We tested our browser compressor on one 4000×3000 pixel JPG camera photo weighing 1,453,802 bytes (about 1.42 MB). Using Target file size (optional) set in KB, where 1 KB equals 1,024 bytes just like Windows file properties, different formats produced very different outcomes:
+We tested our browser compressor on one 4000×3000 pixel JPG camera photo weighing 1,453,802 bytes (about 1.42 MB). Windows file properties count 1 KB as 1,024 bytes and this tool does the same in Target file size (optional) when KB is chosen, where different formats produced very different outcomes:
 
 - JPG with target 20 KB: 19,152 bytes (18.7 KB) and 1216×912 pixels
 - JPG with target 30 KB: 31,001 bytes (30.3 KB) and 1753×1314 pixels
@@ -40,16 +40,16 @@ Meanwhile, WebP reached 20,576 bytes at 1267×950 pixels, holding slightly more 
 Following the steps below prevents unnecessary blur and avoids common upload errors:
 
 1. Trim unused borders first: Open our [Crop Image](https://www.freeeimageresizer.com/crop) utility, click Upload Image, select Free or a portrait ratio, drag the frame tightly around the face or signature, and click Download Crop. That tool exports cropped-image.png cleanly on your device; for example, saving a 400×400 crop produces a 15,402 byte PNG file. Open that saved file on the main resizer with Select Images so you start only with the essential subject.
-2. Pick JPG in Output: If your original photograph is a PNG screenshot or HEIC image, convert it or simply choose JPG under Format in the Output panel. Setting Format to JPG directly handles conversion while resizing, and you can also switch formats separately using [Convert Image](https://www.freeeimageresizer.com/convert).
+2. Pick JPG in Output: If your picture is a PNG screenshot or another supported image, set Format to JPG under Output; you can also convert it first with [Convert Image](https://www.freeeimageresizer.com/convert).
 3. Set exact dimensions if required: If the application specifies fixed dimensions such as 400×400 pixels or a 300 pixel width, open Resize by under the Resize section, enter your Width and Height values first, and leave Never upscale enabled. Setting clean dimensions upfront leaves more data budget for sharp detail at 20 KB.
 4. Type 20 in Target file size (optional): Select KB as the unit and click Process Image. Wait a moment for your browser to compute the compressed preview and display the exact byte size.
 5. Inspect before saving: Zoom in on the preview to verify eyes, edges, or signature strokes look crisp, then click Download. Check your downloaded file properties on your computer or phone.
 
 ## When a strict portal rejects your 20 KB output
 
-Even after entering 20 in Target file size (optional), a file can occasionally measure slightly over 20,480 bytes. Across all our JPG and WebP tests, outputs ranged from 12% below to 6.8% above the typed target because the compressor tests discrete quality steps and pixel scaling multipliers rather than trimming exact bytes.
+Even after entering 20 in Target file size (optional), a file can occasionally measure slightly over 20 KB (20,480 bytes if the portal counts 1 KB as 1,024 bytes). Across all our JPG and WebP tests, outputs ranged from 12% below to 6.8% above the typed target because the compressor tests discrete quality steps and pixel scaling multipliers rather than trimming exact bytes.
 
-If an application form blocks anything above 20,480 bytes, return to Target file size (optional), type 18 or 19 instead of 20, keep KB selected, and click Process Image again. Always verify the exact byte count in file properties before uploading. When an upload also fails due to pixel ratios, blurry ink, or small screenshots, our guide on [photo and signature size problems on online forms](https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms) walks through every fix step by step.
+A portal may count 1 KB differently (some use 1,000 bytes), so keep a safety margin and check the limit in your form's notice: return to Target file size (optional), type 18 or 19 instead of 20, keep KB selected, and click Process Image again. Always verify the exact byte count in file properties before uploading. When an upload also fails due to pixel ratios, blurry ink, or small screenshots, our guide on [photo and signature size problems on online forms](https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms) walks through every fix step by step.
 
 If your application expects compressed document sheets in PDF format alongside photos, the English page of our [Image Compressor](https://www.freeeimageresizer.com/compress) offers the same Target file size option for both images and page-by-page PDF compression.
 
@@ -65,11 +65,11 @@ Crop away extra margins first if you have empty background around your portrait 
 
 ### Why did PNG stay over 61 KB or why did JPG land just above 20 KB?
 
-Browsers export PNG without lossy quality adjustment, so at a 20 KB request our 4000×3000 test photo shrunk down to 205×153 pixels and still weighed 61,667 bytes. In JPG and WebP, discrete quality and dimension steps mean outputs fall between 12% below and 6.8% above the target, and 1 KB equals 1,024 bytes. If your portal has a strict cap, type 18 or 19 instead of 20 and check file properties.
+Browsers export PNG without lossy quality adjustment, so at a 20 KB request our 4000×3000 test photo shrunk down to 205×153 pixels and still weighed 61,667 bytes. Windows file properties count 1 KB as 1,024 bytes and this tool does the same, so a 20 KB target means 20,480 bytes if the portal counts 1 KB as 1,024 bytes; a portal may count 1 KB differently (some use 1,000 bytes), and discrete quality and dimension steps put JPG and WebP outputs between 12% below and 6.8% above the target. Keep a safety margin, check the limit in your form's notice, and type 18 or 19 instead of 20 when needed.
 
 ### Should I choose JPG, PNG, or WebP for a 20 KB limit?
 
-Choose JPG for nearly every portal form. In our tests, JPG hit 19,152 bytes at 1216×912 pixels while keeping reliable portal acceptance, whereas WebP landed at 20,576 bytes (1267×950) and many older portals reject WebP uploads. PNG cannot hit 20 KB easily on detailed camera photos and becomes very tiny in pixel width and height.
+Choose JPG for form uploads. Many portals ask for JPG and older upload systems may reject WebP. In our tests JPG hit 19,152 bytes at 1216×912 pixels, WebP landed at 20,576 bytes (1267×950) and PNG ended at 61,667 bytes.
 
 ### Are my photos or signatures uploaded anywhere?
 

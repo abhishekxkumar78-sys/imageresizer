@@ -10,13 +10,13 @@ metaDescription: "Soluciona rechazos de fotos y firmas en formularios: PNG enorm
 readingTime: "6"
 ---
 
-Cuando un formulario digital rechaza tu retrato de solicitud o firma escaneada, el fallo suele deberse a cinco desajustes técnicos concretos: superar por pocos bytes el tope en KB (o quedar debajo de un mínimo exigido), obtener un archivo PNG gigante al recortar, usar PNG o WebP en vez de JPG, olvidar que 1 KB equivale a 1.024 bytes o indicar valores incorrectos de Ancho y Alto en píxeles. Puedes resolver todos estos problemas directamente en tu navegador con [Redimensionar imagen](https://www.freeeimageresizer.com/es/) sin subir documentos privados a servidores ajenos.
+Cuando un formulario digital rechaza tu retrato de solicitud o firma escaneada, el fallo suele deberse a cinco desajustes técnicos concretos: superar por pocos bytes el tope en KB (o quedar debajo de un mínimo exigido), obtener un archivo PNG gigante al recortar, usar PNG o WebP en vez de JPG, diferencias al contar kilobytes (las propiedades de Windows y esta herramienta cuentan 1 KB como 1.024 bytes mientras que algunos portales usan 1.000 bytes) o indicar valores incorrectos de Ancho y Alto en píxeles. Puedes resolver todos estos problemas directamente en tu navegador con [Redimensionar imagen](https://www.freeeimageresizer.com/es/) sin subir documentos privados a servidores ajenos.
 
 Muchos portales de inscripción muestran mensajes genéricos como "Archivo no válido" o "Tamaño fuera de rango" sin aclarar qué falló. Conocer cómo comprueban exactamente los formularios el peso, el formato y los píxeles te ahorra intentos repetidos.
 
 ## Problema 1: El archivo supera por poco el tope o no alcanza el mínimo
 
-Los sistemas de subida evalúan el total exacto en bytes y no la cifra redondeada que muestra la galería del móvil. En las propiedades de archivo de Windows y en la mayoría de sistemas web, 1 KB equivale a 1.024 bytes, no a 1.000: por tanto, un tope de 20 KB permite 20.480 bytes y uno de 50 KB permite 51.200 bytes.
+Las propiedades de archivo de Windows cuentan 1 KB como 1.024 bytes y esta herramienta hace lo mismo, por lo que un objetivo de 20 KB equivale a 20.480 bytes y uno de 50 KB a 51.200 bytes si el portal cuenta 1 KB como 1.024 bytes. Un portal puede contar 1 KB de forma distinta (algunos usan 1.000 bytes), así que mantén un margen de seguridad y comprueba el límite en las instrucciones de tu formulario en vez de fiarte de cifras redondeadas del móvil.
 
 En nuestras pruebas con una fotografía JPG de cámara de 4000×3000 píxeles y 1.453.802 bytes obtuvimos estos valores exactos:
 
@@ -26,11 +26,11 @@ En nuestras pruebas con una fotografía JPG de cámara de 4000×3000 píxeles y 
 - Objetivo 100 KB en JPG: 100.609 bytes
 - Objetivo 200 KB en JPG: 204.074 bytes
 
-Dado que el compresor prueba niveles discretos de calidad JPG y factores de escala en lugar de cortar bytes al azar, los resultados en nuestras pruebas con JPG y WebP abarcaron desde un 12% por debajo hasta un 6,8% por encima del valor escrito. Así, 52.862 bytes supera un tope estricto de 51.200 bytes aunque pidieras 50 KB, y 31.001 bytes rebasa por poco los 30.720 bytes de 30 KB.
+Dado que el compresor prueba niveles discretos de calidad JPG y factores de escala en lugar de cortar bytes al azar, los resultados en nuestras pruebas con JPG y WebP abarcaron desde un 12% por debajo hasta un 6,8% por encima del valor escrito. Así, 52.862 bytes supera los 51.200 bytes (50 KB si el portal cuenta 1 KB como 1.024 bytes) aunque pidieras 50 KB, y 31.001 bytes rebasa ligeramente los 30.720 bytes (30 KB si el portal cuenta 1 KB como 1.024 bytes).
 
 Solución cuando pesa ligeramente de más: Introduce una cifra un poco menor en Target file size (optional). Escribe 18 o 19 si el límite es de 20 KB, 45 para un límite estricto de 50 KB o 90 para un tope de 100 KB, mantén KB seleccionado y pulsa Procesar imagen. Tienes detalles dedicados en nuestras guías para [reducir una imagen a 20 KB](https://www.freeeimageresizer.com/es/blog/reducir-tamano-imagen-a-20-kb), [reducir el tamaño de una imagen a 50 KB](https://www.freeeimageresizer.com/es/blog/reducir-tamano-imagen-a-50-kb) y [cómo cambiar el tamaño de una imagen a 100 KB](https://www.freeeimageresizer.com/es/blog/como-cambiar-tamano-imagen-a-100-kb).
 
-Solución si queda por debajo del mínimo: Varios formularios exigen un peso mínimo de 10 KB o 20 KB para evitar imágenes vacías o ilegibles. Target file size (optional) no agranda archivos que ya son pequeños. En una prueba con una captura compacta de 242.571 bytes, fijar objetivos de 500 KB y 1 MB dejó exactamente los mismos 242.571 bytes. Si una firma salió demasiado ligera, toma una foto nueva con luz clara y más resolución antes de recortar.
+Solución si queda por debajo del mínimo: Varios formularios exigen un peso mínimo de 10 KB o 20 KB para evitar imágenes vacías o ilegibles. Target file size (optional) no agranda archivos que ya son pequeños. En nuestra prueba, una captura PNG pequeña de 163.499 bytes, guardada como JPG con un objetivo de 500 KB y de nuevo con un objetivo de 1 MB, dio como resultado 242.571 bytes en ambas ocasiones: la herramienta no rellena una imagen pequeña hasta un objetivo mayor. Si una firma salió demasiado ligera, toma una foto nueva con luz clara y más resolución antes de recortar.
 
 ## Problema 2: Recortar multiplicó el peso de la imagen en lugar de reducirlo
 
@@ -88,11 +88,11 @@ La página de Recortar imagen guarda cropped-image.png en PNG sin pérdida para 
 
 ### ¿Por qué Target file size no aumentó una captura pequeña hasta 500 KB o 1 MB?
 
-La herramienta comprime archivos grandes hacia abajo, pero nunca fabrica datos artificiales para engordar archivos pequeños. En nuestra prueba con una captura de 242.571 bytes, indicar 500 KB y 1 MB mantuvo exactamente los mismos 242.571 bytes. Si el portal pide un peso mínimo superior, vuelve a capturar una imagen original con más resolución.
+La herramienta comprime archivos grandes hacia abajo, pero no rellena una imagen pequeña hasta un objetivo mayor. Como muestra la prueba con captura PNG de la sección anterior, pasar un PNG ligero a JPG con objetivo de 500 KB y repetir con 1 MB generó exactamente el mismo tamaño en bytes las dos veces. Si el portal pide un peso mínimo superior, vuelve a capturar una imagen original con más resolución.
 
 ### ¿Por qué el portal siguió rechazando mi archivo tras escribir 20 o 50 KB?
 
-Porque 1 KB son 1.024 bytes y el compresor evalúa escalones discretos de calidad JPG y escala en píxeles: en nuestras pruebas con JPG y WebP el tamaño osciló del 12% por debajo al 6,8% por encima del objetivo (como 52.862 bytes al pedir 50 KB, o 20.576 bytes en WebP a 20 KB). Escribe un margen menor como 18, 45 o 90 y comprueba los bytes exactos en propiedades del archivo.
+Las propiedades de archivo de Windows cuentan 1 KB como 1.024 bytes y esta herramienta hace lo mismo, por lo que un objetivo de 20 KB equivale a 20.480 bytes y uno de 50 KB a 51.200 bytes si el portal cuenta 1 KB como 1.024 bytes; un portal puede contar 1 KB de forma distinta (algunos usan 1.000 bytes). Además, al evaluar saltos discretos en JPG y WebP, el peso osciló del 12% por debajo al 6,8% por encima del objetivo (como 52.862 bytes al pedir 50 KB, o 20.576 bytes en WebP a 20 KB). Mantén un margen de seguridad escribiendo un objetivo algo inferior como 18 o 19 para 20 KB, 45 para 50 KB o 90 para 100 KB, y verifica el límite en el aviso del formulario junto con las propiedades del archivo.
 
 ### ¿Se sube mi foto o mi firma a algún servidor externo?
 

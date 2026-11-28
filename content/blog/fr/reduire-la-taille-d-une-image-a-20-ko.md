@@ -18,13 +18,13 @@ De nombreux portails administratifs, dossiers de bourse, inscriptions scolaires 
 
 Un fichier de 20 Ko dispose d'à peine un cinquième des données permises à 100 Ko et de moins de la moitié du poids autorisé à 50 Ko. Chaque bordure vide autour du visage ou chaque zone blanche superflue autour d'une signature consomme de précieux octets au détriment de la netteté des traits.
 
-Lorsqu'on vise 20 Ko sur une grande photo d'appareil photo, baisser uniquement la qualité JPG suffit rarement. Une image large de plusieurs milliers de pixels contient trop de détails pour tenir dans 20 480 octets. Le compresseur associe donc une baisse progressive de qualité à un redimensionnement proportionnel en pixels afin de rapprocher le poids final du seuil fixé.
+Lorsqu'on vise 20 Ko sur une grande photo d'appareil photo, baisser uniquement la qualité JPG suffit rarement. Une image large de plusieurs milliers de pixels contient trop de détails pour tenir dans 20 Ko (20 480 octets si le portail compte 1 Ko comme 1 024 octets). Le compresseur associe donc une baisse progressive de qualité à un redimensionnement proportionnel en pixels afin de rapprocher le poids final du seuil fixé.
 
-Certains formulaires précisent en outre un plancher minimal, par exemple 10 Ko ou 20 Ko ; vérifiez toujours les deux bornes indiquées avant d'envoyer votre dossier. Sachez également qu'une image déjà plus légère que la cible ne peut pas être agrandie pour atteindre un poids supérieur.
+Certains formulaires précisent en outre un plancher minimal, par exemple 10 Ko ; vérifiez toujours les deux bornes indiquées avant d'envoyer votre dossier. Sachez également qu'une image déjà plus légère que la cible ne peut pas être agrandie pour atteindre un poids supérieur.
 
 ## Mesures réelles obtenues à 20 Ko et 30 Ko
 
-Nous avons testé l'outil dans le navigateur à partir d'une photo JPG de 4000×3000 pixels pesant 1 453 802 octets (environ 1,42 Mo). Avec Target file size (optional) réglé sur KB, où 1 Ko vaut 1 024 octets exactement comme dans les propriétés Windows, chaque format a produit un comportement bien distinct :
+Nous avons testé l'outil dans le navigateur à partir d'une photo JPG de 4000×3000 pixels pesant 1 453 802 octets (environ 1,42 Mo). Les propriétés de fichier Windows comptent 1 Ko comme 1 024 octets et cet outil fait de même dans Target file size (optional) avec KB sélectionné ; chaque format a produit un résultat très différent :
 
 - JPG avec cible à 20 Ko : 19 152 octets (18,7 Ko) et 1216×912 pixels
 - JPG avec cible à 30 Ko : 31 001 octets (30,3 Ko) et 1753×1314 pixels
@@ -40,16 +40,16 @@ De son côté, WebP a atteint 20 576 octets pour 1267×950 pixels avec un peu pl
 Respecter cet ordre permet d'éviter le flou excessif et les erreurs lors de l'envoi :
 
 1. Coupez d'abord les bordures superflues : Ouvrez notre page pour [Recadrer une image](https://www.freeeimageresizer.com/fr/crop), cliquez sur Importer une image, sélectionnez Libre ou un ratio portrait, resserrez le cadre autour du sujet ou de la signature puis cliquez sur Télécharger le recadrage. L'outil enregistre cropped-image.png sans perte ; un recadrage de 400×400 donne ainsi un PNG de 15 402 octets. Chargez ensuite ce fichier dans le Redimensionneur via Sélectionner des images pour consacrer chaque octet à l'essentiel.
-2. Choisissez JPG dans Sortie : Si l'original est une capture PNG ou une image HEIC, sélectionner JPG pour Format effectue directement conversion et compression. Vous pouvez aussi convertir en amont grâce à l'outil [Convertir une image](https://www.freeeimageresizer.com/fr/convert).
+2. Choisissez JPG dans Sortie : Si votre image est une capture PNG ou une autre image prise en charge, sélectionnez JPG comme Format dans Sortie ; vous pouvez aussi la convertir d'abord avec [Convertir une image](https://www.freeeimageresizer.com/fr/convert).
 3. Fixez des pixels précis si nécessaire : Si votre dossier demande une taille exacte comme 400×400 pixels ou une largeur de 300 pixels, ouvrez Redimensionner par dans le bloc de réglage, saisissez Largeur et Hauteur et gardez l'option Ne jamais agrandir activée.
 4. Indiquez 20 dans Target file size (optional) : Laissez KB coché puis cliquez sur Traiter l'image. Le poids obtenu s'affiche en quelques instants à côté de l'aperçu.
 5. Contrôlez avant d'enregistrer : Zoomez en taille réelle sur les yeux ou l'encre de la signature, cliquez sur Télécharger et vérifiez les propriétés du fichier sur votre appareil.
 
 ## Que faire si un portail strict bloque la sortie autour de 20 Ko
 
-Même après avoir tapé 20 dans Target file size (optional), le fichier peut dépasser légèrement 20 480 octets. Sur l'ensemble de nos essais JPG et WebP, le poids final allait de 12% en dessous à 6,8% au-dessus de la valeur demandée, car le compresseur teste des paliers fixes de qualité JPG et d'échelle plutôt que de tronquer des octets au hasard.
+Même après avoir tapé 20 dans Target file size (optional), le fichier peut dépasser légèrement 20 Ko (20 480 octets si le portail compte 1 Ko comme 1 024 octets). Sur l'ensemble de nos essais JPG et WebP, le poids final allait de 12% en dessous à 6,8% au-dessus de la valeur demandée, car le compresseur teste des paliers fixes de qualité JPG et d'échelle plutôt que de tronquer des octets au hasard.
 
-Si le formulaire refuse tout fichier au-dessus de 20 480 octets, revenez sur Target file size (optional), tapez 18 ou 19 au lieu de 20 en gardant l'unité KB, puis cliquez de nouveau sur Traiter l'image. Contrôlez toujours le total d'octets dans les propriétés du fichier avant l'envoi. Pour corriger d'autres blocages comme des proportions déformées ou des recadrages trop lourds, consultez notre guide sur les [problèmes de taille photo et signature sur les formulaires en ligne](https://www.freeeimageresizer.com/fr/blog/problemes-de-taille-photo-et-signature-sur-les-formulaires-en-ligne).
+Un portail peut compter 1 Ko différemment (certains utilisent 1 000 octets) ; gardez donc une marge de sécurité et vérifiez la limite dans la notice de votre formulaire : revenez sur Target file size (optional), tapez 18 ou 19 au lieu de 20 en gardant l'unité KB, puis cliquez de nouveau sur Traiter l'image. Contrôlez toujours le total d'octets dans les propriétés du fichier avant l'envoi. Pour corriger d'autres blocages comme des proportions déformées ou des recadrages trop lourds, consultez notre guide sur les [problèmes de taille photo et signature sur les formulaires en ligne](https://www.freeeimageresizer.com/fr/blog/problemes-de-taille-photo-et-signature-sur-les-formulaires-en-ligne).
 
 Lorsque votre démarche demande également de compresser des pièces justificatives PDF en plus des photos, la version en anglais de notre [Compresseur d'images](https://www.freeeimageresizer.com/compress) propose ce même champ pour compresser des images et des documents PDF page par page.
 
@@ -65,11 +65,11 @@ Recadrez d'abord les marges inutiles avec l'outil de recadrage, enregistrez le f
 
 ### Pourquoi le fichier PNG reste-t-il au-dessus de 61 Ko ou pourquoi le JPG dépasse-t-il parfois 20 Ko ?
 
-Les navigateurs ne règlent pas de qualité avec perte pour le format PNG ; notre photo test de 4000×3000 s'est donc réduite jusqu'à 205×153 pixels tout en pesant encore 61 667 octets. En JPG et WebP, les paliers discrets produisent des résultats entre 12% en dessous et 6,8% au-dessus de la cible, avec 1 Ko égal à 1 024 octets. Pour un plafond strict, saisissez 18 ou 19 et vérifiez les propriétés du fichier.
+Les navigateurs ne règlent pas de qualité avec perte pour le format PNG ; notre photo test de 4000×3000 s'est donc réduite jusqu'à 205×153 pixels tout en pesant encore 61 667 octets. Les propriétés de fichier Windows comptent 1 Ko comme 1 024 octets et cet outil fait de même, donc une cible de 20 Ko vaut 20 480 octets si le portail compte 1 Ko comme 1 024 octets ; un portail peut compter 1 Ko autrement (certains utilisent 1 000 octets), et les paliers discrets placent les sorties JPG et WebP entre 12% en dessous et 6,8% au-dessus de la cible. Gardez une marge de sécurité, consultez la notice du formulaire et saisissez 18 ou 19 au lieu de 20 si besoin.
 
 ### Faut-il choisir JPG, PNG ou WebP pour une limite de 20 Ko ?
 
-Choisissez JPG pour la quasi-totalité des formulaires en ligne. Lors de nos tests, JPG a atteint 19 152 octets en 1216×912 pixels tout en restant accepté partout, alors que WebP donnait 20 576 octets (1267×950) et subit souvent des refus sur les anciens portails. PNG atteint rarement 20 Ko sur une photo détaillée sans devenir minuscule.
+Choisissez JPG pour vos envois sur formulaires. Beaucoup de portails demandent du JPG et les anciens systèmes d'envoi peuvent refuser WebP. Lors de nos tests, JPG a atteint 19 152 octets en 1216×912 pixels, WebP est monté à 20 576 octets (1267×950) et PNG s'est terminé à 61 667 octets.
 
 ### Ma photo ou ma signature est-elle envoyée sur un serveur ?
 
