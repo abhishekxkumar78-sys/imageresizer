@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Clarity tracking code for https://freeeimageresizer.com/ -->
+    <script>
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "ymnkk7wd6f");
+    </script>
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9352101497153646"
+     crossorigin="anonymous"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FDEYFM6YMD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-FDEYFM6YMD');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fix rejected form photos and signatures: oversized cropped PNGs, strict KB caps, 1,024-byte math, tiny screenshots, and wrong pixel sizes locally.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta property="og:title" content="Photo &amp; Signature Size Problems on Online Forms (Fixes)">
+    <meta property="og:description" content="Fix rejected form photos and signatures: oversized cropped PNGs, strict KB caps, 1,024-byte math, tiny screenshots, and wrong pixel sizes locally.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="ImageResizer">
+    <meta property="og:url" content="https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Photo &amp; Signature Size Problems on Online Forms (Fixes)">
+    <meta name="twitter:description" content="Fix rejected form photos and signatures: oversized cropped PNGs, strict KB caps, 1,024-byte math, tiny screenshots, and wrong pixel sizes locally.">
+    <title>Photo &amp; Signature Size Problems on Online Forms (Fixes)</title>
+    <link rel="canonical" href="https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms" />
+    <link rel="alternate" hreflang="x-default" href="https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms" />
+    <link rel="alternate" hreflang="en" href="https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms" />
+    <link rel="alternate" hreflang="es" href="https://www.freeeimageresizer.com/es/blog/problemas-tamano-foto-y-firma-en-formularios-en-linea" />
+    <link rel="alternate" hreflang="pt" href="https://www.freeeimageresizer.com/pt/blog/problemas-tamanho-foto-e-assinatura-em-formularios-online" />
+    <link rel="alternate" hreflang="fr" href="https://www.freeeimageresizer.com/fr/blog/problemes-de-taille-photo-et-signature-sur-les-formulaires-en-ligne" />
+    <link rel="alternate" hreflang="de" href="https://www.freeeimageresizer.com/de/blog/foto-und-unterschrift-groesse-bei-online-formularen" />
+    <link rel="alternate" hreflang="hi" href="https://www.freeeimageresizer.com/hi/blog/form-mein-photo-signature-size-ki-dikkat-kaise-thik-kare" />
+    <link rel="alternate" hreflang="id" href="https://www.freeeimageresizer.com/id/blog/masalah-ukuran-foto-dan-tanda-tangan-di-formulir-online" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Photo and Signature Size Problems on Online Forms (How to Fix Them)",
+      "description": "Fix rejected form photos and signatures: oversized cropped PNGs, strict KB caps, 1,024-byte math, tiny screenshots, and wrong pixel sizes locally.",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "ImageResizer",
+        "url": "https://www.freeeimageresizer.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ImageResizer",
+        "url": "https://www.freeeimageresizer.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.freeeimageresizer.com/favicon.svg"
+        }
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.freeeimageresizer.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.freeeimageresizer.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Photo and Signature Size Problems on Online Forms (How to Fix Them)",
+          "item": "https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms"
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="header-left">
+            <a href="/" class="header-logo-link">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                        <circle cx="14" cy="14" r="14" fill="#6366f1" />
+                        <path d="M9 11.5C9 10.1193 10.1193 9 11.5 9H16.5C17.8807 9 19 10.1193 19 11.5V16.5C19 17.8807 17.8807 19 16.5 19H11.5C10.1193 19 9 17.8807 9 16.5V11.5Z" stroke="white" stroke-width="1.5" />
+                        <path d="M9 15L12.293 11.707C12.683 11.317 13.317 11.317 13.707 11.707L19 17" stroke="white" stroke-width="1.5" stroke-linecap="round" />
+                        <circle cx="16" cy="12" r="1" fill="white" />
+                    </svg>
+                </div>
+                <h1 class="logo-text">ImageResizer</h1>
+            </a>
+        </div>
+        <div class="header-actions">
+            <div class="lang-switcher">
+                <span class="lang-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                </span>
+                <select class="lang-select" onchange="window.location.href=this.value" aria-label="Select language">
+                    <option value="/blog/photo-and-signature-size-problems-on-online-forms" selected>English</option>
+                    <option value="/es/blog/problemas-tamano-foto-y-firma-en-formularios-en-linea">Español</option>
+                    <option value="/pt/blog/problemas-tamanho-foto-e-assinatura-em-formularios-online">Português</option>
+                    <option value="/fr/blog/problemes-de-taille-photo-et-signature-sur-les-formulaires-en-ligne">Français</option>
+                    <option value="/de/blog/foto-und-unterschrift-groesse-bei-online-formularen">Deutsch</option>
+                    <option value="/hi/blog/form-mein-photo-signature-size-ki-dikkat-kaise-thik-kare">हिन्दी</option>
+                    <option value="/id/blog/masalah-ukuran-foto-dan-tanda-tangan-di-formulir-online">Bahasa Indonesia</option>
+                </select>
+            </div>
+            <button class="nav-hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <nav class="header-nav" id="mobile-nav">
+            <a href="/" class="nav-btn">Resize</a>
+            <a href="/crop" class="nav-btn">Crop</a>
+            <a href="/compress" class="nav-btn">Compress</a>
+            <a href="/convert" class="nav-btn">Converter</a>
+            <a href="/watermark" class="nav-btn">Watermark</a>
+            <a href="/image-to-pdf" class="nav-btn">Image to PDF</a>
+            <a href="/blog" class="nav-link active-nav-link">Blog</a>
+            <a href="/about" class="nav-link">About</a>
+            <a href="/contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Article Content -->
+    <main>
+        <article class="blog-post-article">
+            <a href="/blog" class="blog-post-nav-back">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to all articles
+            </a>
+
+            <header class="blog-post-header">
+                <span class="blog-card-badge">Guides</span>
+                <h1 class="blog-post-title">Photo and Signature Size Problems on Online Forms (How to Fix Them)</h1>
+                <div class="blog-post-meta">
+                    <span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        2026-11-28
+                    </span>
+                    <span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        6 min read
+                    </span>
+                    <span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        ImageResizer Team
+                    </span>
+                </div>
+            </header>
+
+            <div class="blog-post-body">
+<p>When an online form rejects a photo or handwritten signature, the failure almost always traces back to five technical mismatches: file size exceeding a strict KB cap (or falling below a minimum threshold), cropping creating a bloated PNG file, choosing PNG or WebP instead of JPG, confusing 1,024-byte KB units, or entering wrong pixel Width and Height bounds. You can resolve every one of these issues locally in your browser using our <a href="https://www.freeeimageresizer.com/">Image Resizer</a> without uploading personal documents to external servers.</p>
+<p>Submitting portraits and signatures to application portals, scholarships, and registration forms often turns frustrating when vague messages simply read "Invalid file" or "Size out of range." Understanding how portal validators inspect bytes, dimensions, and formats turns repeated trial and error into a predictable process.</p>
+<h2>Problem 1: File weighs slightly too much (or fails a minimum size check)</h2>
+<p>Many portal validators check exact byte counts rather than rounded kilobytes shown briefly in mobile galleries. Remember that operating systems like Windows file properties define 1 KB as 1,024 bytes, not 1,000 bytes, so a 20 KB limit equals 20,480 bytes and a 50 KB limit equals 51,200 bytes.</p>
+<p>In our own tests starting from a 4000×3000 pixel JPG camera photo weighing 1,453,802 bytes:</p>
+<ul>
+<li>Targeting 20 KB in JPG produced 19,152 bytes (1216×912 pixels)</li>
+<li>Targeting 30 KB in JPG produced 31,001 bytes (1753×1314 pixels)</li>
+<li>Targeting 50 KB in JPG produced 52,862 bytes (2662×1996 pixels)</li>
+<li>Targeting 100 KB in JPG produced 100,609 bytes</li>
+<li>Targeting 200 KB in JPG produced 204,074 bytes</li>
+</ul>
+<p>Because the compressor searches discrete JPG quality levels and pixel scaling steps instead of truncating bytes artificially, outputs across our JPG and WebP tests landed anywhere from 12% below to 6.8% above the typed target. Notice that 52,862 bytes exceeds a strict 51,200 byte cap even though we entered 50 KB, and 31,001 bytes sits slightly above 30 KB (30,720 bytes).</p>
+<p>Fix for slightly oversized files: Enter a slightly lower margin in Target file size (optional). Type 18 or 19 for a strict 20 KB form, 45 for a strict 50 KB limit, or 90 for a tight 100 KB upload, select KB, and click Process Image. You can see specific advice for each tier in our guides to <a href="https://www.freeeimageresizer.com/blog/reduce-image-size-to-20-kb">reduce an image to 20 KB</a>, <a href="https://www.freeeimageresizer.com/blog/reduce-image-size-to-50-kb">reduce image size to 50 KB</a>, and <a href="https://www.freeeimageresizer.com/blog/how-to-resize-image-to-100-kb">how to resize an image to 100 KB</a>.</p>
+<p>Fix for files below a minimum limit: Some portals demand at least 10 KB or 20 KB so signatures are not unreadable. A small file cannot be inflated into a larger clean photo using Target file size (optional). In our test on an already compact screenshot measuring 242,571 bytes, setting targets of 500 KB and 1 MB left the file unchanged at 242,571 bytes. If a tight crop produced too few kilobytes, re-shoot your portrait or signature closer up in sharp daylight rather than compressing an already tiny screenshot.</p>
+<h2>Problem 2: Cropping made the file dramatically larger instead of smaller</h2>
+<p>Cutting away clutter around a portrait or signature logically feels like it should reduce file size, yet many users are surprised when a cropped image balloons past the portal limit. That happens whenever cropping exports a lossless PNG file from a compressed JPG original.</p>
+<p>Using our <a href="https://www.freeeimageresizer.com/crop">Crop Image</a> page works great for framing clean portraits and signatures: click Upload Image, select an aspect ratio like 1:1 or Free, position the box tightly around the face or ink strokes, and click Download Crop. That utility always saves a lossless file named cropped-image.png so no extra compression artifacts damage your edges during cropping.</p>
+<p>Here is what we measured when cropping different subjects:</p>
+<ul>
+<li>Cropping and scaling to a 400×400 output produced cropped-image.png at 15,402 bytes</li>
+<li>Cropping our 4000×3000 pixel JPG photo (1,453,802 bytes) at a 1:1 ratio created a 3000×3000 PNG measuring 4,713,869 bytes</li>
+</ul>
+<p>Notice how a 1,453,802 byte JPG jumped more than threefold to 4,713,869 bytes purely from switching from compressed JPG to lossless 3000×3000 PNG. If you try uploading that cropped-image.png directly to an online portal, it will fail both size limits and often format checks.</p>
+<p>Fix: Treat cropping as step one, not the final file. After clicking Download Crop, open cropped-image.png in the main Image Resizer with Select Images, choose JPG under Format in Output, enter your target KB or pixel dimensions, click Process Image, and save the finished JPG via Download.</p>
+<h2>Problem 3: PNG refuses to compress under strict limits, or WebP gets rejected</h2>
+<p>Portals frequently reject uploads because of format behavior rather than user error. Older form servers typically accept JPG or JPEG exclusively, while rejecting WebP even when WebP weighs slightly less or displays slightly crisper edges (for example, our 20 KB WebP test hit 20,576 bytes at 1267×950 pixels).</p>
+<p>Meanwhile, exporting full-color photographs or phone scans as PNG creates severe size bottlenecks:</p>
+<ul>
+<li>Targeting 100 KB in PNG on our 4000×3000 test photo reduced pixels to 392×294 and still produced 194,225 bytes</li>
+<li>Targeting 20 KB in PNG on the same photo shrunk pixels down to 205×153 and still weighed 61,667 bytes</li>
+</ul>
+<p>Web browsers lack a lossy quality dial for PNG encoding, meaning every pixel stays lossless. To compensate for a tight Target file size (optional), the resizer shrinks width and height aggressively, yet detailed photographs still exceed 20 KB or 100 KB at tiny pixel resolutions.</p>
+<p>Fix: Under Output, always pick JPG in Format when a portal permits JPG or JPEG. If you already saved PNG or WebP images from screenshots or messaging apps, switch them beforehand or during export using Format or our <a href="https://www.freeeimageresizer.com/convert">Convert Image</a> tool.</p>
+<h2>Problem 4: Stretched proportions, rejected pixel bounds, or blurry signatures</h2>
+<p>Even when your byte weight fits cleanly, forms check exact Width, Height, or aspect ratio constraints. Typing mismatched width and height without planning can distort faces or squish signatures vertically.</p>
+<p>Using Resize by cleanly solves dimension rejections. Inside the Resize column on Image Resizer, open the Resize by control to enter exact Width and Height values. When we kept proportions natural and entered Width 2000 on our 4000×3000 photo, the resizer output clean 2000×1500 pixels with zero stretching. If your form insists on exact mismatched bounds (for example square 400×400 or narrow rectangular signature boxes), frame that matching aspect ratio first on Crop Image using the preset options or Free selection before resizing Width and Height.</p>
+<p>Signatures also blur easily when users snap them from far away across a desk. Follow these habits for crisp signatures:</p>
+<ul>
+<li>Write cleanly with dark blue or black ink on unlined white paper</li>
+<li>Photograph directly from overhead in bright, even light so shadows do not darken half the background</li>
+<li>Crop tightly around the signature margins first with Crop Image before compressing, so blank paper never steals bytes from the ink lines</li>
+<li>Always compress once from your original high-resolution capture instead of re-compressing an old low-quality copy</li>
+</ul>
+<h2>Problem 5: Confusing image uploads with scanned document PDFs</h2>
+<p>Occasionally a portal asks for JPG photos in portrait fields while asking for multi-page supporting records in PDF format under strict megabyte caps. Trying to push five high-resolution pages into one tiny PDF fails when scans start unnecessarily huge. Our <a href="https://www.freeeimageresizer.com/compress">Image Compressor</a> (currently supporting PDFs on the English page alongside regular images) lets you enter Target file size (optional) and compresses PDF pages directly inside your browser for compact document attachments.</p>
+<h2>Keep sensitive portraits and signatures off remote servers</h2>
+<p>Forms require sensitive portraits, official correspondence, and real handwritten signatures. Our entire suite processes pixels inside your own browser memory so your documents never reach outside storage or third-party servers. You can review every privacy detail and available page inside our <a href="https://www.freeeimageresizer.com/blog/welcome-to-freeeimageresizer">welcome guide</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>Why did my cropped image turn out larger than the original JPG photo?</h3>
+<p>Our Crop Image utility saves cropped-image.png as a lossless PNG so your framing retains full sharpness. When we cropped a 4000×3000 JPG of 1,453,802 bytes to 1:1, the resulting 3000×3000 PNG weighed 4,713,869 bytes. Open cropped-image.png in the main Image Resizer with Select Images, set Format to JPG under Output, and resize to your target KB or pixel dimensions.</p>
+<h3>Why didn't Target file size enlarge my small screenshot up to 500 KB or 1 MB?</h3>
+<p>Resizing compresses big files downward but never invents extra data to inflate a small file. When we ran an already small 242,571 byte screenshot with targets of 500 KB and 1 MB, it stayed at 242,571 bytes. If a portal demands a larger minimum size, capture a fresh higher-resolution photo or scan with lighter cropping margins.</p>
+<h3>Why did my 20 KB or 50 KB file still fail the portal's limit?</h3>
+<p>Because 1 KB equals 1,024 bytes and our compressor checks discrete quality and scaling steps, outputs ranged from 12% below to 6.8% above the target across JPG and WebP tests (for instance 52,862 bytes at a 50 KB target, or 20,576 bytes in WebP at 20 KB). Type a lower number like 18, 45, or 90 in Target file size (optional) and check exact file properties before uploading.</p>
+<h3>Does this website upload my photo or signature to a server?</h3>
+<p>No, all cropping, pixel resizing, and file compression occur strictly inside your browser memory, and your personal files are never transmitted to any server.</p>
+            </div>
+
+
+
+            <div class="blog-related-section">
+                <h2 class="blog-related-heading">Related Guides</h2>
+                <div class="blog-grid">
+                    <a href="/blog/reduce-image-size-to-20-kb" class="blog-card">
+                        <div class="blog-card-top">
+                            <span class="blog-card-badge">Guides</span>
+                            <span class="blog-card-date">2026-11-28</span>
+                        </div>
+                        <h3 class="blog-card-title">How to Reduce an Image to 20 KB Online Without Uploading</h3>
+                        <p class="blog-card-excerpt">Reduce a photo or signature to 20 KB directly in your browser. Tested JPG, WebP, and PNG results with clear steps for tight upload portals.</p>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-reading-time">5 min read</span>
+                            <span class="blog-card-link-text">Read Guide &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/blog/jpg-vs-png-vs-webp" class="blog-card">
+                        <div class="blog-card-top">
+                            <span class="blog-card-badge">Guides</span>
+                            <span class="blog-card-date">2026-10-25</span>
+                        </div>
+                        <h3 class="blog-card-title">JPG vs PNG vs WebP: Which Image Format Should You Choose?</h3>
+                        <p class="blog-card-excerpt">Learn when to choose JPG, PNG, or WebP. Practical guide for photos, screenshots, logos, and websites, with easy format conversion steps.</p>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-reading-time">5 min read</span>
+                            <span class="blog-card-link-text">Read Guide &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/blog/convert-png-to-jpg" class="blog-card">
+                        <div class="blog-card-top">
+                            <span class="blog-card-badge">Guides</span>
+                            <span class="blog-card-date">2026-10-25</span>
+                        </div>
+                        <h3 class="blog-card-title">How to Convert PNG to JPG Online (Free, in Your Browser)</h3>
+                        <p class="blog-card-excerpt">Learn how to convert PNG to JPG online in your browser. Understand transparency changes, file size optimization, and steps without uploading photos.</p>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-reading-time">4 min read</span>
+                            <span class="blog-card-link-text">Read Guide &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-columns">
+                <div class="footer-col footer-col-brand">
+                    <div class="footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                            <circle cx="14" cy="14" r="14" fill="#6366f1" />
+                            <path d="M9 11.5C9 10.1193 10.1193 9 11.5 9H16.5C17.8807 9 19 10.1193 19 11.5V16.5C19 17.8807 17.8807 19 16.5 19H11.5C10.1193 19 9 17.8807 9 16.5V11.5Z" stroke="white" stroke-width="1.5" />
+                            <path d="M9 15L12.293 11.707C12.683 11.317 13.317 11.317 13.707 11.707L19 17" stroke="white" stroke-width="1.5" stroke-linecap="round" />
+                            <circle cx="16" cy="12" r="1" fill="white" />
+                        </svg>
+                        <span>ImageResizer</span>
+                    </div>
+                    <p class="footer-text">Free online image resizer &amp; cropper. Process images entirely in your browser.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Tools</h4>
+                    <a href="/" class="footer-link">Image Resizer</a>
+                    <a href="/crop" class="footer-link">Crop Image</a>
+                    <a href="/compress" class="footer-link">Image Compressor</a>
+                    <a href="/convert" class="footer-link">Converter</a>
+                    <a href="/watermark" class="footer-link">Watermark Adder</a>
+                    <a href="/image-to-pdf" class="footer-link">Image to PDF</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Guides</h4>
+                    <a href="/instagram-image-resizer" class="footer-link">Instagram Resizer</a>
+                    <a href="/passport-photo-resizer" class="footer-link">Passport Photo</a>
+                    <a href="/compress-image-without-losing-quality" class="footer-link">Compress Guide</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Company</h4>
+                    <a href="/about" class="footer-link">About Us</a>
+                    <a href="/contact" class="footer-link">Contact Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Legal</h4>
+                    <a href="/privacy" class="footer-link">Privacy Policy</a>
+                    <a href="/terms" class="footer-link">Terms &amp; Conditions</a>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; 2026 ImageResizer. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+    (function() {
+        const hamburger = document.querySelector('.nav-hamburger');
+        const nav = document.querySelector('.header-nav');
+        if (!hamburger || !nav) return;
+
+        function toggleMenu() {
+            const isOpen = nav.classList.toggle('is-open');
+            hamburger.setAttribute('aria-expanded', isOpen);
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+        }
+
+        function closeMenu() {
+            nav.classList.remove('is-open');
+            hamburger.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        hamburger.addEventListener('click', toggleMenu);
+        nav.querySelectorAll('a, span').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+        document.addEventListener('click', (e) => {
+            if (nav.classList.contains('is-open') && !nav.contains(e.target) && !hamburger.contains(e.target)) {
+                closeMenu();
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && nav.classList.contains('is-open')) closeMenu();
+        });
+    })();
+    </script>
+</body>
+
+</html>
