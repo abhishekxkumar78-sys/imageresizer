@@ -19,6 +19,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const targetFileSizeUnit = document.getElementById('targetFileSizeUnit');
     const targetFileSizeField = targetFileSize ? targetFileSize.closest('.setting-field') : null;
 
+    const defaultImageFormat = formatSelect ? (formatSelect.getAttribute('data-default-format') || '') : '';
+    const initialImageOptionsHtml = formatSelect ? formatSelect.innerHTML : '';
+    const initialDownloadBtnText = downloadBtn ? downloadBtn.textContent.trim() : 'Download Converted File';
+    const formatLabelMap = { 'image/png': 'PNG', 'image/jpeg': 'JPG', 'image/webp': 'WEBP' };
+    if (formatSelect && defaultImageFormat && formatSelect.querySelector(`option[value="${defaultImageFormat}"]`)) {
+        formatSelect.value = defaultImageFormat;
+        if (targetFormatEl && formatLabelMap[defaultImageFormat]) {
+            targetFormatEl.textContent = formatLabelMap[defaultImageFormat];
+        }
+    }
+
     // Audio-specific elements
     let audioPreviewContainer = document.getElementById('audioPreviewContainer');
     let audioInputPreview = document.getElementById('audioInputPreview');
@@ -561,15 +572,25 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (targetSizeNotice) targetSizeNotice.style.display = 'none';
         if (downloadBtn) {
-            downloadBtn.textContent = 'Download Converted File';
+            downloadBtn.textContent = initialDownloadBtnText || 'Download Converted File';
             downloadBtn.style.display = 'block';
         }
 
-        formatSelect.innerHTML = `
+        if (formatSelect) {
+            const prevValue = formatSelect.value;
+            if (!formatSelect.querySelector('option[value="image/jpeg"]')) {
+                formatSelect.innerHTML = initialImageOptionsHtml || `
             <option value="image/png">PNG (.png) — Lossless, Transparent</option>
             <option value="image/jpeg">JPG / JPEG (.jpg) — Universal Photo Standard</option>
             <option value="image/webp">WebP (.webp) — Modern Web Format</option>
         `;
+                if (defaultImageFormat && formatSelect.querySelector(`option[value="${defaultImageFormat}"]`)) {
+                    formatSelect.value = defaultImageFormat;
+                }
+            } else if (prevValue && formatSelect.querySelector(`option[value="${prevValue}"]`)) {
+                formatSelect.value = prevValue;
+            }
+        }
     }
 
     function setupAudioUI() {
