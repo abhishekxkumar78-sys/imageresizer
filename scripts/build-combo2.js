@@ -305,7 +305,7 @@ const CONTENT = {
       ],
       notes: [
         'White background fill: JPG does not support alpha transparency, so clear PNG pixels become solid white (#FFFFFF).',
-        'Smaller photo files: Photographs saved as large PNGs usually shrink substantially once encoded as JPG.',
+        'Often smaller for photos: In our measured photo conversion, the JPG was smaller. Some small PNGs can still produce a larger JPG.',
         'Optional KB target: If a site caps file size, enter your target in KB before clicking Download Converted File.'
       ],
       faqs: [
@@ -322,8 +322,8 @@ const CONTENT = {
           a: 'Yes. Enter a number in Target File Size (Optional) inside Format Conversion Settings and the converter adjusts JPG quality toward that KB target.'
         },
         {
-          q: 'Can I convert transparent PNG logos back to PNG or WebP?',
-          a: 'Yes. Switch Convert To to PNG (.png) or WebP (.webp) if you decide to keep transparency instead of exporting a JPG.'
+          q: 'Can I keep the transparency instead?',
+          a: 'Yes. Choose PNG or WebP as the output format before saving; both support transparency.'
         }
       ]
     },
@@ -342,7 +342,7 @@ const CONTENT = {
       ],
       notes: [
         'Fondo blanco automático: JPG no admite transparencia alfa, así que los píxeles transparentes pasan a blanco (#FFFFFF).',
-        'Menor peso en fotos: Las fotografías guardadas en PNG suelen reducir mucho su peso al exportarse como JPG.',
+        'Menor tamaño en fotos: En una conversión medida, el JPG de una foto quedó más pequeño. Algunos PNG pequeños aún pueden generar un JPG más grande.',
         'Límite en KB opcional: Si necesitas ajustarte a un peso máximo, introduce los KB en Ajustes de conversión antes de descargar.'
       ],
       faqs: [
@@ -359,8 +359,8 @@ const CONTENT = {
           a: 'Sí. En Ajustes de conversión puedes escribir un valor en Tamaño objetivo (opcional) para adaptar la compresión JPG.'
         },
         {
-          q: '¿Puedo cambiar a WebP o volver a PNG desde esta página?',
-          a: 'Sí. En el selector Convertir a puedes elegir JPG, PNG o WebP en cualquier momento después de cargar la imagen.'
+          q: '¿Puedo conservar la transparencia?',
+          a: 'Sí. Elige PNG o WebP como formato de salida antes de guardar; ambos admiten transparencia.'
         }
       ]
     },
@@ -379,7 +379,7 @@ const CONTENT = {
       ],
       notes: [
         'Fundo branco sólido: O formato JPG não aceita transparência, então o sistema pinta pixels transparentes de branco (#FFFFFF).',
-        'Arquivos mais leves para fotos: Fotos pesadas salvas em PNG costumam ficar bem menores ao virar JPG.',
+        'Menor para fotos: Na conversão medida, o JPG de uma foto ficou menor. Alguns PNGs pequenos ainda podem gerar um JPG maior.',
         'Ajuste de KB opcional: Informe o limite em Tamanho desejado (opcional) para ajustar a saída antes de baixar.'
       ],
       faqs: [
@@ -396,8 +396,8 @@ const CONTENT = {
           a: 'Sim. Em Ajustes de conversão, preencha Tamanho desejado (opcional) em KB para ajustar a qualidade da saída.'
         },
         {
-          q: 'Posso mudar o formato de saída para WebP ou PNG aqui?',
-          a: 'Sim. Depois de abrir o arquivo, você pode trocar a opção em Converter para entre JPG, PNG e WebP.'
+          q: 'Posso manter a transparência?',
+          a: 'Sim. Escolha PNG ou WebP como formato de saída antes de salvar; os dois mantêm a transparência.'
         }
       ]
     },
@@ -416,7 +416,7 @@ const CONTENT = {
       ],
       notes: [
         'Fond blanc appliqué : Le format JPG ne gère pas la transparence, donc les zones transparentes prennent la couleur #FFFFFF.',
-        'Poids réduit sur photo : Une photographie enregistrée en PNG pèse souvent bien moins lourd une fois convertie en JPG.',
+        'Souvent plus léger pour les photos : Dans une conversion mesurée, le JPG d’une photo était plus petit. Certains petits PNG peuvent tout de même produire un JPG plus volumineux.',
         'Option taille cible : Indiquez une valeur en KB dans Taille cible (facultatif) avant de télécharger le résultat.'
       ],
       faqs: [
@@ -433,8 +433,8 @@ const CONTENT = {
           a: 'Oui. Remplissez le champ Taille cible (facultatif) en KB dans les réglages de conversion pour ajuster le poids de sortie.'
         },
         {
-          q: 'Puis-je aussi exporter en WebP ou garder le format PNG ?',
-          a: 'Oui. Le menu Convertir en vous laisse choisir librement entre JPG, PNG et WebP après chargement.'
+          q: 'Puis-je conserver la transparence ?',
+          a: 'Oui. Choisissez PNG ou WebP comme format de sortie avant l’enregistrement ; les deux prennent en charge la transparence.'
         }
       ]
     },
@@ -453,7 +453,7 @@ const CONTENT = {
       ],
       notes: [
         'Weißer Hintergrund: JPG speichert keine Transparenz, daher werden durchsichtige Pixel automatisch mit Weiß (#FFFFFF) gefüllt.',
-        'Kleinere Fotodateien: Als PNG gespeicherte Fotos fallen im JPG-Format meist spürbar kleiner aus.',
+        'Oft kleiner bei Fotos: Bei einer gemessenen Fotokonvertierung war die JPG-Datei kleiner. Manche kleinen PNGs können trotzdem ein größeres JPG ergeben.',
         'Optionale KB-Vorgabe: Geben Sie bei Bedarf unter Zielgröße (optional) einen KB-Wert ein.'
       ],
       faqs: [
@@ -470,8 +470,8 @@ const CONTENT = {
           a: 'Ja. Geben Sie in den Konvertierungseinstellungen unter Zielgröße (optional) Ihren gewünschten KB-Wert an.'
         },
         {
-          q: 'Kann ich hier bei Bedarf auch WebP oder PNG wählen?',
-          a: 'Ja. Im Auswahlfeld Konvertieren in können Sie jederzeit zwischen JPG, PNG und WebP wechseln.'
+          q: 'Kann ich die Transparenz beibehalten?',
+          a: 'Ja. Wählen Sie vor dem Speichern PNG oder WebP als Ausgabeformat; beide unterstützen Transparenz.'
         }
       ]
     },
@@ -490,7 +490,7 @@ const CONTENT = {
       ],
       notes: [
         'सफेद बैकग्राउंड: JPG पारदर्शिता सपोर्ट नहीं करता, इसलिए खाली हिस्से अपने आप सफेद (#FFFFFF) हो जाते हैं।',
-        'फोटो का छोटा साइज: बड़ी PNG फोटो को JPG में बदलने पर फाइल साइज आम तौर पर काफी कम हो जाता है।',
+        'फ़ोटो के लिए अक्सर छोटा: मापे गए फ़ोटो रूपांतरण में JPG फ़ाइल छोटी थी। कुछ छोटे PNG से फिर भी बड़ी JPG फ़ाइल बन सकती है।',
         'KB लक्ष्य सेट करें: अगर कहीं सीमित साइज चाहिए, तो कन्वर्ज़न सेटिंग्स में लक्ष्य फ़ाइल साइज भरें।'
       ],
       faqs: [
@@ -507,8 +507,8 @@ const CONTENT = {
           a: 'हां। कन्वर्ज़न सेटिंग्स में लक्ष्य फ़ाइल साइज (वैकल्पिक) बॉक्स में KB मान डालकर आउटपुट साइज नियंत्रित कर सकते हैं।'
         },
         {
-          q: 'क्या मैं यहीं से PNG या WebP में भी बदल सकता हूं?',
-          a: 'हां। फाइल चुनने के बाद आप इसमें बदलें मेन्यू से JPG, PNG या WebP चुन सकते हैं।'
+          q: 'क्या पारदर्शिता बनाए रखी जा सकती है?',
+          a: 'हाँ। सेव करने से पहले आउटपुट फ़ॉर्मेट के रूप में PNG या WebP चुनें; दोनों पारदर्शिता रखते हैं।'
         }
       ]
     },
@@ -527,7 +527,7 @@ const CONTENT = {
       ],
       notes: [
         'Latar putih otomatis: Format JPG tidak mendukung transparansi, sehingga piksel bening diisi warna putih (#FFFFFF).',
-        'Ukuran foto lebih ringkas: Foto yang disimpan sebagai PNG umumnya menyusut jauh saat diubah ke JPG.',
+        'Sering lebih kecil untuk foto: Dalam konversi foto yang diukur, file JPG lebih kecil. Beberapa PNG kecil tetap dapat menghasilkan JPG yang lebih besar.',
         'Target KB opsional: Masukkan angka pada Target Ukuran File (Opsional) sebelum mengunduh hasilnya.'
       ],
       faqs: [
@@ -544,8 +544,8 @@ const CONTENT = {
           a: 'Ya. Isi kolom Target Ukuran File (Opsional) di Pengaturan konversi dalam satuan KB sebelum mengunduh.'
         },
         {
-          q: 'Bisakah saya mengganti target ke WebP atau PNG di halaman ini?',
-          a: 'Ya. Setelah gambar dimuat, menu Konversi ke tetap memungkinkan Anda memilih JPG, PNG, atau WebP.'
+          q: 'Bisakah saya mempertahankan transparansi?',
+          a: 'Ya. Pilih PNG atau WebP sebagai format keluaran sebelum menyimpan; keduanya mendukung transparansi.'
         }
       ]
     }
@@ -555,7 +555,7 @@ const CONTENT = {
       shortLabel: 'JPG to PNG',
       h1: 'JPG to PNG Converter',
       title: 'JPG to PNG Converter Free Online - ImageResizer',
-      description: 'Convert JPG to PNG locally in your browser with PNG preselected. Creates an uncompressed-alpha PNG copy with zero server uploads.',
+      description: 'Convert JPG to PNG in your browser with PNG preselected. Nothing is uploaded.',
       intro: 'This page saves JPG photos in PNG format inside your browser with PNG preselected as the output. Exporting a JPG as PNG creates a valid .png file for tools or portals that require PNG uploads, though it does not bring back detail lost when the JPG was saved.',
       dropTitle: 'Drop a JPG image to convert it to PNG',
       featureList: 'Browser-based JPG to PNG conversion, preselected PNG output, optional target size control, private local processing',
@@ -565,7 +565,7 @@ const CONTENT = {
         'Click Download Converted File to save your .png copy locally.'
       ],
       notes: [
-        'Larger file size: Because JPG relies on compressed blocks and PNG encodes pixel grids directly, the PNG output is usually noticeably larger than the source JPG.',
+        'Larger files: PNG keeps the current pixels without adding JPG’s lossy compression, so a PNG copy of a photo is often larger than the JPG.',
         'Does not undo past JPG artifacts: Converting JPG to PNG avoids further JPG re-compression on future edits, but it cannot recover detail already discarded in the original JPG.',
         'When it helps: Useful when software or a form rejects .jpg uploads and asks specifically for a .png file.'
       ],
@@ -576,7 +576,7 @@ const CONTENT = {
         },
         {
           q: 'Why is the output PNG file larger than my JPG?',
-          a: 'JPG discards subtle color variation to save space, while PNG stores full pixel rows and compression filters. For photos, a PNG copy is usually heavier than the JPG input.'
+          a: 'PNG keeps the current pixels without JPG’s lossy compression. A PNG copy of a photo is often larger than the JPG.'
         },
         {
           q: 'Are my JPG photos uploaded anywhere?',
@@ -592,7 +592,7 @@ const CONTENT = {
       shortLabel: 'JPG a PNG',
       h1: 'Convertidor de JPG a PNG',
       title: 'Convertidor de JPG a PNG gratis - ImageResizer',
-      description: 'Convierte JPG a PNG localmente en tu navegador con PNG preseleccionado. Genera un archivo .png listo para portales sin subir fotos.',
+      description: 'Convierte JPG a PNG en tu navegador con PNG preseleccionado. No se suben tus imágenes.',
       intro: 'Esta herramienta guarda tus fotos JPG en formato PNG desde el navegador, con PNG ya elegido en la salida. Sirve cuando una plataforma o editor exige un archivo .png, aunque no recupera detalle ya perdido al comprimir el JPG original.',
       dropTitle: 'Suelta una imagen JPG para convertirla a PNG',
       featureList: 'Conversión local de JPG a PNG, salida PNG preseleccionada, procesamiento privado en el navegador',
@@ -602,7 +602,7 @@ const CONTENT = {
         'Pulsa Descargar archivo convertido para guardar el archivo .png.'
       ],
       notes: [
-        'Mayor tamaño de archivo: Al guardar la rejilla de píxeles sin descartes JPG nuevos, el PNG resultante suele pesar más que el JPG inicial.',
+        'Archivos más grandes: PNG conserva los píxeles actuales sin añadir la compresión con pérdida de JPG, así que una copia PNG de una foto suele ser más grande que el JPG.',
         'No repara compresión previa: Pasar a PNG evita otra ronda de compresión JPG en futuras ediciones, pero mantiene el aspecto del JPG de partida.',
         'Cuándo resulta útil: Resulta práctico si un editor de diseño o formulario web solicita explícitamente formato .png.'
       ],
@@ -613,7 +613,7 @@ const CONTENT = {
         },
         {
           q: '¿Por qué pesa más el PNG que el JPG original?',
-          a: 'JPG reduce datos fotográficos para ocupar menos espacio, mientras que PNG conserva la información completa de píxeles y suele generar archivos mayores en fotografías.'
+          a: 'PNG conserva los píxeles actuales sin la compresión con pérdida de JPG. La copia PNG de una foto suele ser más grande que el JPG.'
         },
         {
           q: '¿Se suben mis imágenes JPG a un servidor?',
@@ -629,7 +629,7 @@ const CONTENT = {
       shortLabel: 'JPG para PNG',
       h1: 'Conversor de JPG para PNG',
       title: 'Conversor de JPG para PNG grátis - ImageResizer',
-      description: 'Converta JPG para PNG direto no navegador com PNG pré-selecionado. Gera um arquivo .png sem enviar suas imagens.',
+      description: 'Converta JPG para PNG no navegador com PNG pré-selecionado. Nada é enviado.',
       intro: 'Esta página transforma arquivos JPG em PNG no próprio navegador, já com PNG escolhido como formato de saída. O arquivo .png atende sistemas que exigem essa extensão, embora não recupere detalhes perdidos quando o JPG original foi criado.',
       dropTitle: 'Solte uma imagem JPG para converter em PNG',
       featureList: 'Conversão local de JPG para PNG, saída PNG pré-selecionada, processamento no navegador sem upload',
@@ -639,7 +639,7 @@ const CONTENT = {
         'Clique em Baixar arquivo convertido para salvar seu arquivo .png.'
       ],
       notes: [
-        'Arquivo final maior: Como o PNG armazena os pixels sem aplicar nova redução de foto JPG, o arquivo salvo costuma ficar bem maior.',
+        'Arquivos maiores: PNG mantém os pixels atuais sem adicionar a compressão com perda do JPG, então uma cópia PNG de uma foto costuma ser maior que o JPG.',
         'Mantém o estado atual da foto: Virar PNG evita perda adicional ao salvar outra vez, sem restaurar marcas de compressão antigas do JPG.',
         'Quando usar: Útil quando aplicativos ou muitos portais exigem envio estritamente no formato .png.'
       ],
@@ -650,7 +650,7 @@ const CONTENT = {
         },
         {
           q: 'Por que o arquivo PNG gerado ficou maior que o JPG?',
-          a: 'O formato JPG descarta dados sutis da foto para reduzir o tamanho, enquanto o PNG preserva todos os pixels da tela e costuma gerar arquivos mais pesados.'
+          a: 'PNG mantém os pixels atuais sem a compressão com perda do JPG. Uma cópia PNG de uma foto costuma ser maior que o JPG.'
         },
         {
           q: 'Minhas fotos JPG saem do navegador durante o processo?',
@@ -666,7 +666,7 @@ const CONTENT = {
       shortLabel: 'JPG en PNG',
       h1: 'Convertisseur JPG en PNG',
       title: 'Convertisseur JPG en PNG gratuit - ImageResizer',
-      description: 'Convertissez JPG en PNG dans votre navigateur avec PNG présélectionné. Crée un fichier .png localement sans aucun envoi.',
+      description: 'Convertissez JPG en PNG dans votre navigateur avec PNG présélectionné. Rien n’est envoyé.',
       intro: 'Cet outil convertit vos photos JPG au format PNG directement dans votre navigateur avec PNG déjà sélectionné. Utile lorsqu\'un site ou un logiciel réclame un fichier .png, même si cela ne restaure pas les détails déjà perdus dans le JPG d\'origine.',
       dropTitle: 'Déposez une image JPG pour la convertir en PNG',
       featureList: 'Conversion locale JPG vers PNG, sortie PNG présélectionnée, traitement privé sur navigateur',
@@ -676,7 +676,7 @@ const CONTENT = {
         'Cliquez sur Télécharger le fichier converti pour enregistrer le PNG.'
       ],
       notes: [
-        'Fichier plus volumineux : PNG enregistre la grille de pixels complète et donne généralement un fichier plus lourd que le JPG de départ.',
+        'Fichiers plus volumineux : PNG conserve les pixels actuels sans ajouter la compression avec perte du JPG, donc une copie PNG d’une photo est souvent plus volumineuse que le JPG.',
         'Pas de réparation des artefacts JPG : Le passage en PNG évite d\'accumuler une nouvelle compression JPG lors de retouches, sans recréer les données perdues.',
         'Usage courant : Pratique pour préparer une photo avant ajout de transparence ou envoi vers de nombreux portails.'
       ],
@@ -687,7 +687,7 @@ const CONTENT = {
         },
         {
           q: 'Pourquoi le fichier PNG pèse-t-il plus lourd que le JPG ?',
-          a: 'Le format JPG compresse fortement les photos, alors que le PNG conserve chaque pixel sans simplification, augmentant souvent la taille du fichier.'
+          a: 'PNG conserve les pixels actuels sans la compression avec perte du JPG. Une copie PNG d’une photo est souvent plus volumineuse que le JPG.'
         },
         {
           q: 'Mes fichiers JPG sont-ils envoyés en ligne ?',
@@ -703,7 +703,7 @@ const CONTENT = {
       shortLabel: 'JPG in PNG',
       h1: 'JPG in PNG Konverter',
       title: 'JPG in PNG umwandeln kostenlos - ImageResizer',
-      description: 'JPG direkt im Browser in PNG umwandeln, PNG vorausgewählt. Erstellt eine .png-Datei lokal ohne Server-Upload.',
+      description: 'JPG im Browser in PNG umwandeln, PNG vorausgewählt. Es wird nichts hochgeladen.',
       intro: 'Dieses Werkzeug speichert Ihre JPG-Bilder direkt im Browser als PNG, wobei PNG bereits als Zielformat gewählt ist. Das hilft, wenn Programme oder viele Portale eine .png-Datei verlangen, auch wenn frühere JPG-Verluste damit nicht rückgängig gemacht werden.',
       dropTitle: 'JPG-Bild ablegen, um es in PNG umzuwandeln',
       featureList: 'Lokale JPG-zu-PNG-Konvertierung, PNG vorausgewählt, Browser-Verarbeitung ohne Upload',
@@ -713,7 +713,7 @@ const CONTENT = {
         'Klicken Sie auf Konvertierte Datei herunterladen, um die .png-Datei zu sichern.'
       ],
       notes: [
-        'Größere Datei: Da PNG das Pixelraster ohne erneute JPG-Reduktion speichert, fällt die PNG-Datei bei Fotos meist deutlich größer aus.',
+        'Größere Dateien: PNG behält die vorhandenen Pixel ohne zusätzliche verlustbehaftete JPG-Komprimierung bei. Eine PNG-Kopie eines Fotos ist oft größer als das JPG.',
         'Kein Rückgängigmachen von JPG-Artefakten: PNG verhindert weitere JPG-Verluste bei späteren Schritten, stellt aber keine früher verworfenen Bilddaten wieder her.',
         'Wann es sich eignet: Sinnvoll, wenn eine Anwendung oder Upload-Maske ausdrücklich .png statt .jpg fordert.'
       ],
@@ -724,7 +724,7 @@ const CONTENT = {
         },
         {
           q: 'Warum ist das PNG größer als die JPG-Ausgangsdatei?',
-          a: 'JPG spart Platz durch verlustbehaftete Kompression, während PNG alle Bildpunkte exakt ablegt und bei Fotos oft spürbar mehr Speicher benötigt.'
+          a: 'PNG behält die vorhandenen Pixel ohne verlustbehaftete JPG-Komprimierung bei. Eine PNG-Kopie eines Fotos ist oft größer als das JPG.'
         },
         {
           q: 'Werden meine JPG-Fotos auf fremde Server geladen?',
@@ -740,7 +740,7 @@ const CONTENT = {
       shortLabel: 'JPG से PNG',
       h1: 'JPG से PNG कन्वर्टर',
       title: 'JPG को PNG में बदलें ऑनलाइन फ्री - ImageResizer',
-      description: 'ब्राउज़र में JPG को PNG में बदलें, PNG पहले से चुना है। बिना अपलोड के .png फाइल बनाएं।',
+      description: 'ब्राउज़र में JPG को PNG में बदलें, PNG पहले से चुना है। कुछ भी अपलोड नहीं होता।',
       intro: 'यह पेज आपके ब्राउज़र में JPG फोटो को PNG में बदलता है और इसमें बदलें में PNG पहले से चुना होता है। जहां सिस्टम या कई पोर्टल खास तौर पर .png फाइल मांगते हैं वहां यह मददगार है, हालांकि यह पुरानी JPG में कम हो चुकी बारीकियां वापस नहीं लाता।',
       dropTitle: 'PNG में बदलने के लिए JPG इमेज यहां छोड़ें',
       featureList: 'ब्राउज़र में JPG से PNG कन्वर्ज़न, पहले से चुना PNG आउटपुट, बिना अपलोड लोकल प्रोसेसिंग',
@@ -750,7 +750,7 @@ const CONTENT = {
         'कन्वर्ट की गई फाइल डाउनलोड करें पर क्लिक करके .png सेव करें।'
       ],
       notes: [
-        'बड़ा फाइल साइज: PNG पिक्सल डेटा को अलग तरीके से सेव करता है, इसलिए फोटो का PNG साइज मूल JPG से आम तौर पर काफी ज्यादा होता है।',
+        'बड़ी फ़ाइलें: PNG मौजूदा पिक्सेल रखता है और JPG जैसा लॉसी कंप्रेशन नहीं जोड़ता, इसलिए फ़ोटो की PNG कॉपी अक्सर JPG से बड़ी होती है।',
         'पुरानी JPG कमी ठीक नहीं होती: PNG में सेव करने से अगली बार JPG कंप्रेशन नहीं जुड़ता, लेकिन पहले खोई हुई डीटेल वापस नहीं आती।',
         'कब काम आता है: जब कोई डिज़ाइन टूल या फॉर्म केवल .png अपलोड स्वीकार करे।'
       ],
@@ -761,7 +761,7 @@ const CONTENT = {
         },
         {
           q: 'कन्वर्ट होने के बाद PNG फाइल JPG से बड़ी क्यों हो जाती है?',
-          a: 'JPG जगह बचाने के लिए कुछ रंग जानकारी हटा देता है, जबकि PNG पिक्सल ग्रिड को पूरा रखता है जिससे फोटो फाइल आम तौर पर बड़ी बनती है।'
+          a: 'PNG मौजूदा पिक्सेल रखता है और JPG जैसा लॉसी कंप्रेशन नहीं जोड़ता। फ़ोटो की PNG कॉपी अक्सर JPG से बड़ी होती है।'
         },
         {
           q: 'क्या मेरी JPG इमेज कहीं अपलोड होती है?',
@@ -777,7 +777,7 @@ const CONTENT = {
       shortLabel: 'JPG ke PNG',
       h1: 'Konverter JPG ke PNG',
       title: 'Konverter JPG ke PNG Gratis Online - ImageResizer',
-      description: 'Ubah JPG ke PNG lokal di browser dengan PNG sudah terpilih. Menghasilkan file .png tanpa mengunggah foto.',
+      description: 'Ubah JPG ke PNG di browser dengan PNG sudah terpilih. Tidak ada yang diunggah.',
       intro: 'Halaman ini mengubah foto JPG menjadi PNG langsung di browser Anda dengan keluaran PNG sudah dipilih. Berguna saat aplikasi atau banyak portal mewajibkan format .png, meskipun konversi ini tidak memulihkan detail yang hilang saat JPG awal disimpan.',
       dropTitle: 'Tarik gambar JPG ke sini untuk diubah ke PNG',
       featureList: 'Konversi JPG ke PNG di browser, keluaran PNG terpilih otomatis, pemrosesan lokal tanpa unggah',
@@ -787,7 +787,7 @@ const CONTENT = {
         'Klik Unduh file terkonversi untuk menyimpan hasil .png.'
       ],
       notes: [
-        'Ukuran file lebih besar: Karena PNG menyimpan piksel tanpa kompresi foto JPG baru, ukuran hasil PNG biasanya jauh lebih besar daripada file JPG.',
+        'File lebih besar: PNG mempertahankan piksel yang ada tanpa menambahkan kompresi JPG yang lossy, jadi salinan PNG sebuah foto sering lebih besar daripada JPG.',
         'Tidak mengembalikan detail lama: Menyimpan ke PNG mencegah kompresi JPG berulang di edit berikutnya, tanpa memulihkan artefak JPG yang sudah ada.',
         'Kapan digunakan: Cocok saat aplikasi edit atau formulir meminta file khusus berekstensi .png.'
       ],
@@ -798,7 +798,7 @@ const CONTENT = {
         },
         {
           q: 'Mengapa file PNG hasilnya lebih besar daripada JPG asal?',
-          a: 'JPG memangkas variasi warna halus agar ukuran kecil, sedangkan PNG menyimpan data piksel lengkap sehingga ukuran file foto biasanya meningkat.'
+          a: 'PNG mempertahankan piksel yang ada tanpa kompresi JPG yang lossy. Salinan PNG sebuah foto sering lebih besar daripada JPG.'
         },
         {
           q: 'Apakah foto JPG saya diunggah ke server?',
@@ -827,8 +827,8 @@ const CONTENT = {
       ],
       notes: [
         'Transparency stays intact: Because PNG supports an alpha channel, transparent WebP stickers, logos, and cutouts stay transparent.',
-        'Wider compatibility: Desktop viewers, presentation apps, and many portals accept PNG when .webp fails to open.',
-        'Expect a larger file: WebP packs data tightly, so the exported PNG copy is normally noticeably larger than the source .webp.'
+        'Opening WebP: Some older editors and apps may not open .webp files, while a PNG copy can open in them.',
+        'Often larger: In our measured conversion, the PNG copy was larger than its WebP source.'
       ],
       faqs: [
         {
@@ -837,7 +837,7 @@ const CONTENT = {
         },
         {
           q: 'Why is the converted PNG file bigger than the WebP?',
-          a: 'WebP uses denser compression than PNG. Converting to PNG increases file size in exchange for broad compatibility with older tools and portals.'
+          a: 'WebP often uses stronger compression than PNG, so a PNG copy is often larger. In our measured conversion, it was larger.'
         },
         {
           q: 'Are my WebP images sent to a server?',
@@ -864,8 +864,8 @@ const CONTENT = {
       ],
       notes: [
         'Transparencia conservada: Los logotipos, iconos o recortes WebP con fondo transparente mantienen su canal alfa en PNG.',
-        'Compatibilidad amplia: Programas de oficina y muchos portales aceptan archivos PNG donde un .webp no se admite.',
-        'Peso mayor al de WebP: Como WebP comprime de forma muy compacta, el archivo PNG resultante suele ser bastante más grande.'
+        'Abrir WebP: Algunos editores y aplicaciones antiguos pueden no abrir archivos .webp; una copia PNG puede abrirse en ellos.',
+        'A menudo más grande: En la conversión medida, la copia PNG fue más grande que el WebP original.'
       ],
       faqs: [
         {
@@ -874,7 +874,7 @@ const CONTENT = {
         },
         {
           q: '¿Por qué el PNG resultante pesa más que el archivo WebP?',
-          a: 'WebP logra archivos muy compactos, mientras que PNG prioriza compatibilidad amplia y guarda más datos, aumentando el peso final.'
+          a: 'WebP suele comprimir más que PNG, por eso una copia PNG suele ser más grande. En la conversión medida, fue más grande.'
         },
         {
           q: '¿Mis archivos WebP salen de mi navegador?',
@@ -901,8 +901,8 @@ const CONTENT = {
       ],
       notes: [
         'Transparência preservada: Logotipos e recortes WebP continuam com fundo transparente ao virar PNG.',
-        'Mais compatível: Editores de texto, apresentações e muitos portais aceitam PNG quando o formato .webp é recusado.',
-        'Arquivo maior: O formato WebP compacta bastante os dados, por isso o PNG convertido costuma pesar mais.'
+        'Abrir WebP: Alguns editores e aplicativos antigos podem não abrir arquivos .webp; uma cópia PNG pode abrir neles.',
+        'Muitas vezes maior: Na conversão medida, a cópia PNG ficou maior que o WebP original.'
       ],
       faqs: [
         {
@@ -911,7 +911,7 @@ const CONTENT = {
         },
         {
           q: 'Por que o arquivo PNG fica maior que o WebP?',
-          a: 'O WebP gera arquivos mais compactos para a web, enquanto o PNG prioriza compatibilidade e costuma resultar em um arquivo mais pesado.'
+          a: 'WebP costuma comprimir mais que PNG, então uma cópia PNG costuma ser maior. Na conversão medida, ela ficou maior.'
         },
         {
           q: 'Minhas imagens WebP são enviadas a algum servidor?',
@@ -938,8 +938,8 @@ const CONTENT = {
       ],
       notes: [
         'Transparence conservée : Les logos et visuels WebP détourés conservent leur canal alpha intact en passant en PNG.',
-        'Meilleure prise en charge : Des logiciels bureautiques et de nombreux portails acceptent PNG alors qu\'ils refusent le .webp.',
-        'Taille de fichier en hausse : WebP étant très compact, l\'image PNG obtenue pèse généralement plus lourd.'
+        'Ouverture du WebP : Certains anciens éditeurs et applications ne peuvent pas ouvrir les fichiers .webp ; une copie PNG peut s’ouvrir dans ces applications.',
+        'Souvent plus volumineux : Dans la conversion mesurée, la copie PNG était plus volumineuse que le WebP source.'
       ],
       faqs: [
         {
@@ -948,7 +948,7 @@ const CONTENT = {
         },
         {
           q: 'Pourquoi le fichier PNG est-il plus lourd que le WebP ?',
-          a: 'Le format WebP compresse plus fortement les données pour le web. Le passage en PNG augmente le poids pour offrir une compatibilité plus large.'
+          a: 'WebP utilise souvent une compression plus forte que PNG, donc une copie PNG est souvent plus volumineuse. Dans la conversion mesurée, elle l’était.'
         },
         {
           q: 'Mes fichiers WebP sont-ils envoyés sur un serveur ?',
@@ -975,8 +975,8 @@ const CONTENT = {
       ],
       notes: [
         'Transparenz bleibt erhalten: Transparente WebP-Grafiken behalten beim Export als PNG ihren Alphakanal.',
-        'Breitere Unterstützung: Ältere Bildprogramme und viele Portale akzeptieren PNG dort, wo .webp abgelehnt wird.',
-        'Größere Ausgabedatei: Weil WebP sehr dicht packt, fällt die PNG-Datei in der Regel größer aus.'
+        'WebP öffnen: Manche ältere Bildprogramme und Apps können keine .webp-Dateien öffnen; eine PNG-Kopie lässt sich dort öffnen.',
+        'Oft größer: Bei der gemessenen Umwandlung war die PNG-Kopie größer als die WebP-Datei.'
       ],
       faqs: [
         {
@@ -985,7 +985,7 @@ const CONTENT = {
         },
         {
           q: 'Warum ist die PNG-Datei größer als das WebP-Original?',
-          a: 'WebP komprimiert Webgrafiken besonders kompakt. PNG liefert dafür hohe Kompatibilität bei entsprechend größerem Dateiumfang.'
+          a: 'WebP komprimiert oft stärker als PNG, daher ist eine PNG-Kopie oft größer. Bei der gemessenen Umwandlung war sie größer.'
         },
         {
           q: 'Werden meine WebP-Bilder hochgeladen?',
@@ -1012,8 +1012,8 @@ const CONTENT = {
       ],
       notes: [
         'पारदर्शिता बरकरार: लोगो और ट्रांसपेरेंट WebP स्टिकर PNG बनने के बाद भी पारदर्शी रहते हैं।',
-        'बेहतर सपोर्ट: कई ऑफिस प्रोग्राम और पोर्टल .webp के बजाय PNG फॉर्मेट आसानी से स्वीकार करते हैं।',
-        'फाइल साइज बढ़ सकता है: WebP काफी कॉम्पैक्ट होता है, इसलिए PNG आउटपुट आम तौर पर बड़ा बनता है।'
+        'WebP खोलना: कुछ पुराने एडिटर और ऐप .webp फ़ाइलें नहीं खोल पाते; उनमें PNG कॉपी खुल सकती है।',
+        'अक्सर बड़ी फ़ाइल: मापे गए रूपांतरण में PNG कॉपी, WebP स्रोत से बड़ी थी।'
       ],
       faqs: [
         {
@@ -1022,7 +1022,7 @@ const CONTENT = {
         },
         {
           q: 'कन्वर्ट हुई PNG फाइल WebP से बड़ी क्यों दिखती है?',
-          a: 'WebP वेब के लिए बहुत कॉम्पैक्ट डेटा रखता है, जबकि PNG व्यापक सपोर्ट के लिए बिना उस तरह की कटौती के डेटा सेव करता है।'
+          a: 'WebP अक्सर PNG से ज़्यादा कंप्रेशन करता है, इसलिए PNG कॉपी अक्सर बड़ी होती है। मापे गए रूपांतरण में भी वह बड़ी थी।'
         },
         {
           q: 'क्या मेरी WebP इमेज किसी सर्वर पर जाती है?',
@@ -1049,8 +1049,8 @@ const CONTENT = {
       ],
       notes: [
         'Transparansi terjaga: Logo atau gambar WebP transparan tetap memiliki latar bening setelah menjadi PNG.',
-        'Kompatibilitas lebih luas: Pengolah dokumen, aplikasi desain lawas, dan banyak portal menerima PNG saat .webp ditolak.',
-        'Ukuran file cenderung naik: WebP mengompresi data sangat rapat, jadi salinan PNG biasanya lebih besar.'
+        'Membuka WebP: Beberapa editor dan aplikasi lama mungkin tidak dapat membuka file .webp; salinan PNG dapat dibuka di aplikasi tersebut.',
+        'Sering lebih besar: Dalam konversi yang diukur, salinan PNG lebih besar daripada WebP sumber.'
       ],
       faqs: [
         {
@@ -1059,7 +1059,7 @@ const CONTENT = {
         },
         {
           q: 'Mengapa file PNG lebih besar daripada WebP asal?',
-          a: 'WebP memakai kompresi yang jauh lebih padat untuk web, sedangkan PNG memprioritaskan dukungan luas sehingga ukuran file meningkat.'
+          a: 'WebP sering memakai kompresi lebih kuat daripada PNG, jadi salinan PNG sering lebih besar. Dalam konversi yang diukur, ukurannya memang lebih besar.'
         },
         {
           q: 'Apakah gambar WebP saya diunggah ke server?',
@@ -1087,14 +1087,14 @@ const CONTENT = {
         'Click Download Converted File to save your .jpg photo.'
       ],
       notes: [
-        'Universal photo format: Saved WebP images from websites convert to .jpg for easy sharing, printing, and uploading across many portals.',
+        'Some print services, older programs, and upload forms only accept .jpg files.',
         'White fill behind transparency: If your WebP has a clear background, JPG output automatically fills those areas with white (#FFFFFF).',
         'Optional KB size control: Type a target size in Target File Size (Optional) when you need the JPG under a fixed limit.'
       ],
       faqs: [
         {
           q: 'Why convert WebP to JPG instead of keeping WebP?',
-          a: 'Although browsers show WebP well, print services, desktop software, and many portals still require standard .jpg files.'
+          a: 'Some print services, older programs, and upload forms only accept .jpg files.'
         },
         {
           q: 'What happens if my WebP has a transparent background?',
@@ -1124,14 +1124,14 @@ const CONTENT = {
         'Pulsa Descargar archivo convertido para guardar la imagen .jpg.'
       ],
       notes: [
-        'Compatibilidad estándar: Convierte descargas .webp en .jpg válidos para imprimir, enviar por correo y subir a muchos portales.',
+        'Algunos servicios de impresión, programas antiguos y formularios de carga solo aceptan archivos .jpg.',
         'Relleno blanco automático: Si el WebP tiene áreas transparentes, se rellenan con blanco (#FFFFFF) al guardar el JPG.',
         'Control de peso en KB: Usa Tamaño objetivo (opcional) en Ajustes de conversión si necesitas ajustar el peso final.'
       ],
       faqs: [
         {
           q: '¿Por qué pasar un archivo WebP a JPG?',
-          a: 'Muchos servicios de impresión, editores antiguos y muchos portales siguen pidiendo archivos .jpg en lugar de .webp.'
+          a: 'Algunos servicios de impresión, programas antiguos y formularios de carga solo aceptan archivos .jpg.'
         },
         {
           q: '¿Qué ocurre si la imagen WebP tiene fondo transparente?',
@@ -1161,14 +1161,14 @@ const CONTENT = {
         'Clique em Baixar arquivo convertido para salvar seu .jpg.'
       ],
       notes: [
-        'Formato aceito em toda parte: Fotos .webp baixadas da internet passam para .jpg para impressão, anexos e muitos portais.',
+        'Alguns serviços de impressão, programas antigos e formulários de envio só aceitam arquivos .jpg.',
         'Fundo branco se houver recorte: Como JPG não suporta transparência, partes vazadas recebem cor branca (#FFFFFF).',
         'Meta opcional em KB: Digite um valor em Tamanho desejado (opcional) antes de baixar o arquivo final.'
       ],
       faqs: [
         {
           q: 'Por que converter WebP para JPG em vez de manter WebP?',
-          a: 'Apesar de navegadores modernos exibirem WebP, gráficas, sistemas antigos e muitos portais ainda exigem arquivo .jpg.'
+          a: 'Alguns serviços de impressão, programas antigos e formulários de envio só aceitam arquivos .jpg.'
         },
         {
           q: 'O que acontece se o arquivo WebP tiver fundo transparente?',
@@ -1198,14 +1198,14 @@ const CONTENT = {
         'Cliquez sur Télécharger le fichier converti pour enregistrer le .jpg.'
       ],
       notes: [
-        'Large prise en charge : Les images WebP enregistrées depuis internet deviennent des .jpg acceptés pour l\'impression et par de nombreux portails.',
+        'Certains services d’impression, anciens programmes et formulaires d’envoi acceptent uniquement les fichiers .jpg.',
         'Remplissage blanc automatique : Si le WebP comporte des zones transparentes, elles sont peintes en blanc (#FFFFFF) avant l\'export JPG.',
         'Poids cible facultatif : Saisissez un seuil en KB dans Taille cible (facultatif) avant de télécharger.'
       ],
       faqs: [
         {
           q: 'Pourquoi transformer une image WebP en JPG ?',
-          a: 'Les bornes d\'impression, logiciels anciens et de nombreux portails en ligne demandent encore un fichier .jpg classique plutôt que .webp.'
+          a: 'Certains services d’impression, anciens programmes et formulaires d’envoi acceptent uniquement les fichiers .jpg.'
         },
         {
           q: 'Que se passe-t-il si mon image WebP est transparente ?',
@@ -1235,14 +1235,14 @@ const CONTENT = {
         'Klicken Sie auf Konvertierte Datei herunterladen, um die .jpg-Datei zu sichern.'
       ],
       notes: [
-        'Breite Nutzbarkeit: WebP-Downloads werden zu Standard-.jpg-Fotos für Fotodrucker, Anhänge und viele Portale.',
+        'Manche Druckdienste, ältere Programme und Upload-Formulare akzeptieren nur .jpg-Dateien.',
         'Weißer Hintergrund bei Transparenz: Durchsichtige Pixel im WebP ersetzt der Export automatisch durch reines Weiß (#FFFFFF).',
         'Optionale KB-Größe: Geben Sie in den Konvertierungseinstellungen bei Bedarf einen Zielwert in KB ein.'
       ],
       faqs: [
         {
           q: 'Warum sollte man WebP in JPG umwandeln?',
-          a: 'Viele Fotodienste, ältere Programme und viele Portale akzeptieren beim Upload weiterhin ausschließlich .jpg statt .webp.'
+          a: 'Manche Druckdienste, ältere Programme und Upload-Formulare akzeptieren nur .jpg-Dateien.'
         },
         {
           q: 'Was geschieht mit Transparenz in der WebP-Datei?',
@@ -1272,14 +1272,14 @@ const CONTENT = {
         'कन्वर्ट की गई फाइल डाउनलोड करें पर क्लिक करके .jpg सेव करें।'
       ],
       notes: [
-        'हर जगह आसान उपयोग: वेब से सेव की गई .webp तस्वीरें प्रिंट शॉप, ईमेल और कई पोर्टल के लिए .jpg बन जाती हैं।',
+        'कुछ प्रिंट सेवाएं, पुराने प्रोग्राम और अपलोड फ़ॉर्म सिर्फ़ .jpg फ़ाइलें स्वीकार करते हैं।',
         'पारदर्शी जगह सफेद रंग: अगर WebP का बैकग्राउंड खाली है, तो JPG सेव होते समय वहां सफेद (#FFFFFF) रंग भर जाता है।',
         'वैकल्पिक KB नियंत्रण: फाइल सीमित रखने के लिए कन्वर्ज़न सेटिंग्स में लक्ष्य फ़ाइल साइज भरें।'
       ],
       faqs: [
         {
           q: 'WebP को JPG में बदलने की जरूरत क्यों पड़ती है?',
-          a: 'ब्राउज़र WebP दिखा देते हैं, लेकिन कई प्रिंट सेवाएं, पुराने ऐप और कई पोर्टल अपलोड के लिए अब भी .jpg मांगते हैं।'
+          a: 'कुछ प्रिंट सेवाएं, पुराने प्रोग्राम और अपलोड फ़ॉर्म सिर्फ़ .jpg फ़ाइलें स्वीकार करते हैं।'
         },
         {
           q: 'अगर मेरी WebP इमेज में पारदर्शी बैकग्राउंड हो तो क्या होगा?',
@@ -1309,14 +1309,14 @@ const CONTENT = {
         'Klik Unduh file terkonversi untuk menyimpan foto .jpg Anda.'
       ],
       notes: [
-        'Dukungan luas: Gambar .webp dari internet berubah menjadi .jpg yang mudah dicetak, dibagikan, dan diunggah ke banyak portal.',
+        'Beberapa layanan cetak, program lama, dan formulir unggahan hanya menerima file .jpg.',
         'Pengisian putih otomatis: Jika WebP memiliki bagian transparan, hasil JPG mengisinya dengan putih (#FFFFFF).',
         'Opsi batas KB: Masukkan angka di Target Ukuran File (Opsional) sebelum mengunduh jika Anda butuh batas ukuran.'
       ],
       faqs: [
         {
           q: 'Mengapa mengubah WebP ke JPG alih-alih tetap WebP?',
-          a: 'Layanan cetak, perangkat lunak lama, dan banyak portal masih mewajibkan unggahan berformat .jpg daripada .webp.'
+          a: 'Beberapa layanan cetak, program lama, dan formulir unggahan hanya menerima file .jpg.'
         },
         {
           q: 'Bagaimana jika gambar WebP saya berlatar transparan?',

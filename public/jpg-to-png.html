@@ -15,16 +15,16 @@
      crossorigin="anonymous"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Convert JPG to PNG locally in your browser with PNG preselected. Creates an uncompressed-alpha PNG copy with zero server uploads.">
+    <meta name="description" content="Convert JPG to PNG in your browser with PNG preselected. Nothing is uploaded.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta property="og:title" content="JPG to PNG Converter Free Online - ImageResizer">
-    <meta property="og:description" content="Convert JPG to PNG locally in your browser with PNG preselected. Creates an uncompressed-alpha PNG copy with zero server uploads.">
+    <meta property="og:description" content="Convert JPG to PNG in your browser with PNG preselected. Nothing is uploaded.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.freeeimageresizer.com/jpg-to-png">
     <meta property="og:site_name" content="ImageResizer">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="JPG to PNG Converter Free Online - ImageResizer">
-    <meta name="twitter:description" content="Convert JPG to PNG locally in your browser with PNG preselected. Creates an uncompressed-alpha PNG copy with zero server uploads.">
+    <meta name="twitter:description" content="Convert JPG to PNG in your browser with PNG preselected. Nothing is uploaded.">
     <title>JPG to PNG Converter Free Online - ImageResizer</title>
     <link rel="canonical" href="https://www.freeeimageresizer.com/jpg-to-png" />
     <link rel="alternate" hreflang="x-default" href="https://www.freeeimageresizer.com/jpg-to-png" />
@@ -50,7 +50,7 @@
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "inLanguage": "en",
-  "description": "Convert JPG to PNG locally in your browser with PNG preselected. Creates an uncompressed-alpha PNG copy with zero server uploads.",
+  "description": "Convert JPG to PNG in your browser with PNG preselected. Nothing is uploaded.",
   "browserRequirements": "Requires JavaScript. Runs locally in your browser.",
   "featureList": "Browser-based JPG to PNG conversion, preselected PNG output, optional target size control, private local processing",
   "offers": {
@@ -83,7 +83,7 @@
       "name": "Why is the output PNG file larger than my JPG?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "JPG discards subtle color variation to save space, while PNG stores full pixel rows and compression filters. For photos, a PNG copy is usually heavier than the JPG input."
+        "text": "PNG keeps the current pixels without JPG’s lossy compression. A PNG copy of a photo is often larger than the JPG."
       }
     },
     {
@@ -271,7 +271,7 @@
 
             <h2 class="content-heading">What changes during conversion</h2>
             <ul style="padding-left:20px; margin-bottom:24px; color:var(--text-secondary); line-height:1.75;">
-                <li style="margin-bottom:8px;">Larger file size: Because JPG relies on compressed blocks and PNG encodes pixel grids directly, the PNG output is usually noticeably larger than the source JPG.</li>
+                <li style="margin-bottom:8px;">Larger files: PNG keeps the current pixels without adding JPG’s lossy compression, so a PNG copy of a photo is often larger than the JPG.</li>
                 <li style="margin-bottom:8px;">Does not undo past JPG artifacts: Converting JPG to PNG avoids further JPG re-compression on future edits, but it cannot recover detail already discarded in the original JPG.</li>
                 <li style="margin-bottom:8px;">When it helps: Useful when software or a form rejects .jpg uploads and asks specifically for a .png file.</li>
             </ul>
@@ -282,7 +282,7 @@
             <p>No. Converting JPG to PNG packages the existing pixels into a PNG file so you avoid another round of JPG compression, but it cannot restore lost detail from the original JPG.</p>
 
             <h3 style="font-size:18px; font-weight:700; color:var(--text-primary); margin-top:24px; margin-bottom:8px;">Why is the output PNG file larger than my JPG?</h3>
-            <p>JPG discards subtle color variation to save space, while PNG stores full pixel rows and compression filters. For photos, a PNG copy is usually heavier than the JPG input.</p>
+            <p>PNG keeps the current pixels without JPG’s lossy compression. A PNG copy of a photo is often larger than the JPG.</p>
 
             <h3 style="font-size:18px; font-weight:700; color:var(--text-primary); margin-top:24px; margin-bottom:8px;">Are my JPG photos uploaded anywhere?</h3>
             <p>No. Your browser reads the photo and builds the PNG locally through HTML5 Canvas with zero server uploads.</p>
