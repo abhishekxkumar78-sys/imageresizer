@@ -1087,7 +1087,7 @@ const CONTENT = {
         'Click Download Converted File to save your .jpg photo.'
       ],
       notes: [
-        'Some print services, older programs, and upload forms only accept .jpg files.',
+        'Common photo format: JPG is widely supported, making saved files easy to attach, print, or share.',
         'White fill behind transparency: If your WebP has a clear background, JPG output automatically fills those areas with white (#FFFFFF).',
         'Optional KB size control: Type a target size in Target File Size (Optional) when you need the JPG under a fixed limit.'
       ],
@@ -1124,7 +1124,7 @@ const CONTENT = {
         'Pulsa Descargar archivo convertido para guardar la imagen .jpg.'
       ],
       notes: [
-        'Algunos servicios de impresión, programas antiguos y formularios de carga solo aceptan archivos .jpg.',
+        'Formato fotográfico habitual: JPG cuenta con amplio soporte, por lo que resulta fácil adjuntar, imprimir o compartir el archivo.',
         'Relleno blanco automático: Si el WebP tiene áreas transparentes, se rellenan con blanco (#FFFFFF) al guardar el JPG.',
         'Control de peso en KB: Usa Tamaño objetivo (opcional) en Ajustes de conversión si necesitas ajustar el peso final.'
       ],
@@ -1161,7 +1161,7 @@ const CONTENT = {
         'Clique em Baixar arquivo convertido para salvar seu .jpg.'
       ],
       notes: [
-        'Alguns serviços de impressão, programas antigos e formulários de envio só aceitam arquivos .jpg.',
+        'Formato de foto comum: JPG tem suporte amplo, o que facilita anexar, imprimir ou compartilhar o arquivo.',
         'Fundo branco se houver recorte: Como JPG não suporta transparência, partes vazadas recebem cor branca (#FFFFFF).',
         'Meta opcional em KB: Digite um valor em Tamanho desejado (opcional) antes de baixar o arquivo final.'
       ],
@@ -1198,7 +1198,7 @@ const CONTENT = {
         'Cliquez sur Télécharger le fichier converti pour enregistrer le .jpg.'
       ],
       notes: [
-        'Certains services d’impression, anciens programmes et formulaires d’envoi acceptent uniquement les fichiers .jpg.',
+        'Format photo courant : JPG est largement pris en charge, ce qui facilite l’envoi par e-mail, l’impression et le partage.',
         'Remplissage blanc automatique : Si le WebP comporte des zones transparentes, elles sont peintes en blanc (#FFFFFF) avant l\'export JPG.',
         'Poids cible facultatif : Saisissez un seuil en KB dans Taille cible (facultatif) avant de télécharger.'
       ],
@@ -1235,7 +1235,7 @@ const CONTENT = {
         'Klicken Sie auf Konvertierte Datei herunterladen, um die .jpg-Datei zu sichern.'
       ],
       notes: [
-        'Manche Druckdienste, ältere Programme und Upload-Formulare akzeptieren nur .jpg-Dateien.',
+        'Gängiges Fotoformat: JPG wird breit unterstützt, sodass sich die Datei leicht anhängen, drucken oder teilen lässt.',
         'Weißer Hintergrund bei Transparenz: Durchsichtige Pixel im WebP ersetzt der Export automatisch durch reines Weiß (#FFFFFF).',
         'Optionale KB-Größe: Geben Sie in den Konvertierungseinstellungen bei Bedarf einen Zielwert in KB ein.'
       ],
@@ -1272,7 +1272,7 @@ const CONTENT = {
         'कन्वर्ट की गई फाइल डाउनलोड करें पर क्लिक करके .jpg सेव करें।'
       ],
       notes: [
-        'कुछ प्रिंट सेवाएं, पुराने प्रोग्राम और अपलोड फ़ॉर्म सिर्फ़ .jpg फ़ाइलें स्वीकार करते हैं।',
+        'सामान्य फ़ोटो फ़ॉर्मेट: JPG कई ऐप्स और सेवाओं में आसानी से चलता है, जिससे फाइल जोड़ना, प्रिंट करना या साझा करना सरल रहता है।',
         'पारदर्शी जगह सफेद रंग: अगर WebP का बैकग्राउंड खाली है, तो JPG सेव होते समय वहां सफेद (#FFFFFF) रंग भर जाता है।',
         'वैकल्पिक KB नियंत्रण: फाइल सीमित रखने के लिए कन्वर्ज़न सेटिंग्स में लक्ष्य फ़ाइल साइज भरें।'
       ],
@@ -1309,7 +1309,7 @@ const CONTENT = {
         'Klik Unduh file terkonversi untuk menyimpan foto .jpg Anda.'
       ],
       notes: [
-        'Beberapa layanan cetak, program lama, dan formulir unggahan hanya menerima file .jpg.',
+        'Format foto umum: JPG didukung secara luas sehingga file mudah dilampirkan, dicetak, atau dibagikan.',
         'Pengisian putih otomatis: Jika WebP memiliki bagian transparan, hasil JPG mengisinya dengan putih (#FFFFFF).',
         'Opsi batas KB: Masukkan angka di Target Ukuran File (Opsional) sebelum mengunduh jika Anda butuh batas ukuran.'
       ],
