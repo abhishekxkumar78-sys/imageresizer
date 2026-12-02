@@ -19,12 +19,12 @@ Watermarking your own photography helps show authorship when sending proofs to c
 1. Open [Watermark](https://www.freeeimageresizer.com/watermark) and click the upload button to choose one photo from your computer or phone.
 2. In Watermark Customization, edit Watermark Text from the default string to your name, brand, or copyright line.
 3. Choose one of the 5 placement presets under Position: Center, Bottom Right, Bottom Left, Top Right, or Top Left.
-4. Set Font Size between 16 and 120, move Opacity (measured at 20, 70, and 100), and pick White, Black, or Custom under Text Color.
+4. Set Font Size between 16 and 120, move Opacity, and pick White, Black, or Custom under Text Color.
 5. Inspect the live canvas preview, click Download Watermarked Image, and convert via [PNG to JPG](https://www.freeeimageresizer.com/png-to-jpg) if you need a compact photo file afterward.
 
 ## What we measured on our sample photo
 
-We tested our 4000×3000 sample JPG (1,453,802 bytes) in Chrome 158 using the default Watermark Text ("© Watermark"), Font Size 48, White text, and Center or corner positions. These measurements come from one test with one sample photo in one browser version and can differ slightly elsewhere:
+We tested our 4000×3000 sample JPG (1,453,802 bytes) in Chromium 158 using the default Watermark Text ("© Watermark"), Font Size 48, White text, and Center or corner positions. These measurements come from one test with one sample photo in one browser version and can differ slightly elsewhere:
 
 - Default settings (text, font size 48, opacity 70, position Center, color White): saved a 4000×3000 PNG file (in4-watermarked.png) of 5,761,179 bytes.
 - Changing Opacity at Center: setting 20 saved 5,756,289 bytes, default 70 saved 5,761,179 bytes, and setting 100 saved 5,759,572 bytes.
@@ -38,7 +38,7 @@ Look at the size shift between raw PNG and JPG: our watermarked PNG weighed 5,76
 
 This watermark page works with one image at a time rather than batch processing multiple pictures together, and supports typed text watermarks only rather than uploading a separate logo image. Always watermark your own original photographs, and check your form's notice if a site enforces a strict byte cap on uploaded proofs.
 
-Because the browser downloads the result as a PNG file, converting to JPG afterwards saves storage and speeds up email attachments while preserving full 4000×3000 clarity of the baked text.
+Because the browser downloads the result as a PNG file, converting to JPG afterwards saves storage and keeps email attachments small at the same 4000×3000 dimensions (JPG compression is lossy, so thin edges can soften slightly).
 
 ## Frequently asked questions
 

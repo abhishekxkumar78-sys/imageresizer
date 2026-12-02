@@ -19,12 +19,12 @@ Añadir texto discreto sobre tus fotos personales o muestras de cartera ayuda a 
 1. Entra en [Marca de agua](https://www.freeeimageresizer.com/es/watermark) y selecciona una sola foto desde tu dispositivo.
 2. En Personalizar marca de agua, cambia Texto de la marca de agua por tu firma o nombre comercial.
 3. Escoge una de las 5 ubicaciones en Posición: Centro, Inferior derecha, Inferior izquierda, Superior derecha o Superior izquierda.
-4. Ajusta Tamaño de fuente (de 16 a 120), prueba la Opacidad (20, 70 o 100) y selecciona Blanco, Negro o Personalizado en Color del texto.
+4. Ajusta Tamaño de fuente (de 16 a 120), ajusta la Opacidad y selecciona Blanco, Negro o Personalizado en Color del texto.
 5. Pulsa Descargar imagen con marca de agua y, si necesitas menos peso, pasa el resultado por [PNG a JPG](https://www.freeeimageresizer.com/es/png-to-jpg).
 
 ## Lo que medimos con nuestra foto de prueba
 
-Evaluamos la foto JPG de 4000×3000 (1.453.802 bytes) en Chrome 158 con texto predeterminado, Tamaño de fuente 48, Color del texto Blanco y Posición Centro u otras esquinas. Estas cifras vienen de una prueba con una foto de muestra en una versión de navegador y pueden variar levemente en otro equipo:
+Evaluamos la foto JPG de 4000×3000 (1.453.802 bytes) en Chromium 158 con texto predeterminado, Tamaño de fuente 48, Color del texto Blanco y Posición Centro u otras esquinas. Estas cifras vienen de una prueba con una foto de muestra en una versión de navegador y pueden variar levemente en otro equipo:
 
 - Ajuste por defecto (opacidad 70, tamaño 48, Posición Centro, Blanco): generó un PNG de 4000×3000 con 5.761.179 bytes.
 - Opacidad en Centro: valor 20 pesó 5.756.289 bytes, 70 pesó 5.761.179 bytes y 100 pesó 5.759.572 bytes.

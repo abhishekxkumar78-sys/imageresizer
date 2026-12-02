@@ -24,7 +24,7 @@ Ao contrário de redimensionar forçando outro formato, o recorte remove apenas 
 
 ## O que medimos nas proporções do recortador
 
-Testamos nossa foto JPG de amostra (4000×3000, 1.453.802 bytes) no Chrome 158 em todas as opções fixas, em um recorte livre e na conversão seguinte para JPG. Os números vêm de um teste com uma imagem em uma versão de navegador e podem variar um pouco em outros aparelhos:
+Testamos nossa foto JPG de amostra (4000×3000, 1.453.802 bytes) no Chromium 158 em todas as opções fixas, em um recorte livre e na conversão seguinte para JPG. Os números vêm de um teste com uma imagem em uma versão de navegador e podem variar um pouco em outros aparelhos:
 
 - 1:1: PNG de 3000×3000, 4.713.869 bytes
 - 4:3: PNG de 4000×3000, 5.750.961 bytes
@@ -36,11 +36,11 @@ Testamos nossa foto JPG de amostra (4000×3000, 1.453.802 bytes) no Chrome 158 e
 - Corte Livre personalizado (LARGURA 1200, ALTURA 675): PNG de 1200×675, 88.654 bytes
 - Conversão do corte 16:9 (4.573.790 bytes) para JPG no PNG para JPG: caiu para 682.629 bytes mantendo 4000×2250 pixels.
 
-Como dá para notar, o corte 16:9 em PNG pesou mais de três vezes o JPG original inteiro (1.453.802 bytes), mas virou 682.629 bytes logo após converter para JPG.
+Note o salto de tamanho no corte 16:9 em PNG (4.573.790 bytes frente a 1.453.802 bytes do JPG original), que caiu para 682.629 bytes após converter para JPG com os mesmos 4000×2250 pixels (a compressão JPG tem perdas, então os valores de pixel podem mudar levemente).
 
 ## Bom saber sobre cortes em PNG
 
-Salvar em PNG evita aplicar duas compressões JPG seguidas logo após o corte. Se um site pedir limite em KB, confira o aviso do próprio formulário e passe seu cropped-image.png pelo [PNG para JPG](https://www.freeeimageresizer.com/pt/png-to-jpg). Para resolver outros problemas de medidas em cadastros, veja o guia de [problemas de tamanho de foto e assinatura em formulários online](https://www.freeeimageresizer.com/pt/blog/problemas-tamanho-foto-e-assinatura-em-formularios-online).
+O recortador salva um PNG, então a etapa de corte em si não adiciona compressão JPG. Se um site pedir limite em KB, confira o aviso do próprio formulário e passe seu cropped-image.png pelo [PNG para JPG](https://www.freeeimageresizer.com/pt/png-to-jpg). Para resolver outros problemas de medidas em cadastros, veja o guia de [problemas de tamanho de foto e assinatura em formulários online](https://www.freeeimageresizer.com/pt/blog/problemas-tamanho-foto-e-assinatura-em-formularios-online).
 
 ## Perguntas frequentes
 

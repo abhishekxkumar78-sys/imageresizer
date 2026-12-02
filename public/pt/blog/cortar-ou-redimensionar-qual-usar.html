@@ -212,12 +212,12 @@
 </ol>
 <p>Se você quiser escolher exatamente qual canto manter no corte, abra <a href="https://www.freeeimageresizer.com/pt/crop">Recortar imagem</a>.</p>
 <h2>O que medimos entre corte e redimensionamento</h2>
-<p>Testamos nossa foto JPG de amostra (4000×3000, 1.453.802 bytes) no Chrome 158 usando Qualidade 85 em JPEG na página inicial e proporção 1:1 no recortador. Estes números vêm de um teste com uma imagem em uma versão de navegador e podem variar levemente em outros aparelhos:</p>
+<p>Testamos nossa foto JPG de amostra (4000×3000, 1.453.802 bytes) no Chromium 158 usando Qualidade 85 em JPEG na página inicial e proporção 1:1 no recortador. Estes números vêm de um teste com uma imagem em uma versão de navegador e podem variar levemente em outros aparelhos:</p>
 <ul>
 <li>Largura 1200 com Altura vazia (Ajustar, JPEG, Qualidade 85): gerou 1200×900 com 89.289 bytes.</li>
 <li>Largura 1080 e Altura 1080 em Ajustar (redimensionar sem cortar): gerou 1080×1080 com 83.177 bytes; tanto o canto (5, 5) quanto o topo central (540, 5) registraram RGB 255, 255, 255 devido às faixas brancas superior e inferior.</li>
 <li>Largura 1080 e Altura 1080 em Cobrir (cortar para preencher): gerou 1080×1080 com 106.214 bytes; o canto (5, 5) marcou RGB 176, 128, 166 e o topo central (540, 5) marcou RGB 236, 130, 222, preenchendo toda a área sem bordas brancas.</li>
-<li>Largura 1080 e Altura 1080 em Esticar (ignorar proporção): gerou 1080×1080 com 93.741 bytes; o canto (5, 5) marcou RGB 150, 127, 145 e o topo central (540, 5) marcou RGB 236, 130, 222, espremendo a largura de 4000 pixels para caber em 1080.</li>
+<li>Largura 1080 e Altura 1080 em Esticar (ignorar proporção): gerou 1080×1080 com 93.741 bytes; o canto (5, 5) marcou RGB 150, 127, 145 e o topo central (540, 5) marcou RGB 236, 130, 222, comprimindo todo o quadro 4000×3000 dentro de 1080×1080 sem manter suas proporções.</li>
 <li>Recortador 1:1: sempre salva PNG (cropped-image.png) em 3000×3000 pixels com 4.713.869 bytes.</li>
 </ul>
 <h2>Quando escolher cada ferramenta</h2>

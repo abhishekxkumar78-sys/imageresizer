@@ -19,12 +19,12 @@ Ce marquage rapide convient bien pour signer ses créations personnelles ou épr
 1. Ouvrez l'outil [Filigrane](https://www.freeeimageresizer.com/fr/watermark) et chargez une photo unique depuis votre appareil.
 2. Sous Personnaliser le filigrane, remplacez Texte du filigrane par votre nom ou mention.
 3. Sélectionnez l'une des 5 options de Position : Centre, En bas à droite, En bas à gauche, En haut à droite ou En haut à gauche.
-4. Ajustez Taille de police (de 16 à 120), Opacité (nous avons mesuré 20, 70 et 100) et Couleur du texte (Blanc, Noir ou Personnalisé).
+4. Ajustez Taille de police (de 16 à 120), Opacité et Couleur du texte (Blanc, Noir ou Personnalisé).
 5. Cliquez sur Télécharger l'image avec filigrane, puis passez par [PNG en JPG](https://www.freeeimageresizer.com/fr/png-to-jpg) si un fichier léger est souhaité.
 
 ## Ce que nous avons mesuré sur notre cliché d'essai
 
-Nous avons testé notre JPG 4000×3000 (1 453 802 octets) sous Chrome 158 avec Taille de police 48 et Couleur du texte Blanc. Ces chiffres résultent d'un test sur une image échantillon dans une version de navigateur et peuvent varier légèrement ailleurs :
+Nous avons testé notre JPG 4000×3000 (1 453 802 octets) sous Chromium 158 avec Taille de police 48 et Couleur du texte Blanc. Ces chiffres résultent d'un test sur une image échantillon dans une version de navigateur et peuvent varier légèrement ailleurs :
 
 - Réglage par défaut (opacité 70, taille 48, Position Centre, Blanc) : export PNG 4000×3000 de 5 761 179 octets.
 - Opacité au Centre : 20 donnait 5 756 289 octets, 70 donnait 5 761 179 octets et 100 donnait 5 759 572 octets.

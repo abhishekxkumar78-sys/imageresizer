@@ -12,7 +12,7 @@ readingTime: "4"
 
 Si une image téléchargée porte l'extension .webp et refuse de s'ouvrir, ouvrez notre [convertisseur WebP en JPG](https://www.freeeimageresizer.com/fr/webp-to-jpg), cliquez sur Sélectionner une image WebP, gardez JPG / JPEG (.jpg) sélectionné sous Convertir en, puis cliquez sur Télécharger le fichier converti. La conversion s'effectue directement dans votre navigateur via Canvas sans envoyer vos photos vers un serveur.
 
-Le web moderne diffuse beaucoup d'images en WebP pour gagner en légèreté, mais des logiciels bureautiques, bornes d'impression et portails en ligne demandent encore du .jpg standard. Convertir directement évite les captures d'écran floues tout en gardant vos dimensions intactes.
+Beaucoup de sites diffusent des images en WebP pour alléger les pages, mais certains logiciels bureautiques, services d'impression et formulaires d'envoi n'acceptent pas les fichiers .webp. Convertir directement évite les captures d'écran floues tout en gardant vos dimensions intactes.
 
 ## Étapes rapides pour passer de WebP à JPG
 
@@ -23,7 +23,7 @@ Le web moderne diffuse beaucoup d'images en WebP pour gagner en légèreté, mai
 
 ## Ce que nous avons mesuré sur de vrais fichiers WebP
 
-Nous avons testé trois fichiers WebP sur Chrome 158 : une photo 4000×3000, un visuel transparent de 240×240 et un WebP animé à 2 images. Ces mesures proviennent d'un essai avec une image échantillon sur une version de navigateur et peuvent varier légèrement ailleurs :
+Nous avons testé trois fichiers WebP sur Chromium 158 : une photo 4000×3000, un visuel transparent de 240×240 et un WebP animé à 2 images. Ces mesures proviennent d'un essai avec une image échantillon sur une version de navigateur et peuvent varier légèrement ailleurs :
 
 - Photo WebP (4000×3000, 384 326 octets) vers JPG : exportée à 908 524 octets en 4000×3000 pixels.
 - Même photo WebP avec cible 100 KB : réduite à 99 493 octets tout en gardant 4000×3000 pixels.
@@ -31,7 +31,7 @@ Nous avons testé trois fichiers WebP sur Chrome 158 : une photo 4000×3000, un 
 - Même WebP transparent sur [WebP en PNG](https://www.freeeimageresizer.com/fr/webp-to-png) : poids de 3 779 octets avec transparence conservée (RGBA 0, 0, 0, 0).
 - WebP animé à 2 images (120×120, 288 octets) : exporté en une seule image fixe JPG de 858 octets (120×120).
 
-La hausse de taille entre 384 326 octets et 908 524 octets s'explique par la compression plus dense de WebP. Saisir 100 KB dans le champ facultatif a permis d'ajuster la sortie à 99 493 octets.
+La photo est sortie plus lourde en JPG (384 326 octets sont devenus 908 524 octets) car un JPG de la même image demande souvent plus d'octets qu'un WebP. Si un formulaire fixe une taille maximale, indiquez-la dans le champ de taille cible facultatif : avec 100 KB nous avons obtenu 99 493 octets en conservant 4000×3000 pixels.
 
 ## Bon à savoir avant de télécharger
 

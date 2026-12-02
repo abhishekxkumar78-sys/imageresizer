@@ -25,12 +25,12 @@ Pour décaler le cadre sur un portrait excentré, préférez [Rogner l'image](ht
 
 ## Ce que nous avons mesuré sur chaque méthode
 
-Nous avons testé notre JPG 4000×3000 (1 453 802 octets) sous Chrome 158 (Qualité 85, JPEG) et au ratio 1:1 sur l'outil de recadrage. Ces chiffres reflètent un essai avec un fichier échantillon dans une version de navigateur et peuvent varier légèrement ailleurs :
+Nous avons testé notre JPG 4000×3000 (1 453 802 octets) sous Chromium 158 (Qualité 85, JPEG) et au ratio 1:1 sur l'outil de recadrage. Ces chiffres reflètent un essai avec un fichier échantillon dans une version de navigateur et peuvent varier légèrement ailleurs :
 
 - Largeur 1200 sans Hauteur imposée (Ajuster, JPEG, Qualité 85) : 1200×900 pixels pour 89 289 octets.
 - Largeur 1080 et Hauteur 1080 en Ajuster (redimensionner sans rogner) : 1080×1080 pour 83 177 octets ; coin (5, 5) et haut central (540, 5) à RGB 255, 255, 255 en raison des bandes blanches en haut et en bas.
 - Largeur 1080 et Hauteur 1080 en Remplir (rogner pour remplir) : 1080×1080 pour 106 214 octets ; coin (5, 5) à RGB 176, 128, 166 et haut central (540, 5) à RGB 236, 130, 222 sans aucune bande blanche.
-- Largeur 1080 et Hauteur 1080 en Étirer (ignorer les proportions) : 1080×1080 pour 93 741 octets ; coin (5, 5) à RGB 150, 127, 145 et haut central (540, 5) à RGB 236, 130, 222 en tassant toute la largeur de 4000 pixels dans 1080.
+- Largeur 1080 et Hauteur 1080 en Étirer (ignorer les proportions) : 1080×1080 pour 93 741 octets ; coin (5, 5) à RGB 150, 127, 145 et haut central (540, 5) à RGB 236, 130, 222 en comprimant tout le cadre 4000×3000 dans du 1080×1080 sans conserver ses proportions.
 - Rogner 1:1 : exporte systématiquement en PNG (cropped-image.png) à 3000×3000 pixels pour 4 713 869 octets.
 
 ## Conseils pratiques pour trancher

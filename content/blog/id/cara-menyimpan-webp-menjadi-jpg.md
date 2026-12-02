@@ -12,7 +12,7 @@ readingTime: "4"
 
 Jika gambar yang Anda simpan berformat .webp dan sulit dibuka atau ditolak situs web, buka [Konverter WebP ke JPG](https://www.freeeimageresizer.com/id/webp-to-jpg), klik Pilih Gambar WebP, biarkan JPG / JPEG (.jpg) terpilih di Konversi ke, lalu klik Unduh file terkonversi. Semuanya diproses lewat HTML5 Canvas di browser Anda tanpa mengirim gambar ke server.
 
-Banyak situs memakai WebP agar halaman cepat dimuat, tetapi layanan cetak, program lama, dan banyak portal masih mewajibkan file .jpg. Mengonversi file asli jauh lebih rapi daripada memotret layar.
+Banyak situs memakai WebP agar halaman lebih ringan, namun beberapa penampil gambar, layanan cetak, dan formulir unggahan tidak menerima file .webp. Mengonversi file asli jauh lebih rapi daripada memotret layar.
 
 ## Langkah cepat mengubah WebP ke JPG
 
@@ -23,7 +23,7 @@ Banyak situs memakai WebP agar halaman cepat dimuat, tetapi layanan cetak, progr
 
 ## Hasil pengukuran kami pada file WebP asli
 
-Kami menguji tiga file WebP di Chrome 158: foto 4000×3000, gambar transparan 240×240, dan WebP animasi 2 frame. Angka ini berasal dari satu pengujian dengan satu foto sampel pada satu versi browser dan dapat sedikit berbeda di perangkat lain:
+Kami menguji tiga file WebP di Chromium 158: foto 4000×3000, gambar transparan 240×240, dan WebP animasi 2 frame. Angka ini berasal dari satu pengujian dengan satu foto sampel pada satu versi browser dan dapat sedikit berbeda di perangkat lain:
 
 - Foto WebP (4000×3000, 384.326 byte) ke JPG: menjadi 908.524 byte pada resolusi 4000×3000.
 - Foto WebP yang sama dengan target 100 KB: menjadi 99.493 byte tetap di 4000×3000 piksel.
@@ -31,7 +31,7 @@ Kami menguji tiga file WebP di Chrome 158: foto 4000×3000, gambar transparan 24
 - WebP transparan yang sama di [WebP ke PNG](https://www.freeeimageresizer.com/id/webp-to-png): menjadi 3.779 byte dengan latar transparan tetap utuh (RGBA 0, 0, 0, 0).
 - WebP animasi 2 frame (120×120, 288 byte): tersimpan sebagai satu gambar diam JPG berukuran 858 byte (120×120).
 
-Terlihat bahwa tanpa batas ukuran, file JPG standar bisa lebih besar daripada WebP asal karena WebP memadatkan data lebih rapat, tetapi kolom target 100 KB menurunkannya ke 99.493 byte.
+Foto keluar lebih besar sebagai JPG (384.326 byte menjadi 908.524 byte) karena JPG dari gambar yang sama sering memakai lebih banyak byte dibanding WebP. Jika formulir menetapkan batas ukuran, ketikkan pada kolom target ukuran opsional: dengan 100 KB kami memperoleh 99.493 byte pada dimensi 4000×3000 piksel yang sama.
 
 ## Hal penting sebelum mengunduh
 

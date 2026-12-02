@@ -24,7 +24,7 @@ Memotong membuang bagian tepi saja sehingga proporsi objek tetap alami. Karena a
 
 ## Hasil pengukuran setiap rasio
 
-Kami menguji foto sampel JPG 4000×3000 (1.453.802 byte) di Chrome 158 pada seluruh rasio terkunci, satu ukuran piksel kustom, dan konversi ke JPG. Angka ini berasal dari satu uji dengan satu gambar sampel di satu versi browser dan bisa sedikit berbeda di tempat lain:
+Kami menguji foto sampel JPG 4000×3000 (1.453.802 byte) di Chromium 158 pada seluruh rasio terkunci, satu ukuran piksel kustom, dan konversi ke JPG. Angka ini berasal dari satu uji dengan satu gambar sampel di satu versi browser dan bisa sedikit berbeda di tempat lain:
 
 - Preset 1:1: PNG 3000×3000, 4.713.869 byte
 - Preset 4:3: PNG 4000×3000, 5.750.961 byte
@@ -36,11 +36,11 @@ Kami menguji foto sampel JPG 4000×3000 (1.453.802 byte) di Chrome 158 pada selu
 - Mode Bebas ukuran kustom (LEBAR 1200, TINGGI 675): PNG 1200×675, 88.654 byte
 - Mengubah PNG 16:9 (4.573.790 byte) lewat PNG ke JPG: turun ke 682.629 byte tetap pada dimensi 4000×2250.
 
-Foto JPG asal yang hanya 1.453.802 byte menjadi 4.573.790 byte saat disimpan sebagai potongan 16:9 PNG, lalu menyusut ke 682.629 byte setelah diubah ke JPG.
+Perhatikan lonjakan ukurannya: foto JPG 1.453.802 byte menjadi 4.573.790 byte sebagai potongan 16:9 PNG, lalu turun ke 682.629 byte saat diubah menjadi JPG pada dimensi 4000×2250 yang sama (kompresi JPG bersifat lossy sehingga nilai piksel dapat sedikit berubah).
 
 ## Catatan penting soal keluaran PNG
 
-Keluaran PNG mencegah degradasi ganda JPG langsung sesudah memotong. Jika ada batas berat file pada pendaftaran online, periksa pemberitahuan formulir Anda lalu ubah cropped-image.png lewat [PNG ke JPG](https://www.freeeimageresizer.com/id/png-to-jpg). Baca juga panduan kami tentang [masalah ukuran foto dan tanda tangan di formulir online](https://www.freeeimageresizer.com/id/blog/masalah-ukuran-foto-dan-tanda-tangan-di-formulir-online).
+Alat pangkas menyimpan file PNG, sehingga tahap pemangkasan ini sendiri tidak menambahkan kompresi JPG. Jika ada batas berat file pada pendaftaran online, periksa pemberitahuan formulir Anda lalu ubah cropped-image.png lewat [PNG ke JPG](https://www.freeeimageresizer.com/id/png-to-jpg). Baca juga panduan kami tentang [masalah ukuran foto dan tanda tangan di formulir online](https://www.freeeimageresizer.com/id/blog/masalah-ukuran-foto-dan-tanda-tangan-di-formulir-online).
 
 ## Pertanyaan yang sering diajukan
 

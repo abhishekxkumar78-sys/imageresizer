@@ -25,12 +25,12 @@ Jika objek foto berada di pinggir dan perlu digeser manual, gunakan [Pangkas Gam
 
 ## Hasil pengukuran uji Pangkas vs Ubah Ukuran
 
-Kami menguji foto sampel JPG 4000×3000 (1.453.802 byte) di Chrome 158 menggunakan Kualitas 85 (JPEG) pada beranda serta rasio 1:1 pada alat pangkas. Angka ini berasal dari satu uji dengan satu gambar sampel di satu versi browser dan dapat sedikit berbeda di perangkat lain:
+Kami menguji foto sampel JPG 4000×3000 (1.453.802 byte) di Chromium 158 menggunakan Kualitas 85 (JPEG) pada beranda serta rasio 1:1 pada alat pangkas. Angka ini berasal dari satu uji dengan satu gambar sampel di satu versi browser dan dapat sedikit berbeda di perangkat lain:
 
 - Lebar 1200 dengan Tinggi kosong (Sesuaikan, JPEG, Kualitas 85): menghasilkan 1200×900 piksel sebesar 89.289 byte.
 - Lebar 1080 dan Tinggi 1080 dengan mode Sesuaikan (skala tanpa potong): 1080×1080 sebesar 83.177 byte; sudut (5, 5) dan tengah atas (540, 5) terbaca RGB 255, 255, 255 berupa bilah putih di atas dan bawah.
 - Lebar 1080 dan Tinggi 1080 dengan Isi penuh (pangkas untuk penuhi): 1080×1080 sebesar 106.214 byte; sudut (5, 5) terbaca RGB 176, 128, 166 dan tengah atas (540, 5) terbaca RGB 236, 130, 222 karena gambar mengisi penuh tanpa bilah putih.
-- Lebar 1080 dan Tinggi 1080 dengan Tarik (abaikan rasio): 1080×1080 sebesar 93.741 byte; sudut (5, 5) terbaca RGB 150, 127, 145 dan tengah atas (540, 5) terbaca RGB 236, 130, 222, memadatkan lebar 4000 piksel ke 1080 tanpa memotong sisi.
+- Lebar 1080 dan Tinggi 1080 dengan Tarik (abaikan rasio): 1080×1080 sebesar 93.741 byte; sudut (5, 5) terbaca RGB 150, 127, 145 dan tengah atas (540, 5) terbaca RGB 236, 130, 222, memadatkan seluruh bingkai 4000×3000 ke 1080×1080 tanpa mempertahankan proporsinya.
 - Halaman Pangkas Gambar rasio 1:1: selalu mengunduh PNG (cropped-image.png) berdimensi 3000×3000 piksel dan berat 4.713.869 byte.
 
 ## Kapan memilih masing-masing cara

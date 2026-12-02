@@ -202,7 +202,7 @@
 
             <div class="blog-post-body">
 <p>If a saved web picture has a .webp extension and refuses to open or upload, open our <a href="https://www.freeeimageresizer.com/webp-to-jpg">WebP to JPG Converter</a>, click Select WebP Image, leave JPG / JPEG (.jpg) chosen in Convert To, and click Download Converted File. Because JPG output is preselected on that page, the browser paints your image onto HTML5 Canvas and saves a .jpg file directly on your device without uploading anything.</p>
-<p>Modern websites deliver photos in WebP because it keeps web pages light, yet many desktop viewers, print kiosks, and online upload portals reject .webp files. Instead of installing extra software or taking blurry screenshots, converting the downloaded file directly keeps original dimensions intact while switching to standard JPG encoding.</p>
+<p>Many websites deliver photos in WebP because it keeps pages light, yet some desktop viewers, print services, and upload forms do not accept .webp files. Instead of installing extra software or taking blurry screenshots, converting the downloaded file directly keeps original dimensions intact while switching to standard JPG encoding.</p>
 <h2>Quick steps to turn WebP into JPG</h2>
 <ol>
 <li>Open <a href="https://www.freeeimageresizer.com/webp-to-jpg">WebP to JPG</a> in your browser on phone or desktop.</li>
@@ -212,7 +212,7 @@
 </ol>
 <p>If your .webp graphic is a logo or sticker with a clear background, keep reading before converting to JPG: PNG handles transparent edges differently.</p>
 <h2>What we measured on real WebP files</h2>
-<p>We tested three different WebP inputs on Chrome 158 using one sample camera photo (resized from a 4000×3000 picture), a 240×240 transparent icon graphic, and a 2-frame animated WebP. These measurements come from one test run with one sample set in one browser version and can differ slightly elsewhere:</p>
+<p>We tested three different WebP inputs on Chromium 158 using a 4000×3000 sample photo saved as WebP at quality 80, a 240×240 transparent icon graphic, and a 2-frame animated WebP. These measurements come from one test run with one sample set in one browser version and can differ slightly elsewhere:</p>
 <ul>
 <li>Photo WebP (4000×3000, 384,326 bytes) to JPG: saved as 908,524 bytes at full 4000×3000 dimensions.</li>
 <li>Same photo WebP with Target File Size (Optional) set to 100 KB: saved as 99,493 bytes while keeping 4000×3000 pixels.</li>
@@ -220,7 +220,7 @@
 <li>Same transparent WebP on <a href="https://www.freeeimageresizer.com/webp-to-png">WebP to PNG</a>: saved as 3,779 bytes with corner transparency preserved (RGBA 0, 0, 0, 0).</li>
 <li>Animated 2-frame WebP (120×120, 288 bytes): saved as an 858-byte single still-frame JPG at 120×120 pixels.</li>
 </ul>
-<p>Notice why the full-size photo expanded from 384,326 bytes to 908,524 bytes before applying any size target. WebP packs photographic textures tightly, so default browser JPG encoding trades compact size for standard compatibility unless you type a KB limit. When we typed 100 KB, output dropped cleanly below the target to 99,493 bytes without shrinking pixel width.</p>
+<p>The photo came out larger as a JPG (384,326 bytes became 908,524 bytes) because a JPG of the same picture often needs more bytes than a WebP. If a form sets a size limit, type it in Target File Size (Optional): with 100 KB we got 99,493 bytes at the same 4000×3000 pixels.</p>
 <h2>Good to know before saving</h2>
 <p>Because JPG files do not support an alpha transparency channel, ImageResizer fills transparent areas with solid white before encoding JPG. If you need logos or cutouts to stay clear over colored slides or web banners, use our <a href="https://www.freeeimageresizer.com/webp-to-png">WebP to PNG Converter</a> instead.</p>
 <p>Also keep in mind how browser conversion handles multi-frame animated WebP clips: JPG can only hold a single flat picture, so converting an animated .webp exports one still frame rather than preserving motion. To weigh file size versus compatibility across formats in general, see our <a href="https://www.freeeimageresizer.com/blog/jpg-vs-png-vs-webp">JPG vs PNG vs WebP guide</a>. Always check your form's notice if a strict byte ceiling applies alongside format rules.</p>

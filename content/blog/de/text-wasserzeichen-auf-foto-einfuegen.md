@@ -19,12 +19,12 @@ Ein dezenter Schriftzug schützt eigene Entwürfe oder Vorschauen bei der Weiter
 1. Öffnen Sie [Wasserzeichen](https://www.freeeimageresizer.com/de/watermark) und laden Sie ein einzelnes Foto von Ihrem Gerät.
 2. Tragen Sie unter Wasserzeichen anpassen bei Wasserzeichen-Text Ihren Namen oder Hinweis ein.
 3. Wählen Sie bei Position eine der 5 Vorgaben: Zentriert, Unten rechts, Unten links, Oben rechts oder Oben links.
-4. Stellen Sie Schriftgröße (16 bis 120), Deckkraft (getestet mit 20, 70 und 100) und Textfarbe (Weiß, Schwarz oder Benutzerdefiniert) ein.
+4. Stellen Sie Schriftgröße (16 bis 120), Deckkraft und Textfarbe (Weiß, Schwarz oder Benutzerdefiniert) ein.
 5. Klicken Sie auf Bild mit Wasserzeichen herunterladen und verkleinern Sie das PNG bei Bedarf über [PNG in JPG](https://www.freeeimageresizer.com/de/png-to-jpg).
 
 ## Was wir auf unserem Beispielfoto gemessen haben
 
-Wir haben unser 4000×3000-Test-JPG (1.453.802 Bytes) in Chrome 158 mit Schriftgröße 48 und weißer Textfarbe geprüft. Diese Werte stammen aus einem Test mit einem Beispielfoto in einer Browserversion und können anderswo geringfügig abweichen:
+Wir haben unser 4000×3000-Test-JPG (1.453.802 Bytes) in Chromium 158 mit Schriftgröße 48 und weißer Textfarbe geprüft. Diese Werte stammen aus einem Test mit einem Beispielfoto in einer Browserversion und können anderswo geringfügig abweichen:
 
 - Standardeinstellung (Deckkraft 70, Größe 48, Position Zentriert, Weiß): erzeugte ein 4000×3000-PNG mit 5.761.179 Bytes.
 - Deckkraft in Position Zentriert: Wert 20 ergab 5.756.289 Bytes, 70 ergab 5.761.179 Bytes und 100 ergab 5.759.572 Bytes.

@@ -12,7 +12,7 @@ readingTime: "4"
 
 Se você baixou uma imagem da internet no formato .webp e precisa enviar em JPG, abra o [Conversor de WebP para JPG](https://www.freeeimageresizer.com/pt/webp-to-jpg), clique em Selecionar imagem WebP, deixe JPG / JPEG (.jpg) marcado em Converter para e toque em Baixar arquivo convertido. O processo roda no próprio navegador sem enviar nada a servidores.
 
-Muitos sites entregam fotos em WebP porque o formato deixa páginas leves, porém muitos portais, impressoras e editores antigos exigem arquivos .jpg. Converter o arquivo original preserva a resolução e evita perdas de nitidez causadas por capturas de tela no celular.
+Muitos sites entregam fotos em WebP porque o formato deixa páginas leves, mas alguns visualizadores de computador, serviços de impressão e formulários de envio não aceitam arquivos .webp. Converter o arquivo original preserva a resolução e evita perdas de nitidez causadas por capturas de tela no celular.
 
 ## Passos simples para converter WebP em JPG
 
@@ -23,7 +23,7 @@ Muitos sites entregam fotos em WebP porque o formato deixa páginas leves, poré
 
 ## O que medimos em arquivos WebP reais
 
-Testamos três amostras reais no Chrome 158: uma foto WebP de 4000×3000, uma imagem transparente de 240×240 e um WebP animado de 2 quadros. Estes números vêm de um teste com uma imagem de amostra em uma versão de navegador e podem variar levemente em outros dispositivos:
+Testamos três amostras reais no Chromium 158: uma foto WebP de 4000×3000, uma imagem transparente de 240×240 e um WebP animado de 2 quadros. Estes números vêm de um teste com uma imagem de amostra em uma versão de navegador e podem variar levemente em outros dispositivos:
 
 - Foto WebP (4000×3000, 384.326 bytes) para JPG: gerou 908.524 bytes mantendo os 4000×3000 pixels.
 - Mesma foto WebP com meta de 100 KB: gerou 99.493 bytes ainda com 4000×3000 pixels.

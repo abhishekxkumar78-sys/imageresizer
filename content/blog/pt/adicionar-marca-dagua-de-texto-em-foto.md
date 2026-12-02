@@ -19,12 +19,12 @@ Usar marca d'água de texto simples ajuda fotógrafos e criadores a identificar 
 1. Acesse [Marca d'água](https://www.freeeimageresizer.com/pt/watermark) e escolha uma foto do seu aparelho.
 2. Em Personalizar marca d'água, altere Texto da marca d'água para seu nome ou marca.
 3. Defina Posição entre as 5 opções: Centro, Inferior direita, Inferior esquerda, Superior direita ou Superior esquerda.
-4. Escolha Tamanho da fonte entre 16 e 120, Opacidade (testamos 20, 70 e 100) e Cor do texto (Branco, Preto ou Personalizado).
+4. Escolha Tamanho da fonte entre 16 e 120, Opacidade e Cor do texto (Branco, Preto ou Personalizado).
 5. Clique em Baixar imagem com marca d'água; caso o arquivo fique grande, passe o PNG em [PNG para JPG](https://www.freeeimageresizer.com/pt/png-to-jpg).
 
 ## O que medimos na nossa foto de teste
 
-Testamos nossa foto JPG de 4000×3000 (1.453.802 bytes) no Chrome 158 com texto padrão, Tamanho da fonte 48 e cor Branco. Os dados vêm de um teste com uma imagem de amostra em uma versão de navegador e podem variar levemente em outros dispositivos:
+Testamos nossa foto JPG de 4000×3000 (1.453.802 bytes) no Chromium 158 com texto padrão, Tamanho da fonte 48 e cor Branco. Os dados vêm de um teste com uma imagem de amostra em uma versão de navegador e podem variar levemente em outros dispositivos:
 
 - Configuração padrão (opacidade 70, fonte 48, Posição Centro, Branco): gerou um PNG de 4000×3000 com 5.761.179 bytes.
 - Opacidade no Centro: 20 resultou em 5.756.289 bytes, 70 em 5.761.179 bytes e 100 em 5.759.572 bytes.

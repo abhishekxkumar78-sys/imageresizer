@@ -202,7 +202,7 @@
 
             <div class="blog-post-body">
 <p>Cuando guardas una imagen de internet y aparece con extensión .webp, puedes cambiarla rápido en nuestro <a href="https://www.freeeimageresizer.com/es/webp-to-jpg">convertidor de WebP a JPG</a>: pulsa Seleccionar imagen WebP, comprueba que JPG / JPEG (.jpg) siga elegido en Convertir a y haz clic en Descargar archivo convertido. Todo ocurre dentro de tu navegador mediante Canvas sin subir nada a servidores externos.</p>
-<p>Muchos sitios web sirven imágenes en WebP para cargar ligero, pero visores antiguos, servicios de impresión y muchos formularios piden archivos .jpg clásicos. Convertir directamente evita capturas de pantalla borrosas y conserva los píxeles de origen.</p>
+<p>Muchos sitios web sirven imágenes en WebP para cargar ligero, pero algunos visores de escritorio, servicios de impresión y formularios de carga no aceptan archivos .webp. Convertir directamente evita capturas de pantalla borrosas y conserva los píxeles de origen.</p>
 <h2>Pasos rápidos de WebP a JPG</h2>
 <ol>
 <li>Abre <a href="https://www.freeeimageresizer.com/es/webp-to-jpg">WebP a JPG</a> en tu navegador.</li>
@@ -211,7 +211,7 @@
 <li>Pulsa Descargar archivo convertido para guardar tu archivo .jpg al instante.</li>
 </ol>
 <h2>Lo que medimos con archivos WebP reales</h2>
-<p>Probamos tres archivos WebP reales en Chrome 158: una foto de 4000×3000 derivada de nuestra imagen de prueba, un gráfico transparente de 240×240 y un WebP animado de 2 fotogramas. Estas cifras proceden de una prueba con un archivo de muestra en una versión de navegador y pueden variar ligeramente en otros equipos:</p>
+<p>Probamos tres archivos WebP reales en Chromium 158: una foto de muestra de 4000×3000 guardada como WebP a calidad 80, un gráfico transparente de 240×240 y un WebP animado de 2 fotogramas. Estas cifras proceden de una prueba con un archivo de muestra en una versión de navegador y pueden variar ligeramente en otros equipos:</p>
 <ul>
 <li>Foto WebP (4000×3000, 384.326 bytes) a JPG: resultó en 908.524 bytes manteniendo los 4000×3000 píxeles.</li>
 <li>Misma foto WebP con tamaño objetivo de 100 KB: resultó en 99.493 bytes conservando los 4000×3000 píxeles.</li>
@@ -219,7 +219,7 @@
 <li>Mismo WebP transparente en <a href="https://www.freeeimageresizer.com/es/webp-to-png">WebP a PNG</a>: pesó 3.779 bytes manteniendo intacta la transparencia (RGBA 0, 0, 0, 0).</li>
 <li>WebP animado de 2 fotogramas (120×120, 288 bytes): se guardó como un JPG fijo de un solo fotograma (858 bytes, 120×120).</li>
 </ul>
-<p>Como se ve en la medición, pasar una foto de WebP a JPG estándar puede aumentar su peso salvo que indiques un límite en KB. Al fijar 100 KB, el conversor ajustó la compresión hasta lograr 99.493 bytes.</p>
+<p>La foto salió más grande en JPG (384.326 bytes pasaron a 908.524 bytes) porque un JPG de la misma imagen suele necesitar más bytes que un WebP. Si un formulario marca un límite de tamaño, escríbelo en el campo de tamaño objetivo opcional: con 100 KB obtuvimos 99.493 bytes manteniendo los 4000×3000 píxeles.</p>
 <h2>Aspectos útiles antes de exportar</h2>
 <p>El formato JPG no admite canal alfa transparente, por lo que ImageResizer pinta cualquier área vacía en blanco sólido antes de guardar. Si trabajas con logotipos o recortes que requieren fondo transparente, utiliza mejor <a href="https://www.freeeimageresizer.com/es/webp-to-png">WebP a PNG</a>.</p>
 <p>Si tu archivo .webp tiene animación, recuerda que un .jpg solo admite una imagen estática y exportará un fotograma fijo. Para elegir bien entre formatos según peso y nitidez, revisa nuestra comparativa <a href="https://www.freeeimageresizer.com/es/blog/jpg-vs-png-vs-webp-que-formato-elegir">JPG vs PNG vs WebP</a>. Si un formulario impone límite de KB, revisa las indicaciones del propio formulario antes de subir.</p>

@@ -12,7 +12,7 @@ readingTime: "4"
 
 If a saved web picture has a .webp extension and refuses to open or upload, open our [WebP to JPG Converter](https://www.freeeimageresizer.com/webp-to-jpg), click Select WebP Image, leave JPG / JPEG (.jpg) chosen in Convert To, and click Download Converted File. Because JPG output is preselected on that page, the browser paints your image onto HTML5 Canvas and saves a .jpg file directly on your device without uploading anything.
 
-Modern websites deliver photos in WebP because it keeps web pages light, yet many desktop viewers, print kiosks, and online upload portals reject .webp files. Instead of installing extra software or taking blurry screenshots, converting the downloaded file directly keeps original dimensions intact while switching to standard JPG encoding.
+Many websites deliver photos in WebP because it keeps pages light, yet some desktop viewers, print services, and upload forms do not accept .webp files. Instead of installing extra software or taking blurry screenshots, converting the downloaded file directly keeps original dimensions intact while switching to standard JPG encoding.
 
 ## Quick steps to turn WebP into JPG
 
@@ -25,7 +25,7 @@ If your .webp graphic is a logo or sticker with a clear background, keep reading
 
 ## What we measured on real WebP files
 
-We tested three different WebP inputs on Chrome 158 using one sample camera photo (resized from a 4000×3000 picture), a 240×240 transparent icon graphic, and a 2-frame animated WebP. These measurements come from one test run with one sample set in one browser version and can differ slightly elsewhere:
+We tested three different WebP inputs on Chromium 158 using a 4000×3000 sample photo saved as WebP at quality 80, a 240×240 transparent icon graphic, and a 2-frame animated WebP. These measurements come from one test run with one sample set in one browser version and can differ slightly elsewhere:
 
 - Photo WebP (4000×3000, 384,326 bytes) to JPG: saved as 908,524 bytes at full 4000×3000 dimensions.
 - Same photo WebP with Target File Size (Optional) set to 100 KB: saved as 99,493 bytes while keeping 4000×3000 pixels.
@@ -33,7 +33,7 @@ We tested three different WebP inputs on Chrome 158 using one sample camera phot
 - Same transparent WebP on [WebP to PNG](https://www.freeeimageresizer.com/webp-to-png): saved as 3,779 bytes with corner transparency preserved (RGBA 0, 0, 0, 0).
 - Animated 2-frame WebP (120×120, 288 bytes): saved as an 858-byte single still-frame JPG at 120×120 pixels.
 
-Notice why the full-size photo expanded from 384,326 bytes to 908,524 bytes before applying any size target. WebP packs photographic textures tightly, so default browser JPG encoding trades compact size for standard compatibility unless you type a KB limit. When we typed 100 KB, output dropped cleanly below the target to 99,493 bytes without shrinking pixel width.
+The photo came out larger as a JPG (384,326 bytes became 908,524 bytes) because a JPG of the same picture often needs more bytes than a WebP. If a form sets a size limit, type it in Target File Size (Optional): with 100 KB we got 99,493 bytes at the same 4000×3000 pixels.
 
 ## Good to know before saving
 

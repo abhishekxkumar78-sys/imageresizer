@@ -12,7 +12,7 @@ readingTime: "4"
 
 Wenn ein gespeichertes Bild die Endung .webp trägt und von einem Programm abgelehnt wird, öffnen Sie unseren [WebP in JPG Konverter](https://www.freeeimageresizer.com/de/webp-to-jpg), klicken auf WebP-Bild auswählen, belassen JPG / JPEG (.jpg) bei Konvertieren in und laden über Konvertierte Datei herunterladen herunter. Die Umwandlung erfolgt direkt über Canvas in Ihrem Browser ohne Upload auf Server.
 
-Viele Websites liefern Fotos im WebP-Format aus, während ältere Bildprogramme, Druckstationen und Upload-Portale klassische .jpg-Dateien verlangen. Direktes Umwandeln erhält die Originalmaße deutlich besser als ein Screenshot.
+Viele Websites liefern Fotos im WebP-Format aus, weil Seiten so schlanker bleiben, doch manche Bildprogramme, Druckdienste und Upload-Formulare akzeptieren keine .webp-Dateien. Direktes Umwandeln erhält die Originalmaße deutlich besser als ein Screenshot.
 
 ## In vier Schritten von WebP zu JPG
 
@@ -23,7 +23,7 @@ Viele Websites liefern Fotos im WebP-Format aus, während ältere Bildprogramme,
 
 ## Was wir bei echten WebP-Dateien gemessen haben
 
-Wir haben drei WebP-Dateien in Chrome 158 geprüft: ein 4000×3000-Foto, eine transparente 240×240-Grafik und ein animiertes 2-Frame-WebP. Diese Zahlen stammen aus einem Test mit einem Beispielfoto in einer Browserversion und können anderswo leicht abweichen:
+Wir haben drei WebP-Dateien in Chromium 158 geprüft: ein 4000×3000-Foto, eine transparente 240×240-Grafik und ein animiertes 2-Frame-WebP. Diese Zahlen stammen aus einem Test mit einem Beispielfoto in einer Browserversion und können anderswo leicht abweichen:
 
 - Foto-WebP (4000×3000, 384.326 Bytes) zu JPG: Ausgabe 908.524 Bytes bei vollen 4000×3000 Pixeln.
 - Dasselbe Foto-WebP mit Zielgröße 100 KB: Ausgabe 99.493 Bytes bei weiterhin 4000×3000 Pixeln.
@@ -31,7 +31,7 @@ Wir haben drei WebP-Dateien in Chrome 158 geprüft: ein 4000×3000-Foto, eine tr
 - Dasselbe transparente WebP auf [WebP in PNG](https://www.freeeimageresizer.com/de/webp-to-png): 3.779 Bytes mit erhaltener Ecktransparenz (RGBA 0, 0, 0, 0).
 - Animiertes 2-Frame-WebP (120×120, 288 Bytes): ergab ein einzelnes Standbild als JPG (858 Bytes, 120×120).
 
-Ohne KB-Vorgabe fiel das JPG mit 908.524 Bytes größer aus als die dichte WebP-Quelle, sank mit der Vorgabe 100 KB aber gezielt auf 99.493 Bytes.
+Das Foto fiel als JPG größer aus (aus 384.326 Bytes wurden 908.524 Bytes), weil ein JPG desselben Bildes oft mehr Bytes als ein WebP benötigt. Falls ein Formular eine Größengrenze vorgibt, tragen Sie diese in das optionale Zielgrößenfeld ein: mit 100 KB erhielten wir 99.493 Bytes bei denselben 4000×3000 Pixeln.
 
 ## Wichtige Hinweise vor dem Export
 

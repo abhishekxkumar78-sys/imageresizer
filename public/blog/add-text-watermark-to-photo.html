@@ -208,11 +208,11 @@
 <li>Open <a href="https://www.freeeimageresizer.com/watermark">Watermark</a> and click the upload button to choose one photo from your computer or phone.</li>
 <li>In Watermark Customization, edit Watermark Text from the default string to your name, brand, or copyright line.</li>
 <li>Choose one of the 5 placement presets under Position: Center, Bottom Right, Bottom Left, Top Right, or Top Left.</li>
-<li>Set Font Size between 16 and 120, move Opacity (measured at 20, 70, and 100), and pick White, Black, or Custom under Text Color.</li>
+<li>Set Font Size between 16 and 120, move Opacity, and pick White, Black, or Custom under Text Color.</li>
 <li>Inspect the live canvas preview, click Download Watermarked Image, and convert via <a href="https://www.freeeimageresizer.com/png-to-jpg">PNG to JPG</a> if you need a compact photo file afterward.</li>
 </ol>
 <h2>What we measured on our sample photo</h2>
-<p>We tested our 4000×3000 sample JPG (1,453,802 bytes) in Chrome 158 using the default Watermark Text ("© Watermark"), Font Size 48, White text, and Center or corner positions. These measurements come from one test with one sample photo in one browser version and can differ slightly elsewhere:</p>
+<p>We tested our 4000×3000 sample JPG (1,453,802 bytes) in Chromium 158 using the default Watermark Text ("© Watermark"), Font Size 48, White text, and Center or corner positions. These measurements come from one test with one sample photo in one browser version and can differ slightly elsewhere:</p>
 <ul>
 <li>Default settings (text, font size 48, opacity 70, position Center, color White): saved a 4000×3000 PNG file (in4-watermarked.png) of 5,761,179 bytes.</li>
 <li>Changing Opacity at Center: setting 20 saved 5,756,289 bytes, default 70 saved 5,761,179 bytes, and setting 100 saved 5,759,572 bytes.</li>
@@ -223,7 +223,7 @@
 <p>Look at the size shift between raw PNG and JPG: our watermarked PNG weighed 5,761,179 bytes, over three times the starting 1,453,802-byte photo, while passing it through our PNG to JPG workflow dropped it to 842,942 bytes. You can read more about shrinking PNGs in our <a href="https://www.freeeimageresizer.com/blog/convert-png-to-jpg">PNG to JPG conversion guide</a>.</p>
 <h2>Good to know about tool limits</h2>
 <p>This watermark page works with one image at a time rather than batch processing multiple pictures together, and supports typed text watermarks only rather than uploading a separate logo image. Always watermark your own original photographs, and check your form's notice if a site enforces a strict byte cap on uploaded proofs.</p>
-<p>Because the browser downloads the result as a PNG file, converting to JPG afterwards saves storage and speeds up email attachments while preserving full 4000×3000 clarity of the baked text.</p>
+<p>Because the browser downloads the result as a PNG file, converting to JPG afterwards saves storage and keeps email attachments small at the same 4000×3000 dimensions (JPG compression is lossy, so thin edges can soften slightly).</p>
 <h2>Frequently asked questions</h2>
 <h3>Can I upload a logo image instead of typing text?</h3>
 <p>No. ImageResizer's watermark tool adds text watermarks only, using Watermark Text, Font Size, Opacity, Position, and Text Color (White, Black, or Custom).</p>

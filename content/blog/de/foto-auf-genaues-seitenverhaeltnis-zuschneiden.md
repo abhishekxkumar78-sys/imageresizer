@@ -20,11 +20,11 @@ Beim Zuschneiden fallen lediglich Randbereiche weg, während Motive sauber propo
 2. Wählen Sie bei SEITENVERHÄLTNIS eine Vorgabe: Frei, 1:1, 4:3, 3:2, 16:9, 9:16, 2:3 oder 3:4.
 3. Ziehen Sie die Eckpunkte oder geben Sie unter ZUSCHNITTBEREICH feste Werte bei BREITE, HÖHE sowie POSITION X und Y ein.
 4. Speichern Sie die Datei per Klick auf Zuschnitt herunterladen als cropped-image.png.
-5. Falls die PNG-Datei zu groß ist, wandeln Sie sie unter [PNG in JPG](https://www.freeeimageresizer.com/de/png-in-jpg) weiter um.
+5. Falls die PNG-Datei zu groß ist, wandeln Sie sie unter [PNG in JPG](https://www.freeeimageresizer.com/de/png-to-jpg) weiter um.
 
 ## Unsere gemessenen Werte pro Seitenverhältnis
 
-Wir haben unser 4000×3000-Testfoto (1.453.802 Bytes JPG) in Chrome 158 durch alle festen Vorgaben sowie einen freien 1200×675-Zuschnitt geschickt. Diese Zahlen stammen aus einem Test mit einer Beispieldatei in einer Browserversion und können anderswo leicht abweichen:
+Wir haben unser 4000×3000-Testfoto (1.453.802 Bytes JPG) in Chromium 158 durch alle festen Vorgaben sowie einen freien 1200×675-Zuschnitt geschickt. Diese Zahlen stammen aus einem Test mit einer Beispieldatei in einer Browserversion und können anderswo leicht abweichen:
 
 - 1:1: 3000×3000 PNG, 4.713.869 Bytes
 - 4:3: 4000×3000 PNG, 5.750.961 Bytes
@@ -36,11 +36,11 @@ Wir haben unser 4000×3000-Testfoto (1.453.802 Bytes JPG) in Chrome 158 durch al
 - Modus Frei mit BREITE 1200 und HÖHE 675: 1200×675 PNG, 88.654 Bytes
 - Umwandlung des 16:9-PNGs (4.573.790 Bytes) in JPG auf PNG in JPG: sank auf 682.629 Bytes bei vollen 4000×2250 Pixeln.
 
-Obwohl das Originalfoto 1.453.802 Bytes wog, belegte der 16:9-PNG-Zuschnitt 4.573.790 Bytes und schrumpfte durch den Export als JPG direkt auf 682.629 Bytes.
+Beachten Sie den Sprung bei der Dateigröße: Das Originalfoto wog 1.453.802 Bytes, der 16:9-PNG-Zuschnitt 4.573.790 Bytes und der Export als JPG 682.629 Bytes bei denselben 4000×2250 Pixeln (JPG-Kompression ist verlustbehaftet, Pixelwerte können sich leicht verändern).
 
 ## Hinweise zum PNG-Export
 
-Die Ausgabe als PNG verhindert sofortige erneute JPG-Kompressionsverluste an den Schnittkanten. Bei knappen Upload-Vorgaben prüfen Sie bitte den Hinweis Ihres Formulars und nutzen anschließend [PNG in JPG](https://www.freeeimageresizer.com/de/png-to-jpg). Weitere Praxislösungen rund um Bildgrößen bietet unser Beitrag zu [Foto- und Unterschriftsgrößen bei Online-Formularen](https://www.freeeimageresizer.com/de/blog/foto-und-unterschrift-groesse-bei-online-formularen).
+Das Zuschneide-Werkzeug speichert ein PNG, sodass der Zuschnitt selbst keine JPG-Kompression hinzufügt. Bei knappen Upload-Vorgaben prüfen Sie bitte den Hinweis Ihres Formulars und nutzen anschließend [PNG in JPG](https://www.freeeimageresizer.com/de/png-to-jpg). Weitere Praxislösungen rund um Bildgrößen bietet unser Beitrag zu [Foto- und Unterschriftsgrößen bei Online-Formularen](https://www.freeeimageresizer.com/de/blog/foto-und-unterschrift-groesse-bei-online-formularen).
 
 ## Häufig gestellte Fragen
 

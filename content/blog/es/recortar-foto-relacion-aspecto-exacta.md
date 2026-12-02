@@ -24,7 +24,7 @@ Recortar elimina solo los bordes sobrantes y mantiene las proporciones naturales
 
 ## Lo que medimos con cada proporción
 
-Probamos nuestra foto JPG de muestra de 4000×3000 (1.453.802 bytes) en Chrome 158 con todas las proporciones bloqueadas, un corte manual y la conversión a JPG. Estos datos salen de una prueba con una foto en una versión de navegador y pueden variar levemente en otro entorno:
+Probamos nuestra foto JPG de muestra de 4000×3000 (1.453.802 bytes) en Chromium 158 con todas las proporciones bloqueadas, un corte manual y la conversión a JPG. Estos datos salen de una prueba con una foto en una versión de navegador y pueden variar levemente en otro entorno:
 
 - 1:1: PNG de 3000×3000, 4.713.869 bytes
 - 4:3: PNG de 4000×3000, 5.750.961 bytes
@@ -36,11 +36,11 @@ Probamos nuestra foto JPG de muestra de 4000×3000 (1.453.802 bytes) en Chrome 1
 - Corte Libre manual (ANCHO 1200, ALTO 675): PNG de 1200×675, 88.654 bytes
 - Conversión del PNG 16:9 (4.573.790 bytes) a JPG en PNG a JPG: bajó a 682.629 bytes con los mismos 4000×2250 píxeles.
 
-Un recorte 16:9 de una foto JPG de 1.453.802 bytes subió a 4.573.790 bytes al exportarse como PNG, y al convertirlo a JPG bajó a 682.629 bytes manteniendo todo el encuadre intacto.
+Conviene notar el salto de tamaño al recortar un JPG de 1.453.802 bytes a un PNG de 4000×2250: subió a 4.573.790 bytes y al pasarlo a JPG bajó a 682.629 bytes en los mismos 4000×2250 píxeles (la compresión JPG tiene pérdida, por lo que los valores de píxel pueden variar ligeramente).
 
 ## Qué conviene tener en cuenta
 
-La salida en PNG evita sumar otra compresión JPG inmediata tras cortar. Si necesitas ajustarte a un límite de KB en un formulario, consulta el aviso del propio formulario y convierte cropped-image.png en [PNG a JPG](https://www.freeeimageresizer.com/es/png-to-jpg) o prueba nuestra guía sobre [problemas de tamaño de foto y firma en formularios](https://www.freeeimageresizer.com/es/blog/problemas-tamano-foto-y-firma-en-formularios-en-linea).
+El recortador guarda un PNG, así que el propio paso de recorte no añade compresión JPG. Si necesitas ajustarte a un límite de KB en un formulario, consulta el aviso del propio formulario y convierte cropped-image.png en [PNG a JPG](https://www.freeeimageresizer.com/es/png-to-jpg) o prueba nuestra guía sobre [problemas de tamaño de foto y firma en formularios](https://www.freeeimageresizer.com/es/blog/problemas-tamano-foto-y-firma-en-formularios-en-linea).
 
 ## Preguntas frecuentes
 

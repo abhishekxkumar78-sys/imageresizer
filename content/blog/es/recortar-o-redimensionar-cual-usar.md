@@ -25,12 +25,12 @@ Si el sujeto está descentrado y quieres mover la ventana de corte, utiliza mejo
 
 ## Lo que medimos en ambos flujos
 
-Probamos nuestra foto JPG de 4000×3000 (1.453.802 bytes) en Chrome 158 usando Calidad 85 y formato JPEG en la página principal, y la proporción 1:1 en el recortador. Estos valores corresponden a una prueba con un archivo de muestra en una versión de navegador y pueden variar ligeramente en otro sistema:
+Probamos nuestra foto JPG de 4000×3000 (1.453.802 bytes) en Chromium 158 usando Calidad 85 y formato JPEG en la página principal, y la proporción 1:1 en el recortador. Estos valores corresponden a una prueba con un archivo de muestra en una versión de navegador y pueden variar ligeramente en otro sistema:
 
 - Redimensionar a Ancho 1200 con Alto automático (Ajustar, JPEG, Calidad 85): generó 1200×900 y 89.289 bytes.
 - Ancho 1080 y Alto 1080 con Ajustar (escalar, sin recortar): 1080×1080 de 83.177 bytes; la esquina (5, 5) y el borde superior central (540, 5) marcaron RGB 255, 255, 255 por las franjas blancas arriba y abajo.
 - Ancho 1080 y Alto 1080 con Cubrir (recortar para llenar): 1080×1080 de 106.214 bytes; esquina (5, 5) en RGB 176, 128, 166 y parte superior (540, 5) en RGB 236, 130, 222, llenando todo el cuadro recortando laterales por igual.
-- Ancho 1080 y Alto 1080 con Estirar (ignorar proporción): 1080×1080 de 93.741 bytes; esquina (5, 5) en RGB 150, 127, 145 y parte superior (540, 5) en RGB 236, 130, 222, comprimiendo todo el ancho de 4000 píxeles en 1080 sin recortar.
+- Ancho 1080 y Alto 1080 con Estirar (ignorar proporción): 1080×1080 de 93.741 bytes; esquina (5, 5) en RGB 150, 127, 145 y parte superior (540, 5) en RGB 236, 130, 222, metiendo a la fuerza todo el cuadro 4000×3000 dentro de 1080×1080 sin conservar sus proporciones.
 - Recortador 1:1 en Recortar imagen: descarga siempre en PNG (cropped-image.png) con 3000×3000 píxeles y 4.713.869 bytes.
 
 ## Qué conviene usar en cada caso

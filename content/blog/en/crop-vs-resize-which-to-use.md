@@ -25,19 +25,19 @@ If you want to decide your exact crop box manually before saving, open [Crop Ima
 
 ## What we measured across Resize and Crop
 
-We tested our 4000×3000 sample JPG (1,453,802 bytes) in Chrome 158 on both the home resizer (Quality 85, JPEG) and the cropper. These figures come from one test with one sample photo in one browser version and can differ slightly elsewhere:
+We tested our 4000×3000 sample JPG (1,453,802 bytes) in Chromium 158 on both the home resizer (Quality 85, JPEG) and the cropper. These figures come from one test with one sample photo in one browser version and can differ slightly elsewhere:
 
 - Home resizer, Width 1200 with Height left Auto (Fit (scale, no crop), JPEG, Quality 85): saved 1200×900 JPEG (in4.jpg) weighing 89,289 bytes.
 - Home resizer, Width 1080 and Height 1080 in Fit (scale, no crop): saved 1080×1080 JPEG weighing 83,177 bytes; sampling corner (5, 5) and top middle (540, 5) showed RGB 255, 255, 255 solid white letterbox bars above and below the scaled photo.
 - Home resizer, Width 1080 and Height 1080 in Cover (crop to fill): saved 1080×1080 JPEG weighing 106,214 bytes; sampling corner (5, 5) measured RGB 176, 128, 166 and top middle (540, 5) measured RGB 236, 130, 222 because the photo filled edge to edge with balanced left/right cropping.
-- Home resizer, Width 1080 and Height 1080 in Stretch (ignore ratio): saved 1080×1080 JPEG weighing 93,741 bytes; corner (5, 5) measured RGB 150, 127, 145 and top middle (540, 5) measured RGB 236, 130, 222, keeping all 4000 pixels of width squashed horizontally into 1080 pixels.
+- Home resizer, Width 1080 and Height 1080 in Stretch (ignore ratio): saved 1080×1080 JPEG weighing 93,741 bytes; corner (5, 5) measured RGB 150, 127, 145 and top middle (540, 5) measured RGB 236, 130, 222, squeezing the whole 4000×3000 frame into 1080×1080 without keeping its proportions.
 - Crop page with 1:1 preset: always saved PNG (cropped-image.png) at 3000×3000 pixels and 4,713,869 bytes because cropping cuts pixels without scaling dimensions down or compressing as JPG.
 
 Look at those numbers side by side: resizing a 4000×3000 image to 1200×900 JPEG took only 89,289 bytes, whereas a 1:1 PNG crop stayed at 3000×3000 pixels and weighed 4,713,869 bytes. Meanwhile, typing both 1080 Width and 1080 Height gave three completely different results depending on Fit mode.
 
 ## Good to know when deciding between them
 
-Use Cover (crop to fill) or Crop Image when both target dimensions must match a square or vertical box without white letterbox strips, and only use Stretch (ignore ratio) for abstract textures rather than people or text. Because Crop Image always saves PNG, remember to run large cropped exports through the home resizer or a format converter whenever a website sets a KB ceiling, and check your form's notice for exact rules. To learn how pixel scaling interacts with compression quality, read our guide on [resizing without losing clarity](https://www.freeeimageresizer.com/blog/resize-image-without-losing-quality).
+Use Cover (crop to fill) or Crop Image when both target dimensions must match a square or vertical box without white letterbox strips, and only use Stretch (ignore ratio) for abstract textures rather than people or text. Because Crop Image always saves PNG, remember to run large cropped exports through the home resizer or a format converter whenever a website sets a KB ceiling, and check your form's notice for exact rules. To learn how pixel scaling interacts with compression quality, read our guide on [resizing without losing quality](https://www.freeeimageresizer.com/blog/resize-image-without-losing-quality).
 
 ## Frequently asked questions
 

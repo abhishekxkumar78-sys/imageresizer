@@ -19,12 +19,12 @@ Memberi tanda teks sederhana bermanfaat untuk foto karya sendiri atau pratinjau 
 1. Buka [Watermark](https://www.freeeimageresizer.com/id/watermark) dan pilih satu foto dari perangkat Anda.
 2. Pada Sesuaikan watermark, ganti isi Teks watermark dengan nama atau keterangan milik Anda.
 3. Pilih satu dari 5 letak pada Posisi: Tengah, Kanan bawah, Kiri bawah, Kanan atas, atau Kiri atas.
-4. Atur Ukuran font (16 sampai 120), ubah Transparansi (diuji pada nilai 20, 70, dan 100), dan pilih Putih, Hitam, atau Kustom di Warna teks.
+4. Atur Ukuran font (16 sampai 120), ubah Transparansi, dan pilih Putih, Hitam, atau Kustom di Warna teks.
 5. Klik Unduh gambar ber-watermark, lalu ubah lewat [PNG ke JPG](https://www.freeeimageresizer.com/id/png-to-jpg) bila ingin file foto lebih ringkas.
 
 ## Data yang kami ukur pada foto sampel
 
-Kami menguji foto JPG 4000×3000 (1.453.802 byte) di Chrome 158 dengan Ukuran font 48 dan warna Putih. Angka berikut berasal dari satu pengujian pada satu foto sampel di satu versi browser dan dapat sedikit berbeda di tempat lain:
+Kami menguji foto JPG 4000×3000 (1.453.802 byte) di Chromium 158 dengan Ukuran font 48 dan warna Putih. Angka berikut berasal dari satu pengujian pada satu foto sampel di satu versi browser dan dapat sedikit berbeda di tempat lain:
 
 - Pengaturan bawaan (Transparansi 70, ukuran 48, Posisi Tengah, Putih): menghasilkan PNG 4000×3000 berukuran 5.761.179 byte.
 - Uji Transparansi pada Posisi Tengah: nilai 20 menghasilkan 5.756.289 byte, nilai 70 sebesar 5.761.179 byte, dan nilai 100 sebesar 5.759.572 byte.

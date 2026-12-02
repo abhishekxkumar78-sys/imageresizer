@@ -24,7 +24,7 @@ Contrairement à un étirement, le recadrage coupe simplement les bords extérie
 
 ## Ce que nous avons mesuré sur les ratios
 
-Nous avons testé notre photo JPG de 4000×3000 (1 453 802 octets) sous Chrome 158 pour chaque ratio verrouillé, un format libre saisi au clavier et le passage en JPG. Ces chiffres viennent d'un essai avec une image échantillon sur une version de navigateur et peuvent différer ailleurs :
+Nous avons testé notre photo JPG de 4000×3000 (1 453 802 octets) sous Chromium 158 pour chaque ratio verrouillé, un format libre saisi au clavier et le passage en JPG. Ces chiffres viennent d'un essai avec une image échantillon sur une version de navigateur et peuvent différer ailleurs :
 
 - Ratio 1:1 : PNG 3000×3000 de 4 713 869 octets
 - Ratio 4:3 : PNG 4000×3000 de 5 750 961 octets
@@ -36,11 +36,11 @@ Nous avons testé notre photo JPG de 4000×3000 (1 453 802 octets) sous Chrome 1
 - Mode Libre saisi manuellement (LARGEUR 1200, HAUTEUR 675) : PNG 1200×675 de 88 654 octets
 - Passage du PNG 16:9 (4 573 790 octets) vers JPG sur PNG en JPG : réduit à 682 629 octets en gardant 4000×2250 pixels.
 
-On constate que le recadrage 16:9 en PNG pèse 4 573 790 octets alors que l'image JPG de départ faisait 1 453 802 octets, puis retombe à 682 629 octets une fois converti en JPG.
+Notez le bond de taille sur le recadrage 16:9 en PNG (4 573 790 octets contre 1 453 802 octets pour le JPG de départ), qui retombe à 682 629 octets en JPG aux mêmes dimensions 4000×2250 (la compression JPG étant avec perte, la valeur des pixels peut varier légèrement).
 
 ## Bon à savoir après le recadrage
 
-L'export PNG évite d'enchaîner plusieurs compressions JPG destructrices pendant la préparation. En cas de plafond strict en Ko, vérifiez la notice de votre formulaire puis convertissez cropped-image.png via [PNG en JPG](https://www.freeeimageresizer.com/fr/png-to-jpg). Pour d'autres cas courants de cadrage, lisez aussi notre guide sur les [problèmes de taille photo et signature en ligne](https://www.freeeimageresizer.com/fr/blog/problemes-de-taille-photo-et-signature-sur-les-formulaires-en-ligne).
+L'outil de recadrage enregistre un PNG, donc l'étape de recadrage elle-même n'ajoute pas de compression JPG. En cas de plafond strict en Ko, vérifiez la notice de votre formulaire puis convertissez cropped-image.png via [PNG en JPG](https://www.freeeimageresizer.com/fr/png-to-jpg). Pour d'autres cas courants de cadrage, lisez aussi notre guide sur les [problèmes de taille photo et signature en ligne](https://www.freeeimageresizer.com/fr/blog/problemes-de-taille-photo-et-signature-sur-les-formulaires-en-ligne).
 
 ## Foire aux questions
 

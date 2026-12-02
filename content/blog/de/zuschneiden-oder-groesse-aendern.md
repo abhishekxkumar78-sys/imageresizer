@@ -25,12 +25,12 @@ Für frei platzierbare Ausschnitte eignet sich [Bild zuschneiden](https://www.fr
 
 ## Unsere gemessenen Werte im direkten Vergleich
 
-Wir haben unser 4000×3000-Test-JPG (1.453.802 Bytes) in Chrome 158 mit Qualität 85 (JPEG) sowie beim 1:1-Zuschnitt getestet. Diese Angaben stammen aus einem Test mit einem Beispielfoto in einer Browserversion und können anderswo minimal abweichen:
+Wir haben unser 4000×3000-Test-JPG (1.453.802 Bytes) in Chromium 158 mit Qualität 85 (JPEG) sowie beim 1:1-Zuschnitt getestet. Diese Angaben stammen aus einem Test mit einem Beispielfoto in einer Browserversion und können anderswo minimal abweichen:
 
 - Breite 1200 bei leerer Höhe (Einpassen, JPEG, Qualität 85): ergab 1200×900 Pixel und 89.289 Bytes.
 - Breite 1080 und Höhe 1080 im Modus Einpassen (skalieren, nicht beschneiden): ergab 1080×1080 Pixel mit 83.177 Bytes; Ecke (5, 5) und oberer Rand (540, 5) zeigten RGB 255, 255, 255 durch weiße Balken oben und unten.
 - Breite 1080 und Höhe 1080 im Modus Füllen (zuschneiden zum Ausfüllen): ergab 1080×1080 Pixel mit 106.214 Bytes; Ecke (5, 5) maß RGB 176, 128, 166 und oberer Rand (540, 5) RGB 236, 130, 222 ohne weiße Balken.
-- Breite 1080 und Höhe 1080 im Modus Strecken (Seitenverhältnis ignorieren): ergab 1080×1080 Pixel mit 93.741 Bytes; Ecke (5, 5) maß RGB 150, 127, 145 und (540, 5) RGB 236, 130, 222, weil alle 4000 Pixel Breite auf 1080 gestaucht wurden.
+- Breite 1080 und Höhe 1080 im Modus Strecken (Seitenverhältnis ignorieren): ergab 1080×1080 Pixel mit 93.741 Bytes; Ecke (5, 5) maß RGB 150, 127, 145 und (540, 5) RGB 236, 130, 222, weil das gesamte 4000×3000-Bild ohne Wahrung des Seitenverhältnisses in 1080×1080 gepresst wurde.
 - Bild zuschneiden mit 1:1: speichert immer eine PNG-Datei (cropped-image.png), hier 3000×3000 Pixel und 4.713.869 Bytes.
 
 ## Praktische Entscheidungshilfe

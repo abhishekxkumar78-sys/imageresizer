@@ -212,7 +212,7 @@
 <li>Si el peso resulta alto para subirlo, pásalo por <a href="https://www.freeeimageresizer.com/es/png-to-jpg">PNG a JPG</a>.</li>
 </ol>
 <h2>Lo que medimos con cada proporción</h2>
-<p>Probamos nuestra foto JPG de muestra de 4000×3000 (1.453.802 bytes) en Chrome 158 con todas las proporciones bloqueadas, un corte manual y la conversión a JPG. Estos datos salen de una prueba con una foto en una versión de navegador y pueden variar levemente en otro entorno:</p>
+<p>Probamos nuestra foto JPG de muestra de 4000×3000 (1.453.802 bytes) en Chromium 158 con todas las proporciones bloqueadas, un corte manual y la conversión a JPG. Estos datos salen de una prueba con una foto en una versión de navegador y pueden variar levemente en otro entorno:</p>
 <ul>
 <li>1:1: PNG de 3000×3000, 4.713.869 bytes</li>
 <li>4:3: PNG de 4000×3000, 5.750.961 bytes</li>
@@ -224,9 +224,9 @@
 <li>Corte Libre manual (ANCHO 1200, ALTO 675): PNG de 1200×675, 88.654 bytes</li>
 <li>Conversión del PNG 16:9 (4.573.790 bytes) a JPG en PNG a JPG: bajó a 682.629 bytes con los mismos 4000×2250 píxeles.</li>
 </ul>
-<p>Un recorte 16:9 de una foto JPG de 1.453.802 bytes subió a 4.573.790 bytes al exportarse como PNG, y al convertirlo a JPG bajó a 682.629 bytes manteniendo todo el encuadre intacto.</p>
+<p>Conviene notar el salto de tamaño al recortar un JPG de 1.453.802 bytes a un PNG de 4000×2250: subió a 4.573.790 bytes y al pasarlo a JPG bajó a 682.629 bytes en los mismos 4000×2250 píxeles (la compresión JPG tiene pérdida, por lo que los valores de píxel pueden variar ligeramente).</p>
 <h2>Qué conviene tener en cuenta</h2>
-<p>La salida en PNG evita sumar otra compresión JPG inmediata tras cortar. Si necesitas ajustarte a un límite de KB en un formulario, consulta el aviso del propio formulario y convierte cropped-image.png en <a href="https://www.freeeimageresizer.com/es/png-to-jpg">PNG a JPG</a> o prueba nuestra guía sobre <a href="https://www.freeeimageresizer.com/es/blog/problemas-tamano-foto-y-firma-en-formularios-en-linea">problemas de tamaño de foto y firma en formularios</a>.</p>
+<p>El recortador guarda un PNG, así que el propio paso de recorte no añade compresión JPG. Si necesitas ajustarte a un límite de KB en un formulario, consulta el aviso del propio formulario y convierte cropped-image.png en <a href="https://www.freeeimageresizer.com/es/png-to-jpg">PNG a JPG</a> o prueba nuestra guía sobre <a href="https://www.freeeimageresizer.com/es/blog/problemas-tamano-foto-y-firma-en-formularios-en-linea">problemas de tamaño de foto y firma en formularios</a>.</p>
 <h2>Preguntas frecuentes</h2>
 <h3>¿Qué proporciones incluye el selector RELACIÓN DE ASPECTO?</h3>
 <p>Puedes elegir entre Libre, 1:1, 4:3, 3:2, 16:9, 9:16, 2:3 y 3:4. En modo Libre escribes cualquier ancho y alto en píxeles.</p>

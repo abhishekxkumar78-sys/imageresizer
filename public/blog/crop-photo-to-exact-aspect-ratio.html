@@ -202,7 +202,7 @@
 
             <div class="blog-post-body">
 <p>To trim a photograph to an exact shape without stretching faces or horizons, open <a href="https://www.freeeimageresizer.com/crop">Crop Image</a>, click Upload Image, select one of the presets under ASPECT RATIO (Free, 1:1, 4:3, 3:2, 16:9, 9:16, 2:3, 3:4), drag the frame or type custom WIDTH and HEIGHT numbers, and click Download Crop. Everything runs inside your browser memory and always downloads as cropped-image.png.</p>
-<p>Cropping removes unwanted outer edges while keeping subject proportions true, unlike squashing an image to fit a box. Because the cropper exports uncompressed-alpha PNG rather than JPG, high-resolution camera crops can weigh several megabytes until you convert or compress them afterward.</p>
+<p>Cropping removes unwanted outer edges while keeping subject proportions true, unlike squashing an image to fit a box. Because the cropper saves PNG instead of JPG, high-resolution camera crops can weigh several megabytes until you convert or compress them afterward.</p>
 <h2>Step-by-step ratio cropping</h2>
 <ol>
 <li>Go to <a href="https://www.freeeimageresizer.com/crop">Crop Image</a> and press Upload Image.</li>
@@ -212,7 +212,7 @@
 <li>If an upload portal restricts file weight, open our <a href="https://www.freeeimageresizer.com/png-to-jpg">PNG to JPG Converter</a> to turn cropped-image.png into a lighter JPG file.</li>
 </ol>
 <h2>What we measured across presets</h2>
-<p>We ran our 4000×3000 sample JPG (1,453,802 bytes) through all seven locked presets on Chrome 158, plus one custom pixel test and a PNG-to-JPG conversion. These figures come from one test with one sample photo in one browser version and can differ slightly elsewhere:</p>
+<p>We ran our 4000×3000 sample JPG (1,453,802 bytes) through all seven locked presets on Chromium 158, plus one custom pixel test and a PNG-to-JPG conversion. These figures come from one test with one sample photo in one browser version and can differ slightly elsewhere:</p>
 <ul>
 <li>1:1 preset: 3000×3000 PNG, 4,713,869 bytes</li>
 <li>4:3 preset: 4000×3000 PNG, 5,750,961 bytes</li>
@@ -224,9 +224,9 @@
 <li>Free mode custom pixels (WIDTH 1200, HEIGHT 675): 1200×675 PNG, 88,654 bytes</li>
 <li>Converting the 16:9 crop PNG (4,573,790 bytes) on PNG to JPG: dropped to 682,629 bytes at the same 4000×2250 dimensions.</li>
 </ul>
-<p>Look closely at the jump in file size when cropping a 1,453,802-byte JPG into a 4000×2250 PNG: 4,573,790 bytes is over three times the entire uncropped JPG. Switching that 16:9 PNG to JPG cut weight down to 682,629 bytes without losing a single cropped pixel in frame width or height.</p>
+<p>Note the jump in file size when cropping a 1,453,802-byte JPG into a 4000×2250 PNG: 4,573,790 bytes is over three times the entire uncropped JPG. Switching that 16:9 PNG to JPG cut weight down to 682,629 bytes at the same 4000×2250 dimensions (JPG compression is lossy, so pixel values can change slightly).</p>
 <h2>Good to know about PNG crops</h2>
-<p>ImageResizer's cropper intentionally exports PNG so your cut edges never suffer immediate double JPG compression artifacts. When submitting forms or uploading to portals with strict KB rules, always check your form's notice and either enter TARGET FILE SIZE (OPTIONAL) or convert cropped-image.png on our <a href="https://www.freeeimageresizer.com/png-to-jpg">PNG to JPG page</a> first. For troubleshooting cropped portraits or strict portal dimensions, read our guide on <a href="https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms">photo and signature size problems on online forms</a>.</p>
+<p>The cropper saves a PNG, so the crop step itself adds no JPG compression. When submitting forms or uploading to portals with strict KB rules, always check your form's notice and either enter TARGET FILE SIZE (OPTIONAL) or convert cropped-image.png on our <a href="https://www.freeeimageresizer.com/png-to-jpg">PNG to JPG page</a> first. For troubleshooting cropped portraits or strict portal dimensions, read our guide on <a href="https://www.freeeimageresizer.com/blog/photo-and-signature-size-problems-on-online-forms">photo and signature size problems on online forms</a>.</p>
 <h2>Frequently asked questions</h2>
 <h3>What aspect ratio presets are built into ImageResizer?</h3>
 <p>The ASPECT RATIO selector offers Free, 1:1, 4:3, 3:2, 16:9, 9:16, 2:3, and 3:4. Selecting Free lets you type any WIDTH and HEIGHT pixel numbers freely.</p>
