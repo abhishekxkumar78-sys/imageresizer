@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <!-- Clarity tracking code for https://freeeimageresizer.com/ -->
+    <script>
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "ymnkk7wd6f");
+    </script>
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9352101497153646"
+     crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bearbeiten Sie Fotos im Browser mit Drehung, Spiegelung und Reglern für Helligkeit, Kontrast, Belichtung, Gamma, Sättigung, Temperatur und Farbton.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta property="og:title" content="Bildeditor online | ImageResizer">
+    <meta property="og:description" content="Bearbeiten Sie Fotos im Browser mit Drehung, Spiegelung und Reglern für Helligkeit, Kontrast, Belichtung, Gamma, Sättigung, Temperatur und Farbton.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ImageResizer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bildeditor online | ImageResizer">
+    <meta name="twitter:description" content="Bearbeiten Sie Fotos im Browser mit Drehung, Spiegelung und Reglern für Helligkeit, Kontrast, Belichtung, Gamma, Sättigung, Temperatur und Farbton.">
+    <title>Bildeditor online | ImageResizer</title>
+    <link rel="canonical" href="https://www.freeeimageresizer.com/de/edit" />
+    <link rel="alternate" hreflang="x-default" href="https://www.freeeimageresizer.com/edit" />
+    <link rel="alternate" hreflang="en" href="https://www.freeeimageresizer.com/edit" />
+    <link rel="alternate" hreflang="es" href="https://www.freeeimageresizer.com/es/edit" />
+    <link rel="alternate" hreflang="pt" href="https://www.freeeimageresizer.com/pt/edit" />
+    <link rel="alternate" hreflang="fr" href="https://www.freeeimageresizer.com/fr/edit" />
+    <link rel="alternate" hreflang="de" href="https://www.freeeimageresizer.com/de/edit" />
+    <link rel="alternate" hreflang="hi" href="https://www.freeeimageresizer.com/hi/edit" />
+    <link rel="alternate" hreflang="id" href="https://www.freeeimageresizer.com/id/edit" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/style.css">
+    <!-- pdf-lib CDN for client-side PDF assembly -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+    <!-- pdf.js CDN for client-side preview and page rendering -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <style>
+        #settingsSection.video-mode div[style*="grid-template-columns"] > div {
+            min-width: 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        #settingsSection.video-mode div[style*="grid-template-columns"] > div:first-child > div:first-child {
+            width: 100%;
+            box-sizing: border-box;
+        }
+        #settingsSection.video-mode #imagePreview {
+            max-width: 100%;
+            height: auto;
+            max-height: 320px;
+            display: block;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Bilder online bearbeiten",
+  "url": "https://www.freeeimageresizer.com/de/edit",
+  "description": "Bearbeiten Sie Fotos im Browser mit Drehung, Spiegelung und Reglern für Helligkeit, Kontrast, Belichtung, Gamma, Sättigung, Temperatur und Farbton.",
+  "applicationCategory": "PhotoApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "de",
+  "browserRequirements": "Requires JavaScript. Image processing runs in your browser.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ImageResizer",
+    "url": "https://www.freeeimageresizer.com"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Welche Formate kann ich herunterladen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sie können eine bearbeitete Kopie als JPG, PNG oder WebP herunterladen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ändert dieser Editor die Originaldatei?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Die Originaldatei bleibt unverändert. Der Editor erstellt einen separaten Download."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bleiben EXIF-Metadaten erhalten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Heruntergeladene Dateien behalten keine EXIF-Metadaten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich Änderungen als Projekt speichern?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Dieser Editor erstellt einen Bilddownload und speichert keine Projektdateien."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum kann ein großes Foto länger dauern?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Große Fotos benötigen mehr Browserspeicher und Rechenzeit. Einige ältere Handys können länger brauchen."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-left">
+            <a href="/de/" class="header-logo-link">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                        <circle cx="14" cy="14" r="14" fill="#6366f1" />
+                        <path d="M9 11.5C9 10.1193 10.1193 9 11.5 9H16.5C17.8807 9 19 10.1193 19 11.5V16.5C19 17.8807 17.8807 19 16.5 19H11.5C10.1193 19 9 17.8807 9 16.5V11.5Z" stroke="white" stroke-width="1.5" />
+                        <path d="M9 15L12.293 11.707C12.683 11.317 13.317 11.317 13.707 11.707L19 17" stroke="white" stroke-width="1.5" stroke-linecap="round" />
+                        <circle cx="16" cy="12" r="1" fill="white" />
+                    </svg>
+                </div>
+                <span class="logo-text">ImageResizer</span>
+            </a>
+        </div>
+        <div class="header-actions">
+            <div class="lang-switcher">
+                <span class="lang-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                </span>
+                <select class="lang-select" onchange="window.location.href=this.value" aria-label="Sprache auswählen">
+                    <option value="/edit">English</option>
+                    <option value="/es/edit">Español</option>
+                    <option value="/pt/edit">Português</option>
+                    <option value="/fr/edit">Français</option>
+                    <option value="/de/edit" selected>Deutsch</option>
+                    <option value="/hi/edit">हिन्दी</option>
+                    <option value="/id/edit">Bahasa Indonesia</option>
+                </select>
+            </div>
+            <button class="nav-hamburger" aria-label="Navigationsmenü öffnen" aria-expanded="false" aria-controls="mobile-nav">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <nav class="header-nav" id="mobile-nav">
+            <a href="/de/" class="nav-btn">Größe ändern</a>
+            <a href="/de/crop" class="nav-btn">Zuschneiden</a>
+            <a href="/de/compress" class="nav-btn">Komprimieren</a>
+            <a href="/de/convert" class="nav-btn">Konverter</a>
+            <span class="nav-btn active-nav-link">Wasserzeichen</span>
+            <a href="/de/image-to-pdf" class="nav-btn">Bild in PDF</a>
+            <a href="/de/blog" class="nav-link">Blog</a>
+            <a href="/about" class="nav-link">Über uns</a>
+            <a href="/contact" class="nav-link">Kontakt</a>
+        </nav>
+    </header>
+    <main class="edit-page">
+        <section class="edit-tool-section" aria-labelledby="editHeading">
+            <h1 id="editHeading">Bilder online bearbeiten</h1>
+            <p class="edit-intro">Drehen und spiegeln Sie ein Bild und passen Sie die Farben an. Laden Sie danach eine bearbeitete Kopie als JPG, PNG oder WebP herunter.</p>
+            <div class="edit-tool-card">
+                <section class="edit-preview-column" aria-labelledby="editPreviewTitle">
+                    <h2 id="editPreviewTitle">Vorschau</h2>
+                    <div class="edit-drop-zone" id="editDropZone">
+                        <p id="editPreviewPlaceholder">Wählen Sie ein Bild aus, um zu beginnen.</p>
+                        <canvas id="editPreviewCanvas" hidden aria-label="Vorschau"></canvas>
+                    </div>
+                    <div class="edit-file-actions">
+                        <button class="btn-select" id="selectEditImageButton" type="button">Bild auswählen</button>
+                        <input id="editFileInput" type="file" accept="image/*" hidden>
+                        <button class="edit-compare-button" id="compareEditButton" type="button" aria-pressed="false">Zum Vergleichen halten</button>
+                    </div>
+                    <p class="edit-size-line" id="originalSize" aria-live="polite"></p>
+                    <p class="edit-size-line" id="outputSize" aria-live="polite"></p>
+                    <p class="edit-message" id="editMessage" role="status" aria-live="polite"></p>
+                </section>
+                <section class="edit-controls-column" aria-label="Ausgabeformat">
+                    <div class="edit-geometry-controls">
+                        <button class="edit-control-button" id="rotateLeftButton" type="button">Nach links drehen</button>
+                        <button class="edit-control-button" id="rotateRightButton" type="button">Nach rechts drehen</button>
+                        <button class="edit-control-button" id="rotate180Button" type="button">Um 180° drehen</button>
+                        <button class="edit-control-button" id="flipHorizontalButton" type="button" aria-pressed="false">Horizontal spiegeln</button>
+                        <button class="edit-control-button" id="flipVerticalButton" type="button" aria-pressed="false">Vertikal spiegeln</button>
+                    </div>
+                    <div class="edit-sliders">
+                        <div class="setting-field edit-slider-field"><div class="edit-slider-heading"><label class="setting-label" for="brightnessSlider">Helligkeit</label><span id="brightnessValue" class="edit-slider-value">0</span></div><input type="range" id="brightnessSlider" class="setting-slider edit-slider" min="-100" max="100" step="1" value="0" style="width:100%; accent-color:var(--primary);"></div>
+                        <div class="setting-field edit-slider-field"><div class="edit-slider-heading"><label class="setting-label" for="contrastSlider">Kontrast</label><span id="contrastValue" class="edit-slider-value">0</span></div><input type="range" id="contrastSlider" class="setting-slider edit-slider" min="-100" max="100" step="1" value="0" style="width:100%; accent-color:var(--primary);"></div>
+                        <div class="setting-field edit-slider-field"><div class="edit-slider-heading"><label class="setting-label" for="exposureSlider">Belichtung</label><span id="exposureValue" class="edit-slider-value">0.0</span></div><input type="range" id="exposureSlider" class="setting-slider edit-slider" min="-2" max="2" step="0.1" value="0" style="width:100%; accent-color:var(--primary);"></div>
+                        <div class="setting-field edit-slider-field"><div class="edit-slider-heading"><label class="setting-label" for="gammaSlider">Gamma</label><span id="gammaValue" class="edit-slider-value">1.00</span></div><input type="range" id="gammaSlider" class="setting-slider edit-slider" min="0.2" max="3" step="0.05" value="1" style="width:100%; accent-color:var(--primary);"></div>
+                        <div class="setting-field edit-slider-field"><div class="edit-slider-heading"><label class="setting-label" for="saturationSlider">Sättigung</label><span id="saturationValue" class="edit-slider-value">0</span></div><input type="range" id="saturationSlider" class="setting-slider edit-slider" min="-100" max="100" step="1" value="0" style="width:100%; accent-color:var(--primary);"></div>
+                        <div class="setting-field edit-slider-field"><div class="edit-slider-heading"><label class="setting-label" for="temperatureSlider">Temperatur</label><span id="temperatureValue" class="edit-slider-value">0</span></div><input type="range" id="temperatureSlider" class="setting-slider edit-slider" min="-100" max="100" step="1" value="0" style="width:100%; accent-color:var(--primary);"></div>
+                        <div class="setting-field edit-slider-field"><div class="edit-slider-heading"><label class="setting-label" for="tintSlider">Farbton</label><span id="tintValue" class="edit-slider-value">0</span></div><input type="range" id="tintSlider" class="setting-slider edit-slider" min="-100" max="100" step="1" value="0" style="width:100%; accent-color:var(--primary);"></div>
+                    </div>
+                    <div class="setting-field edit-format-field">
+                        <label class="setting-label" for="outputFormat">Ausgabeformat</label>
+                        <select id="outputFormat" class="setting-select">
+                            <option value="jpg" selected>JPG</option>
+                            <option value="png">PNG</option>
+                            <option value="webp">WebP</option>
+                        </select>
+                    </div>
+                    <div class="setting-field edit-target-field" id="targetFileSizeField">
+                        <label class="setting-label" for="targetFileSize">Target File Size (Optional)</label>
+                        <div class="edit-target-controls">
+                            <input type="number" id="targetFileSize" class="setting-input" min="1" step="any" inputmode="decimal">
+                            <select id="targetFileSizeUnit" class="setting-select" aria-label="KB or MB">
+                                <option value="KB" selected>KB</option><option value="MB">MB</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="edit-action-buttons">
+                        <button class="edit-control-button" id="resetEditButton" type="button">Zurücksetzen</button>
+                        <button class="btn-process" id="downloadEditButton" type="button" disabled><span id="downloadLabel">Herunterladen</span></button>
+                    </div>
+                </section>
+            </div>
+        </section>
+        <section class="edit-content-section">
+            <h2>Was kann dieser Bildeditor?</h2><p>Der Editor bietet Drehung, horizontale und vertikale Spiegelung sowie Regler für Helligkeit, Kontrast, Belichtung, Gamma, Sättigung, Temperatur und Farbton.</p>
+            <h2>So funktioniert es</h2><ol>            <li>Wählen Sie ein Bild von Ihrem Gerät aus oder ziehen Sie es in den Vorschaubereich.</li>
+            <li>Passen Sie Drehung, Spiegelung und Farbregler an.</li>
+            <li>Halten Sie Vergleichen gedrückt, um das Original zu sehen, oder wählen Sie Zurücksetzen.</li>
+            <li>Wählen Sie ein Format und laden Sie die bearbeitete Kopie herunter.</li></ol>
+            <h2>Grenzen</h2><p>Die Verarbeitung läuft im Browser. Einige große Fotos können auf älteren Handys langsam sein. JPG ist verlustbehaftet. Heruntergeladene Dateien behalten keine EXIF-Metadaten. Änderungen werden nicht als Projekt gespeichert.</p>
+            <h2>Häufige Fragen</h2><div class="edit-faq-list">            <article class="edit-faq-item"><h3>Welche Formate kann ich herunterladen?</h3><p>Sie können eine bearbeitete Kopie als JPG, PNG oder WebP herunterladen.</p></article>
+            <article class="edit-faq-item"><h3>Ändert dieser Editor die Originaldatei?</h3><p>Nein. Die Originaldatei bleibt unverändert. Der Editor erstellt einen separaten Download.</p></article>
+            <article class="edit-faq-item"><h3>Bleiben EXIF-Metadaten erhalten?</h3><p>Nein. Heruntergeladene Dateien behalten keine EXIF-Metadaten.</p></article>
+            <article class="edit-faq-item"><h3>Kann ich Änderungen als Projekt speichern?</h3><p>Nein. Dieser Editor erstellt einen Bilddownload und speichert keine Projektdateien.</p></article>
+            <article class="edit-faq-item"><h3>Warum kann ein großes Foto länger dauern?</h3><p>Große Fotos benötigen mehr Browserspeicher und Rechenzeit. Einige ältere Handys können länger brauchen.</p></article></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-columns">
+                <div class="footer-col footer-col-brand">
+                    <div class="footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                            <circle cx="14" cy="14" r="14" fill="#6366f1" />
+                            <path d="M9 11.5C9 10.1193 10.1193 9 11.5 9H16.5C17.8807 9 19 10.1193 19 11.5V16.5C19 17.8807 17.8807 19 16.5 19H11.5C10.1193 19 9 17.8807 9 16.5V11.5Z" stroke="white" stroke-width="1.5" />
+                            <path d="M9 15L12.293 11.707C12.683 11.317 13.317 11.317 13.707 11.707L19 17" stroke="white" stroke-width="1.5" stroke-linecap="round" />
+                            <circle cx="16" cy="12" r="1" fill="white" />
+                        </svg>
+                        <span>ImageResizer</span>
+                    </div>
+                    <p class="footer-text">Free online image watermark and resizer tool.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Zuschneiden &amp; Größe ändern</h4>
+                    <a href="/de/" class="footer-link">Größe ändern</a>
+                    <a href="/de/crop" class="footer-link">Zuschneiden</a>
+                    <a href="/de/compress" class="footer-link">Komprimieren</a>
+                    <a href="/de/convert" class="footer-link">Konverter</a>
+                    <a href="/de/watermark" class="footer-link">Wasserzeichen</a>
+                    <a href="/de/image-to-pdf" class="footer-link">Bild in PDF</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Legal</h4>
+                    <a href="/privacy" class="footer-link">Datenschutzerklärung</a>
+                    <a href="/terms" class="footer-link">AGB</a>
+                </div>
+            </div>
+            <p class="footer-copy">&#169; 2026 ImageResizer. All rights reserved.</p>
+        </div>
+    </footer>
+
+        <script src="/media-i18n.js"></script>
+    <script src="/media-ui.js"></script>
+    <script src="/media-video.js"></script>
+    <script src="/edit-tool.js"></script>
+    <script>
+    (function() {
+        const hamburger = document.querySelector('.nav-hamburger');
+        const nav = document.querySelector('.header-nav');
+        if (!hamburger || !nav) return;
+
+        function toggleMenu() {
+            const isOpen = nav.classList.toggle('is-open');
+            hamburger.setAttribute('aria-expanded', isOpen);
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+        }
+
+        function closeMenu() {
+            nav.classList.remove('is-open');
+            hamburger.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        hamburger.addEventListener('click', toggleMenu);
+        nav.querySelectorAll('a, span').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+        document.addEventListener('click', (e) => {
+            if (nav.classList.contains('is-open') && !nav.contains(e.target) && !hamburger.contains(e.target)) {
+                closeMenu();
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && nav.classList.contains('is-open')) closeMenu();
+        });
+    })();
+    </script>
+    <script>window.EDIT_COPY={"selectImage":"Bild auswählen","preview":"Vorschau","originalSize":"Originalgröße: {width} × {height} px","rotateLeft":"Nach links drehen","rotateRight":"Nach rechts drehen","rotate180":"Um 180° drehen","flipHorizontal":"Horizontal spiegeln","flipVertical":"Vertikal spiegeln","brightness":"Helligkeit","contrast":"Kontrast","exposure":"Belichtung","gamma":"Gamma","saturation":"Sättigung","temperature":"Temperatur","tint":"Farbton","outputFormat":"Ausgabeformat","targetSize":"Target File Size (Optional)","reset":"Zurücksetzen","compare":"Zum Vergleichen halten","download":"Herunterladen","busy":"Bild wird vorbereitet...","placeholder":"Wählen Sie ein Bild aus, um zu beginnen.","imageError":"Dieses Bild konnte nicht geöffnet werden. Wählen Sie eine andere Bilddatei.","exportError":"Das bearbeitete Bild konnte nicht erstellt werden. Versuchen Sie es erneut oder wählen Sie ein anderes Format.","formatError":"Dieses Format ist in diesem Browser nicht verfügbar. Wählen Sie JPG oder PNG.","outputSize":"Ausgabe: {width} × {height} px, {size}"};</script>
+</body>
+
+</html>
