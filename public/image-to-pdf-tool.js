@@ -10,6 +10,35 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const orientationSelect = document.getElementById('orientationSelect');
     const marginSelect = document.getElementById('marginSelect');
+    const settingsGrid = orientationSelect ? orientationSelect.parentElement.parentElement : null;
+    const locale = (document.documentElement.lang || 'en').split('-')[0];
+    const singlePageLabels = {
+        en: ['Download this page as image', 'Single page format'],
+        es: ['Descargar esta página como imagen', 'Formato de página individual'],
+        pt: ['Baixar esta página como imagem', 'Formato de página individual'],
+        fr: ['Télécharger cette page en image', "Format d'une seule page"],
+        de: ['Diese Seite als Bild herunterladen', 'Format für einzelne Seite'],
+        hi: ['यह पेज इमेज के रूप में डाउनलोड करें', 'सिंगल पेज का फ़ॉर्मेट'],
+        id: ['Unduh halaman ini sebagai gambar', 'Format halaman tunggal']
+    };
+    const singlePageText = singlePageLabels[locale] || singlePageLabels.en;
+    let singlePageFormat = null;
+    if (settingsGrid) {
+        const field = document.createElement('div');
+        field.className = 'setting-field';
+        const label = document.createElement('label');
+        label.className = 'setting-label';
+        label.htmlFor = 'singlePageFormatSelect';
+        label.textContent = singlePageText[1];
+        label.style.cssText = 'display:block; font-size:14px; font-weight:600; color:var(--text-primary); margin-bottom:6px;';
+        singlePageFormat = document.createElement('select');
+        singlePageFormat.id = 'singlePageFormatSelect';
+        singlePageFormat.className = 'setting-select';
+        singlePageFormat.style.cssText = 'width:100%; padding:10px 14px; border-radius:var(--radius-md); border:1px solid var(--border); font-family:inherit; font-size:14px;';
+        singlePageFormat.innerHTML = '<option value="jpg" selected>JPG</option><option value="png">PNG</option>';
+        field.append(label, singlePageFormat);
+        settingsGrid.appendChild(field);
+    }
     const downloadPdfBtn = document.getElementById('downloadPdfBtn');
     const imageCountBadge = document.getElementById('imageCountBadge');
     const pdfPageNotice = document.getElementById('pdfPageNotice');
@@ -28,10 +57,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const zoomSlider = document.getElementById('zoomSlider');
     const zoomResetBtn = document.getElementById('zoomResetBtn');
 
-    // Pin pdf.js worker URL
-    if (window.pdfjsLib) {
-        window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-    }
+    // Some translated pages omit the pdf.js tag; load it on demand for PDF inputs.
+    const pdfJsReady = window.pdfjsLib ? Promise.resolve() : new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+        script.onload = resolve;
+        script.onerror = () => reject(new Error('PDF viewer library is still loading.'));
+        document.head.appendChild(script);
+    }).then(() => undefined);
+    pdfJsReady.then(() => {
+        if (window.pdfjsLib) {
+            window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+        }
+    }, () => {});
 
     let imageList = [];
     const sourcePdfs = new Map(); // sourceId -> { bytes: ArrayBuffer, name: string }
@@ -463,12 +501,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     async function expandPdfIntoQueue(file) {
-        if (!window.pdfjsLib) {
-            alert('PDF viewer library is still loading. Please try again in a moment.');
-            return;
-        }
-
         try {
+            await pdfJsReady;
+            if (!window.pdfjsLib) throw new Error('PDF viewer library is unavailable.');
             let arrayBuffer;
             if (file.arrayBuffer) {
                 arrayBuffer = await file.arrayBuffer();
@@ -744,6 +779,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div style="display:flex; align-items:center; gap:6px; flex-shrink:0;">
                     <button class="btn-move-up" data-index="${index}" ${index === 0 ? 'disabled style="opacity:0.4; cursor:default;"' : ''} style="padding:6px 10px; border-radius:6px; border:1px solid var(--border); background:#fff; cursor:pointer; font-size:12px;">&uarr;</button>
                     <button class="btn-move-down" data-index="${index}" ${index === imageList.length - 1 ? 'disabled style="opacity:0.4; cursor:default;"' : ''} style="padding:6px 10px; border-radius:6px; border:1px solid var(--border); background:#fff; cursor:pointer; font-size:12px;">&darr;</button>
+                    <button class="btn-download-page" data-item-id="${item.id}" aria-label="${singlePageText[0]}" title="${singlePageText[0]}" style="width:29px; height:28px; box-sizing:border-box; padding:0; border-radius:6px; border:1px solid var(--border); background:#fff; cursor:pointer; font-size:12px; display:flex; align-items:center; justify-content:center;" type="button"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg></button>
                     <button class="btn-remove" data-index="${index}" style="padding:6px 10px; border-radius:6px; border:1px solid #fee2e2; background:#fff5f5; color:#ef4444; cursor:pointer; font-weight:700; font-size:12px;">✕</button>
                 </div>
             `;
@@ -770,7 +806,7 @@ document.addEventListener('DOMContentLoaded', () => {
             card.addEventListener('click', (e) => {
                 if (isDragging) return;
                 // Exclude clicks on up/down/remove buttons
-                if (e.target.closest('.btn-move-up') || e.target.closest('.btn-move-down') || e.target.closest('.btn-remove')) {
+                if (e.target.closest('.btn-move-up') || e.target.closest('.btn-move-down') || e.target.closest('.btn-remove') || e.target.closest('.btn-download-page')) {
                     return;
                 }
                 openPreviewModal(item, index + 1);
@@ -841,7 +877,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         // Prevent drag initiation and prevent triggering preview when clicking controls
-        thumbnailGrid.querySelectorAll('.btn-move-up, .btn-move-down, .btn-remove').forEach(btn => {
+        thumbnailGrid.querySelectorAll('.btn-move-up, .btn-move-down, .btn-remove, .btn-download-page').forEach(btn => {
             btn.addEventListener('mousedown', (e) => {
                 e.stopPropagation();
                 const card = btn.closest('.pdf-thumb-card');
@@ -895,6 +931,74 @@ document.addEventListener('DOMContentLoaded', () => {
                 renderThumbnails();
             });
         });
+
+        thumbnailGrid.querySelectorAll('.btn-download-page').forEach(btn => {
+            btn.addEventListener('click', async (e) => {
+                e.stopPropagation();
+                const button = e.currentTarget;
+                const item = imageList.find(row => String(row.id) === button.getAttribute('data-item-id'));
+                if (!item) return;
+                button.disabled = true;
+                try {
+                    await downloadSinglePageImage(item);
+                } catch (err) {
+                    console.error('Error downloading page image:', err);
+                    alert('Could not download this page: ' + (err && err.message ? err.message : 'Unknown error'));
+                } finally {
+                    button.disabled = false;
+                }
+            });
+        });
+    }
+
+    async function downloadSinglePageImage(item) {
+        const format = singlePageFormat ? singlePageFormat.value : 'jpg';
+        const mime = format === 'png' ? 'image/png' : 'image/jpeg';
+        const canvas = document.createElement('canvas');
+        try {
+            let sourceName;
+            if (item.type === 'pdf-page') {
+                const srcInfo = sourcePdfs.get(item.sourceId);
+                if (!srcInfo || !window.pdfjsLib) throw new Error('The source PDF is unavailable.');
+                sourceName = srcInfo.name.replace(/\.pdf$/i, '');
+                const loadingTask = window.pdfjsLib.getDocument({ data: new Uint8Array(srcInfo.bytes.slice(0)) });
+                const pdfDoc = await loadingTask.promise;
+                const page = await pdfDoc.getPage(item.pageIndex + 1);
+                const baseViewport = page.getViewport({ scale: 1 });
+                const scale = Math.min(2, 4096 / Math.max(baseViewport.width, baseViewport.height));
+                const viewport = page.getViewport({ scale });
+                canvas.width = Math.floor(viewport.width);
+                canvas.height = Math.floor(viewport.height);
+                const ctx = canvas.getContext('2d');
+                if (format === 'jpg') { ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, canvas.width, canvas.height); }
+                await page.render({ canvasContext: ctx, viewport }).promise;
+                if (typeof pdfDoc.destroy === 'function') await pdfDoc.destroy();
+            } else {
+                sourceName = item.name.replace(/\.[^.]+$/, '');
+                const image = new Image();
+                const objectUrl = URL.createObjectURL(item.file);
+                try {
+                    await new Promise((resolve, reject) => {
+                        image.onload = resolve;
+                        image.onerror = () => reject(new Error('The source image could not be decoded.'));
+                        image.src = objectUrl;
+                    });
+                    canvas.width = image.naturalWidth;
+                    canvas.height = image.naturalHeight;
+                    const ctx = canvas.getContext('2d');
+                    if (format === 'jpg') { ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, canvas.width, canvas.height); }
+                    ctx.drawImage(image, 0, 0);
+                } finally {
+                    URL.revokeObjectURL(objectUrl);
+                }
+            }
+            const blob = await new Promise((resolve, reject) => canvas.toBlob(result => result ? resolve(result) : reject(new Error('Image encoding failed.')), mime, format === 'jpg' ? 0.92 : undefined));
+            const pageSuffix = item.type === 'pdf-page' ? `-page-${item.pageIndex + 1}` : '';
+            downloadBlob(blob, `${sourceName}${pageSuffix}.${format}`);
+        } finally {
+            canvas.width = 0;
+            canvas.height = 0;
+        }
     }
 
     if (downloadPdfBtn) {

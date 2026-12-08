@@ -2336,6 +2336,7 @@ body.crop-page .lang-icon {
   /* PDF Card button touch targets */
   .btn-move-up,
   .btn-move-down,
+  .btn-download-page,
   .btn-remove {
     min-width: 40px;
     min-height: 40px;
