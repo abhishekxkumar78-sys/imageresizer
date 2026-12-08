@@ -76,6 +76,7 @@ const BLOG_PNG_TO_JPG = {
 const LOCALE_UI = {
   en: {
     langName: 'English',
+    editNavLabel: 'Edit',
     settingsH3: 'Format Conversion Settings',
     origLabel: 'Original Format',
     targetLabel: 'Target Format',
@@ -106,6 +107,7 @@ const LOCALE_UI = {
   },
   es: {
     langName: 'Español',
+    editNavLabel: 'Editar',
     settingsH3: 'Ajustes de conversión',
     origLabel: 'Formato Original',
     targetLabel: 'Formato Destino',
@@ -136,6 +138,7 @@ const LOCALE_UI = {
   },
   pt: {
     langName: 'Português',
+    editNavLabel: 'Editar',
     settingsH3: 'Ajustes de conversão',
     origLabel: 'Formato Original',
     targetLabel: 'Formato Destino',
@@ -166,6 +169,7 @@ const LOCALE_UI = {
   },
   fr: {
     langName: 'Français',
+    editNavLabel: 'Éditer',
     settingsH3: 'Réglages de conversion',
     origLabel: "Format d'origine",
     targetLabel: 'Format cible',
@@ -196,6 +200,7 @@ const LOCALE_UI = {
   },
   de: {
     langName: 'Deutsch',
+    editNavLabel: 'Bearbeiten',
     settingsH3: 'Konvertierungseinstellungen',
     origLabel: 'Ursprüngliches Format',
     targetLabel: 'Zielformat',
@@ -226,6 +231,7 @@ const LOCALE_UI = {
   },
   hi: {
     langName: 'हिन्दी',
+    editNavLabel: 'एडिट करें',
     settingsH3: 'कन्वर्ज़न सेटिंग्स',
     origLabel: 'मूल फॉर्मेट',
     targetLabel: 'नया फॉर्मेट',
@@ -256,6 +262,7 @@ const LOCALE_UI = {
   },
   id: {
     langName: 'Bahasa Indonesia',
+    editNavLabel: 'Edit',
     settingsH3: 'Pengaturan konversi',
     origLabel: 'Format Asal',
     targetLabel: 'Format Tujuan',
@@ -1368,6 +1375,10 @@ function buildHeader(headerRaw, lang, slug) {
     /<span class="nav-btn active-nav-link">([\s\S]*?)<\/span>/,
     `<a href="${convertHref}" class="nav-btn active-nav-link">$1</a>`
   );
+  const editHref = lang === 'en' ? '/edit' : `/${lang}/edit`;
+  if (!h.includes(`href="${editHref}"`)) {
+    h = h.replace(/(<a href="[^"]*\/crop" class="nav-btn">[\s\S]*?<\/a>)/, `$1\n            <a href="${editHref}" class="nav-btn">${LOCALE_UI[lang].editNavLabel}</a>`);
+  }
   return h;
 }
 

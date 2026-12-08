@@ -31,6 +31,7 @@ const LANGUAGES = {
     nav: {
       resize: 'Resize',
       crop: 'Crop',
+      edit: 'Edit',
       compress: 'Compress',
       convert: 'Converter',
       watermark: 'Watermark',
@@ -47,6 +48,7 @@ const LANGUAGES = {
       legalTitle: 'Legal',
       resizeLinkText: 'Image Resizer',
       cropLinkText: 'Crop Image',
+      editLinkText: 'Image Editor',
       compressLinkText: 'Image Compressor',
       convertLinkText: 'Converter',
       watermarkLinkText: 'Watermark Adder',
@@ -59,7 +61,7 @@ const LANGUAGES = {
       privacyText: 'Privacy Policy',
       termsText: 'Terms &amp; Conditions',
       allRightsReserved: 'All rights reserved.'
-    }
+    },
   },
   es: {
     code: 'es',
@@ -86,6 +88,7 @@ const LANGUAGES = {
     nav: {
       resize: 'Redimensionar',
       crop: 'Recortar',
+      edit: 'Editar',
       compress: 'Comprimir',
       convert: 'Convertidor',
       watermark: 'Marca de agua',
@@ -102,6 +105,7 @@ const LANGUAGES = {
       legalTitle: 'Legal',
       resizeLinkText: 'Redimensionar imagen',
       cropLinkText: 'Recortar imagen',
+      editLinkText: 'Editor de imágenes',
       compressLinkText: 'Comprimir imagen',
       convertLinkText: 'Convertidor',
       watermarkLinkText: 'Marca de agua',
@@ -114,7 +118,7 @@ const LANGUAGES = {
       privacyText: 'Política de privacidad',
       termsText: 'Términos y condiciones',
       allRightsReserved: 'Todos los derechos reservados.'
-    }
+    },
   },
   pt: {
     code: 'pt',
@@ -141,6 +145,7 @@ const LANGUAGES = {
     nav: {
       resize: 'Redimensionar',
       crop: 'Recortar',
+      edit: 'Editar',
       compress: 'Comprimir',
       convert: 'Conversor',
       watermark: "Marca d'água",
@@ -157,6 +162,7 @@ const LANGUAGES = {
       legalTitle: 'Legal',
       resizeLinkText: 'Redimensionar imagem',
       cropLinkText: 'Recortar imagem',
+      editLinkText: 'Editor de imagens',
       compressLinkText: 'Comprimir imagem',
       convertLinkText: 'Conversor',
       watermarkLinkText: "Marca d'água",
@@ -169,7 +175,7 @@ const LANGUAGES = {
       privacyText: 'Política de privacidade',
       termsText: 'Termos e condições',
       allRightsReserved: 'Todos os direitos reservados.'
-    }
+    },
   },
   fr: {
     code: 'fr',
@@ -196,6 +202,7 @@ const LANGUAGES = {
     nav: {
       resize: 'Redimensionner',
       crop: 'Recadrer',
+      edit: 'Éditer',
       compress: 'Compresser',
       convert: 'Convertisseur',
       watermark: 'Filigrane',
@@ -212,6 +219,7 @@ const LANGUAGES = {
       legalTitle: 'Légal',
       resizeLinkText: "Redimensionner l'image",
       cropLinkText: "Recadrer l'image",
+      editLinkText: "\u00c9diteur d'images",
       compressLinkText: "Compresser l'image",
       convertLinkText: 'Convertisseur',
       watermarkLinkText: 'Ajouter un filigrane',
@@ -224,7 +232,7 @@ const LANGUAGES = {
       privacyText: 'Politique de confidentialité',
       termsText: 'Conditions d’utilisation',
       allRightsReserved: 'Tous droits réservés.'
-    }
+    },
   },
   de: {
     code: 'de',
@@ -251,6 +259,7 @@ const LANGUAGES = {
     nav: {
       resize: 'Größe ändern',
       crop: 'Zuschneiden',
+      edit: 'Bearbeiten',
       compress: 'Komprimieren',
       convert: 'Konverter',
       watermark: 'Wasserzeichen',
@@ -267,6 +276,7 @@ const LANGUAGES = {
       legalTitle: 'Rechtliches',
       resizeLinkText: 'Bildgröße ändern',
       cropLinkText: 'Bild zuschneiden',
+      editLinkText: 'Bildeditor',
       compressLinkText: 'Bild komprimieren',
       convertLinkText: 'Konverter',
       watermarkLinkText: 'Wasserzeichen hinzufügen',
@@ -279,7 +289,7 @@ const LANGUAGES = {
       privacyText: 'Datenschutz',
       termsText: 'AGB',
       allRightsReserved: 'Alle Rechte vorbehalten.'
-    }
+    },
   },
   hi: {
     code: 'hi',
@@ -306,6 +316,7 @@ const LANGUAGES = {
     nav: {
       resize: 'रीसाइज़',
       crop: 'क्रॉप',
+      edit: 'एडिट करें',
       compress: 'कंप्रेस',
       convert: 'कन्वर्टर',
       watermark: 'वॉटरमार्क',
@@ -322,6 +333,7 @@ const LANGUAGES = {
       legalTitle: 'कानूनी',
       resizeLinkText: 'इमेज रीसाइज़ करें',
       cropLinkText: 'इमेज क्रॉप करें',
+      editLinkText: 'इमेज एडिटर',
       compressLinkText: 'इमेज कंप्रेस करें',
       convertLinkText: 'कन्वर्टर',
       watermarkLinkText: 'वॉटरमार्क लगाएं',
@@ -334,7 +346,7 @@ const LANGUAGES = {
       privacyText: 'गोपनीयता नीति',
       termsText: 'नियम और शर्तें',
       allRightsReserved: 'सर्वाधिकार सुरक्षित।'
-    }
+    },
   },
   id: {
     code: 'id',
@@ -361,6 +373,7 @@ const LANGUAGES = {
     nav: {
       resize: 'Ubah Ukuran',
       crop: 'Potong',
+      edit: 'Edit',
       compress: 'Kompres',
       convert: 'Konverter',
       watermark: 'Watermark',
@@ -377,6 +390,7 @@ const LANGUAGES = {
       legalTitle: 'Hukum',
       resizeLinkText: 'Ubah Ukuran Gambar',
       cropLinkText: 'Potong Gambar',
+      editLinkText: 'Editor Gambar',
       compressLinkText: 'Kompres Gambar',
       convertLinkText: 'Konverter',
       watermarkLinkText: 'Tambah Watermark',
@@ -389,7 +403,7 @@ const LANGUAGES = {
       privacyText: 'Kebijakan Privasi',
       termsText: 'Syarat &amp; Ketentuan',
       allRightsReserved: 'Hak cipta dilindungi undang-undang.'
-    }
+    },
   }
 };
 
@@ -404,6 +418,8 @@ function getToolUrl(langCode, toolName) {
       return isEn ? '/' : `${prefix}/`;
     case 'crop':
       return `${prefix}/crop`;
+    case 'edit':
+      return `${prefix}/edit`;
     case 'compress':
       return `${prefix}/compress`;
     case 'convert':
@@ -709,6 +725,7 @@ ${langSelectOptions}
         <nav class="header-nav" id="mobile-nav">
             <a href="${getToolUrl(currentLangCode, 'resize')}" class="nav-btn">${nav.resize}</a>
             <a href="${getToolUrl(currentLangCode, 'crop')}" class="nav-btn">${nav.crop}</a>
+            <a href="${getToolUrl(currentLangCode, 'edit')}" class="nav-btn">${nav.edit}</a>
             <a href="${getToolUrl(currentLangCode, 'compress')}" class="nav-btn">${nav.compress}</a>
             <a href="${getToolUrl(currentLangCode, 'convert')}" class="nav-btn">${nav.convert}</a>
             <a href="${getToolUrl(currentLangCode, 'watermark')}" class="nav-btn">${nav.watermark}</a>
@@ -743,6 +760,7 @@ function buildFooter(currentLangCode) {
                     <h4 class="footer-col-title">${f.toolsTitle}</h4>
                     <a href="${getToolUrl(currentLangCode, 'resize')}" class="footer-link">${f.resizeLinkText}</a>
                     <a href="${getToolUrl(currentLangCode, 'crop')}" class="footer-link">${f.cropLinkText}</a>
+                    <a href="${getToolUrl(currentLangCode, 'edit')}" class="footer-link">${f.editLinkText}</a>
                     <a href="${getToolUrl(currentLangCode, 'compress')}" class="footer-link">${f.compressLinkText}</a>
                     <a href="${getToolUrl(currentLangCode, 'convert')}" class="footer-link">${f.convertLinkText}</a>
                     <a href="${getToolUrl(currentLangCode, 'watermark')}" class="footer-link">${f.watermarkLinkText}</a>
