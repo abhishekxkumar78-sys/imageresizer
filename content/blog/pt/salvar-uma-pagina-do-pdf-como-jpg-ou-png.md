@@ -32,7 +32,7 @@ Montamos um PDF de 3 páginas na própria ferramenta a partir de três imagens d
 - Clique em "Converter para PDF e baixar" após enviar o PDF de 3 páginas: gerou converted-images.pdf mantendo as 3 páginas com 97.281 bytes.
 - Página grande de 3000×2000 pt exportada em PNG: o lado maior respeitou o teto de 4096 pixels, resultando em 4096×2730 pixels e 244.372 bytes.
 
-Folhas comuns abaixo de 2048 pt são renderizadas em escala 2x (595,28×841,89 pt viraram 1190×1683 pixels). Já na folha de 3000×2000 pt, dobrar pediria 6000 pixels de largura, então o teto de 4096 protege a memória da aba.
+No nosso teste, a folha de 595,28×841,89 pt foi salva em 1190×1683 pixels (cerca de duas vezes o tamanho em pt). Em páginas cujo lado maior passaria de 4096 pixels na escala 2x, o resultado sai com o lado maior em 4096 pixels, como na folha de 3000×2000 pt que gerou 4096×2730 pixels.
 
 ## Escolhendo JPG ou PNG e limites importantes
 
@@ -44,11 +44,11 @@ Vale lembrar que uma imagem JPG ou PNG não possui camada de texto selecionável
 
 ### O botão "Baixar esta página como imagem" altera o meu PDF original?
 
-Não. O navegador renderiza apenas a folha selecionada na memória local e salva um arquivo JPG ou PNG separado, mantendo o PDF original intacto no dispositivo.
+Não. O navegador processa apenas a folha selecionada localmente e salva um arquivo JPG ou PNG separado, mantendo o PDF original intacto no dispositivo.
 
 ### Por que uma folha de 3000×2000 pt foi salva com 4096×2730 pixels?
 
-Páginas comuns são renderizadas em 2x (como 595,28×841,89 pt virando 1190×1683 pixels). Quando o lado maior passa de 2048 pt, a exportação limita o lado maior a 4096 pixels para evitar falta de memória em celulares e computadores.
+No nosso teste, a folha de 595,28×841,89 pt foi salva com 1190×1683 pixels (perto do dobro da medida em pt). Quando dobrar passaria de 4096 pixels no lado maior, o exportador limita esse lado a 4096 pixels, gerando 4096×2730 pixels na folha de 3000×2000 pt.
 
 ### Ainda consigo baixar o PDF inteiro depois de salvar uma página avulsa?
 

@@ -18,7 +18,7 @@ Di panel pengaturan yang sama tersedia juga pilihan "Isi penuh (pangkas untuk pe
 
 1. Buka [Ubah Ukuran](https://www.freeeimageresizer.com/id/) dan klik "Pilih gambar".
 2. Ubah "Ubah ukuran berdasarkan" dari "Persentase" menjadi "Dimensi".
-3. Ketik angka persegi yang sama di "Lebar" dan "Tinggi" (misalnya 1080 dan 1080), dan biarkan "Jangan pernah perbesar" aktif.
+3. Ketik angka persegi yang sama di "Lebar" dan "Tinggi" (misalnya 1080 dan 1080). Jika terlihat opsi "Jangan pernah perbesar", baca labelnya terlebih dahulu.
 4. Pastikan "Mode penyesuaian" memilih "Sesuaikan (skala tanpa potong)" agar seluruh isi bingkai utuh.
 5. Pilih "JPEG", "PNG", atau "WebP" di "Format", jaga "Kualitas" di 85, lalu klik "Proses gambar" dan "Unduh".
 
@@ -54,4 +54,4 @@ Karena alat Pangkas menyimpan penuh 3000×3000 piksel dalam format PNG lossless,
 
 ### Apakah foto saya diunggah ke internet saat memakai mode Fit atau Cover?
 
-Tidak. Pengubahan ukuran dan pemangkasan berjalan di memori browser lokal tanpa pengiriman ke server.
+Tidak. Pengubahan ukuran dan pemangkasan berjalan secara lokal di browser tanpa pengiriman ke server.

@@ -18,7 +18,7 @@ Le même panneau propose aussi "Remplir (rogner pour remplir)" et "Étirer (igno
 
 1. Ouvrez [Redimensionner](https://www.freeeimageresizer.com/fr/) puis cliquez sur "Sélectionner des images".
 2. Changez "Redimensionner par" de "Pourcentage" vers "Dimensions".
-3. Tapez la même valeur dans "Largeur" et "Hauteur" (1080 et 1080 par exemple) et laissez "Ne jamais agrandir" activé pour les grandes photos.
+3. Tapez la même valeur dans "Largeur" et "Hauteur" (1080 et 1080 par exemple). Si vous voyez l'option "Ne jamais agrandir", lisez son libellé avant de la modifier.
 4. Sélectionnez "Ajuster (redimensionner sans rogner)" sous "Mode d'ajustement" pour préserver les bords.
 5. Choisissez "JPEG", "PNG" ou "WebP" sous "Format", gardez "Qualité" sur 85, cliquez sur "Traiter l'image" puis sur "Télécharger".
 

@@ -32,7 +32,7 @@ Kami membuat PDF contoh 3 halaman langsung di alat ini dari tiga gambar berukura
 - Mengklik "Konversi ke PDF & Unduh" setelah mengunggah PDF 3 halaman: menghasilkan converted-images.pdf utuh dengan 3 halaman sebesar 97.281 byte.
 - Halaman besar 3000×2000 pt yang diekspor ke PNG: sisi panjang ditahan pada batas 4096 piksel sehingga menjadi 4096×2730 piksel (244.372 byte).
 
-Halaman normal di bawah 2048 pt digandakan skalanya menjadi 2x, terlihat pada 595,28×841,89 pt yang berubah menjadi 1190×1683 piksel. Untuk lembar 3000×2000 pt, batas 4096 piksel menjaga penggunaan memori browser tetap aman.
+Pada pengujian kami, halaman 595,28×841,89 pt disimpan sebesar 1190×1683 piksel (sekitar dua kali ukuran pt). Halaman yang sisi panjangnya melampaui 4096 piksel pada skala 2x disimpan dengan sisi panjang 4096 piksel, sehingga lembar 3000×2000 pt menghasilkan 4096×2730 piksel.
 
 ## Memilih JPG atau PNG serta batasannya
 
@@ -44,11 +44,11 @@ Perlu dicatat bahwa file JPG maupun PNG tidak memiliki lapisan teks yang bisa di
 
 ### Apakah "Unduh halaman ini sebagai gambar" mengubah file PDF asli saya?
 
-Tidak. Browser hanya membaca halaman pilihan di memori lokal lalu mengunduh file JPG atau PNG baru tanpa menyentuh file PDF asli.
+Tidak. Browser hanya memproses halaman pilihan secara lokal lalu mengunduh file JPG atau PNG baru tanpa menyentuh file PDF asli.
 
 ### Mengapa halaman 3000×2000 pt keluar pada ukuran 4096×2730 piksel?
 
-Halaman berukuran standar di bawah 2048 pt dirender 2x lipat, sedangkan halaman yang lebih besar dibatasi maksimal 4096 piksel pada sisi terpanjang agar tab browser tidak kehabisan memori.
+Dalam uji kami, halaman 595,28×841,89 pt diekspor ke 1190×1683 piksel (sekitar dua kali ukuran pt). Bila penggandaan 2x melampaui 4096 piksel, sisi terpanjang ditahan di 4096 piksel, menghasilkan 4096×2730 piksel dari 3000×2000 pt.
 
 ### Bisakah saya tetap mengunduh PDF utuh setelah mengambil satu halaman?
 

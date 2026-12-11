@@ -203,7 +203,7 @@
 
             <div class="blog-post-body">
 <p>When an indoor snapshot or backlit portrait turns out too dark, pushing the wrong slider washes deep shadows into flat grey or blows out bright windows into solid white. Open ImageResizer's <a href="https://www.freeeimageresizer.com/edit">Edit tool</a>, load your dark picture, test "Gamma" around 1.5 to 2.0 (or pair gentle "Exposure" +0.5 with "Gamma" 1.4), and save as JPG, PNG, or WebP right inside your browser with nothing uploaded to a server.</p>
-<p>While "Brightness", "Exposure", and "Gamma" all make a picture lighter, their math treats shadows and highlights very differently. Seeing the numbers on a darkened photo explains why one slider preserves crisp blacks and sky detail while another turns shadows milky.</p>
+<p>While "Brightness", "Exposure", and "Gamma" all make a picture lighter, their math treats shadows and highlights very differently. Measuring a darkened photo shows how each slider changes deep shadows and bright highlights.</p>
 <h2>Steps to brighten a dark image on the Edit page</h2>
 <ol>
 <li>Open <a href="https://www.freeeimageresizer.com/edit">Edit</a> and click "Select Image" (or drag your dark picture into the preview area).</li>
@@ -224,19 +224,19 @@
 <li>"Gamma" 2.0: PNG 1,029,807 bytes, mean luminance 74.71, 0% at 255, 42.325% at 0.</li>
 <li>Combined ("Exposure" +0.5 and "Gamma" 1.4): PNG 908,619 bytes, mean luminance 70.52, 0% at 255, 46.242% at 0.</li>
 </ul>
-<p>Strict takeaway from the measurements: "Gamma" keeps shadows lifted with less highlight clipping and without turning black backgrounds grey. At "Gamma" 2.0, mean luminance reached 74.71 (virtually matching "Exposure" +1.0 at 75.68) with 0% clipped 255 pixels instead of 0.64% clipping, while still preserving 42.325% black-anchor pixels. By contrast, "Brightness" +30 dropped zero-value pixels straight from 58.308% down to 0%, lifting deep blacks into uniform grey.</p>
+<p>In this test, "Gamma" lifted midtones with less highlight clipping than high Exposure: "Gamma" 2.0 reached 74.71 mean luminance with 0% clipped pixels at 255, whereas "Exposure" +1.0 hit 75.68 with 0.64% clipped at 255. Comparing zero-value pixels, the darkened copy started at 58.308% pixels with a channel at 0; after "Brightness" +30 that dropped to 0%, after "Gamma" 2.0 it was 42.325%, and after "Exposure" +1.0 it was 45.696%. "Brightness" is the control that removed the pure blacks in our test.</p>
 <h2>When to use Gamma, Exposure, or Brightness</h2>
-<p>Reach for "Gamma" first when shadows look muddy on an indoor portrait or document photo while lights or windows are already bright. Because gamma curves bend midtones upward while pinning both 0 and 255, dark regions open up without blowing bright highlights.</p>
-<p>Use mild "Exposure" (+0.5 EV, which left 0% at 255 in our test) when the whole frame is dim and nothing is near white yet. Combine "Exposure" +0.5 with "Gamma" 1.4 when you want a bright lift (70.52 mean luminance) that still avoids highlight clipping. Leave "Brightness" for small +/-10 tweaks only, and remember JPG exports are lossy and strip EXIF metadata. For advice on shrinking output bytes without blurry scaling, see our guide on <a href="https://www.freeeimageresizer.com/blog/resize-image-without-losing-quality">resizing images cleanly</a>, and check your form's notice if uploading ID photos.</p>
+<p>Reach for "Gamma" first when shadows look muddy on an indoor portrait or document photo while lights or windows are already bright, because "Gamma" raises midtones more gently near zero and 255.</p>
+<p>Use mild "Exposure" (+0.5 EV, which left 0% at 255 in this test) when the whole frame is dim and nothing is near white yet. Combine "Exposure" +0.5 with "Gamma" 1.4 when you want a bright lift (70.52 mean luminance with 0% at 255 in this test). Use "Brightness" only for a small touch-up; remember JPG exports are lossy, and in our test the exported JPG, PNG, and WebP files contained no EXIF data from the original. For advice on shrinking output bytes without blurry scaling, see our guide on <a href="https://www.freeeimageresizer.com/blog/resize-image-without-losing-quality">resizing images cleanly</a>, and check your form's notice if uploading ID photos.</p>
 <h2>Frequently asked questions</h2>
 <h3>Which slider brightens shadows without clipping white highlights?</h3>
-<p>"Gamma" kept shadows lifted with 0% clipped 255 pixels in our test: "Gamma" 2.0 brought mean luminance up from 37.82 to 74.71 with 0% clipping, whereas "Exposure" +1.0 hit 75.68 mean luminance with 0.64% clipped pixels.</p>
+<p>In this test, "Gamma" 2.0 brought mean luminance up from 37.82 to 74.71 with 0% clipped pixels at 255, whereas "Exposure" +1.0 hit 75.68 mean luminance with 0.64% clipped pixels at 255.</p>
 <h3>Why did "Brightness" +30 make deep blacks drop from 58.308% to 0%?</h3>
 <p>"Brightness" adds an equal value across the whole range, shifting pure 0 black pixels up to grey value 30. That removes true blacks and can make a dark photo look hazy.</p>
 <h3>Can I compare my brightened photo with the original before downloading?</h3>
 <p>Yes. Press and hold "Hold to compare" below the preview canvas to view the unedited image, then release to return to your adjusted preview.</p>
 <h3>Are my dark photos uploaded anywhere while adjusting sliders?</h3>
-<p>No. Preview rendering and final full-resolution export run locally inside your browser, and downloaded files strip original EXIF metadata.</p>
+<p>No. Preview rendering and final full-resolution export run locally inside your browser, and in our test the exported JPG, PNG, and WebP files contained no EXIF data from the original.</p>
             </div>
 
 

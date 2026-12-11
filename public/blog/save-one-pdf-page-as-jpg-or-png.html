@@ -221,15 +221,15 @@
 <li>Clicking "Convert to PDF & Download" after uploading the 3-page PDF: produced converted-images.pdf with all 3 pages intact at 97,281 bytes.</li>
 <li>Oversized 3000×2000 pt page extracted as PNG: scaled so the long side hit the 4096-pixel cap, outputting 4096×2730 pixels at 244,372 bytes.</li>
 </ul>
-<p>Notice the pixel multiplier on standard pages: 595.28×841.89 pt rendered cleanly at 2x resolution into 1190×1683 pixels. On the 3000×2000 pt sheet, doubling would have asked for 6000×4000 pixels, so the renderer capped the long edge at 4096 pixels to protect browser memory.</p>
+<p>In our test, the 595.28×841.89 pt page was saved at 1190×1683 pixels (about twice the pt size). Pages whose long side would exceed 4096 pixels at 2x scale are saved with the long side capped at 4096 pixels, so the 3000×2000 pt sheet gave 4096×2730 pixels.</p>
 <h2>JPG vs PNG and what to watch out for</h2>
 <p>Choose JPG when the page holds scanned photos or color artwork and you need a small file (16,695 bytes vs 45,749 bytes on Page 2). Choose PNG when the page holds tables, small labels, diagrams, or dense text, because PNG uses lossless compression while JPG adds lossy ringing around sharp letter edges.</p>
 <p>Keep one structural limit in mind before exporting: a JPG or PNG image has no selectable text layer. Viewers cannot highlight sentences or search words inside the exported image, so keep your source PDF if you still need editable or searchable text later. On the other hand, if you originally started with loose photos and want to bundle them into one document, read our guide on <a href="https://www.freeeimageresizer.com/blog/combine-jpg-into-one-pdf">combining JPG images into one PDF</a>. If a portal sets strict upload limits, check your form's notice for allowed format and size rules.</p>
 <h2>Frequently asked questions</h2>
 <h3>Does "Download this page as image" change the original PDF file?</h3>
-<p>No. Your browser reads the selected PDF pages locally in memory and saves a separate JPG or PNG copy, leaving your original document untouched on disk.</p>
+<p>No. Your browser processes the selected PDF pages locally and saves a separate JPG or PNG copy, leaving your original document untouched on disk.</p>
 <h3>Why did my large PDF export at 4096 pixels wide instead of double the point size?</h3>
-<p>Standard pages under 2048 pt render at 2x scale, such as 595.28×841.89 pt becoming 1190×1683 pixels. For larger sheets like 3000×2000 pt, the exporter caps the longer side at 4096 pixels (producing 4096×2730) so large canvases do not crash mobile or desktop tabs.</p>
+<p>In our test, the 595.28×841.89 pt page was saved at 1190×1683 pixels (about twice the pt size). When doubling would exceed 4096 pixels on the longer side, the exporter caps that long side at 4096 pixels, so 3000×2000 pt exported at 4096×2730 pixels.</p>
 <h3>Can I still save the whole document as a single PDF after extracting one page?</h3>
 <p>Yes. Extracting one row does not remove any cards from the list. Clicking "Convert to PDF & Download" builds one PDF containing all remaining pages in order (3 pages in our 3-page test).</p>
 <h3>Can I highlight or copy text from the downloaded JPG or PNG page?</h3>

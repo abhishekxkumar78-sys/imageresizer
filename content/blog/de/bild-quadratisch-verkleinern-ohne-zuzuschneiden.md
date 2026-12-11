@@ -18,7 +18,7 @@ Alternativ stehen direkt im selben Einstellungsfeld auch die Optionen "Füllen (
 
 1. Öffnen Sie [Größe ändern](https://www.freeeimageresizer.com/de/) und klicken auf "Bilder auswählen".
 2. Ändern Sie "Größe ändern nach" von "Prozent" auf "Abmessungen".
-3. Tragen Sie identische Quadratmaße bei "Breite" und "Höhe" ein (zum Beispiel 1080 und 1080) und lassen "Niemals vergrößern" aktiv.
+3. Tragen Sie identische Quadratmaße bei "Breite" und "Höhe" ein (zum Beispiel 1080 und 1080). Falls die Option "Niemals vergrößern" angezeigt wird, lesen Sie zuerst ihre Beschriftung.
 4. Stellen Sie "Anpassungsmodus" auf "Einpassen (skalieren, nicht beschneiden)".
 5. Wählen Sie bei "Format" "JPEG", "PNG" oder "WebP" mit "Qualität" 85, klicken auf "Bild verarbeiten" und laden über "Herunterladen" herunter.
 
@@ -54,4 +54,4 @@ Weil Zuschneiden das volle 3000×3000-Feld verlustfrei als PNG speichert, währe
 
 ### Werden meine Bilder dabei an einen Server gesendet?
 
-Nein. Alle Vorgänge laufen per Canvas direkt im Speicher Ihres Browsers ohne Server-Upload.
+Nein. Alle Vorgänge laufen per Canvas direkt lokal in Ihrem Browser ohne Server-Upload.

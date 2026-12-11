@@ -18,7 +18,7 @@ Na mesma tela você também pode alternar para "Cobrir (cortar para preencher)" 
 
 1. Entre em [Redimensionar](https://www.freeeimageresizer.com/pt/) e clique em "Selecionar imagens".
 2. Troque "Redimensionar por" de "Porcentagem" para "Dimensões".
-3. Informe valores iguais em "Largura" e "Altura" (como 1080 e 1080) e deixe "Nunca ampliar" marcado quando a foto for maior que isso.
+3. Informe valores iguais em "Largura" e "Altura" (como 1080 e 1080). Se aparecer a opção "Nunca ampliar", leia o rótulo dela antes de alterar.
 4. Escolha "Ajustar (redimensionar sem cortar)" em "Modo de ajuste" para preservar 100% do quadro.
 5. Selecione "JPEG", "PNG" ou "WebP" em "Formato", mantenha "Qualidade" em 85, clique em "Processar imagem" e depois em "Baixar".
 

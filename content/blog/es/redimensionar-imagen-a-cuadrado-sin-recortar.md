@@ -18,7 +18,7 @@ En el mismo panel puedes comparar con "Cubrir (recortar para llenar)" y "Estirar
 
 1. Abre [Redimensionar](https://www.freeeimageresizer.com/es/) y pulsa "Seleccionar imágenes".
 2. Cambia "Redimensionar por" de "Porcentaje" a "Dimensiones".
-3. Introduce medidas iguales en "Ancho" y "Alto" (por ejemplo 1080 y 1080) y mantén activado "No ampliar nunca" si tu foto supera ese tamaño.
+3. Introduce medidas iguales en "Ancho" y "Alto" (por ejemplo 1080 y 1080). Si ves la opción "No ampliar nunca", lee primero su etiqueta.
 4. Deja "Modo de ajuste" en "Ajustar (escalar, sin recortar)" para no perder bordes.
 5. Elige "JPEG", "PNG" o "WebP" en "Formato", deja "Calidad" en 85, pulsa "Procesar imagen" y después "Descargar".
 
@@ -54,4 +54,4 @@ Porque la herramienta Recortar guarda la resolución completa de 3000×3000 en P
 
 ### ¿Mis imágenes se envían a Internet al cambiarlas a cuadrado?
 
-No. Tanto el redimensionador como el recortador trabajan en memoria local dentro de tu navegador sin subir archivos.
+No. Tanto el redimensionador como el recortador trabajan de forma local dentro de tu navegador sin subir archivos.

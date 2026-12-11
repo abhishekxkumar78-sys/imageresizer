@@ -221,15 +221,15 @@
 <li>Clic sur "Convertir en PDF et télécharger" après import du PDF de 3 pages : fichier converted-images.pdf complet à 3 pages pesant 97 281 octets.</li>
 <li>Grande page de 3000×2000 pt exportée en PNG : le côté long est plafonné à 4096 pixels, soit 4096×2730 pixels pour 244 372 octets.</li>
 </ul>
-<p>Sur les pages classiques sous 2048 pt, l'outil double la résolution (595,28×841,89 pt donnent 1190×1683 pixels). Sur la feuille de 3000×2000 pt, le plafond à 4096 pixels évite de saturer la mémoire du navigateur.</p>
+<p>Lors de notre test, la page de 595,28×841,89 pt a été enregistrée en 1190×1683 pixels (environ le double de la taille en pt). Pour les pages dont le grand côté dépasserait 4096 pixels à l'échelle 2x, le grand côté est limité à 4096 pixels, ce qui a donné 4096×2730 pixels pour 3000×2000 pt.</p>
 <h2>JPG ou PNG et limites à connaître</h2>
 <p>Choisissez JPG pour une page contenant une photo scannée lorsque vous voulez un fichier léger (16 695 octets contre 45 749 octets sur la page 2). Préférez PNG pour des tableaux, graphiques ou petits caractères, car PNG applique une compression sans perte alors que JPG utilise une compression avec perte pouvant flouter légèrement les lettres.</p>
 <p>Notez qu'une image JPG ou PNG ne contient plus de couche de texte sélectionnable. Vous ne pourrez ni surligner ni rechercher des mots dans l'image obtenue, alors conservez le PDF source si le texte doit rester sélectionnable. À l'inverse, pour assembler plusieurs clichés dans un même document, consultez le guide pour <a href="https://www.freeeimageresizer.com/fr/blog/fusionner-des-images-jpg-en-un-seul-pdf">fusionner des images JPG en un seul PDF</a>. En cas de restriction d'envoi, vérifiez les consignes de votre formulaire.</p>
 <h2>Questions fréquentes</h2>
 <h3>"Télécharger cette page en image" modifie-t-il mon PDF d'origine ?</h3>
-<p>Non. Le navigateur génère l'image en mémoire locale à partir de la page choisie et laisse le PDF source inchangé sur votre appareil.</p>
+<p>Non. Le navigateur génère l'image localement à partir de la page choisie et laisse le PDF source inchangé sur votre appareil.</p>
 <h3>Pourquoi une page de 3000×2000 pt sort-elle en 4096×2730 pixels ?</h3>
-<p>Les pages standard sont rendues à l'échelle 2x (595,28×841,89 pt deviennent 1190×1683 pixels). Quand un côté dépasse 2048 pt, le rendu limite le bord le plus long à 4096 pixels afin de préserver la mémoire vive.</p>
+<p>Lors de notre test, la page de 595,28×841,89 pt a été exportée en 1190×1683 pixels (environ deux fois sa mesure en pt). Lorsque doubler ferait dépasser 4096 pixels sur le bord le plus long, ce bord reste plafonné à 4096 pixels, d'où le format 4096×2730 pixels.</p>
 <h3>Puis-je encore exporter tout le document en PDF après avoir extrait une page ?</h3>
 <p>Oui. Extraire une page ne supprime aucune vignette de la liste. Un clic sur "Convertir en PDF et télécharger" recrée un seul PDF contenant les pages restantes (3 pages dans notre test).</p>
 <h3>Le texte reste-t-il sélectionnable dans l'image téléchargée ?</h3>

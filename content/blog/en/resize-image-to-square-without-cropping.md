@@ -18,17 +18,17 @@ On the same settings panel, you can also switch between "Cover (crop to fill)" a
 
 1. Open the home [Resize](https://www.freeeimageresizer.com/) page and click "Select Images" to load your rectangular picture.
 2. Change "Resize by" from "Percentage" to "Dimensions".
-3. Type matching square numbers into "Width" and "Height" (for example 1080 and 1080). Leave "Never upscale" switched on if your input is already at least 1080 pixels tall and wide.
+3. Type matching square numbers into "Width" and "Height" (for example 1080 and 1080). If you see a "Never upscale" option, read its label first before changing it.
 4. Set "Fit mode" to "Fit (scale, no crop)" so the entire frame stays intact. Choose "Cover (crop to fill)" only if you want center edges trimmed to fill the box.
 5. Pick "JPEG", "PNG", or "WebP" under "Format", keep "Quality" at 85 (or adjust as needed), click "Process Image", and click "Download".
 
 ## What we measured across Fit, Cover, Stretch, and 1:1 Crop
 
-We tested our 4000×3000 sample JPG (1,453,802 bytes, 4:3 aspect ratio) on the home [Resize](https://www.freeeimageresizer.com/) page at 1080×1080 with JPEG "Quality" 85, verified what "Cover (crop to fill)" trims using a 1600×1200 vertical-banded 4:3 image (200 px red left strip, 600 px green, 600 px blue, 200 px yellow right strip), and ran a 1:1 export on [Crop](https://www.freeeimageresizer.com/crop). These numbers come from one test in one browser (Chromium) and can differ slightly with other files and browsers:
+We tested our 4000×3000 sample JPG (1,453,802 bytes, 4:3 aspect ratio) on the home [Resize](https://www.freeeimageresizer.com/) page at 1080×1080 with JPEG "Quality" 85, verified what "Cover (crop to fill)" trims using a 1600×1200 vertical-banded 4:3 image (200 px red left band, 600 px green, 600 px blue, 200 px yellow right band), and ran a 1:1 export on [Crop](https://www.freeeimageresizer.com/crop). These numbers come from one test in one browser (Chromium) and can differ slightly with other files and browsers:
 
 - "Fit (scale, no crop)" at 1080×1080: saved 83,461 bytes at 1080×1080 pixels; corner (0,0) and top/bottom centers (540,5) and (540,1075) measured solid white RGB 255, 255, 255, keeping 100% of the photo with white top and bottom bars.
 - "Cover (crop to fill)" at 1080×1080: saved 106,567 bytes at 1080×1080 pixels; corner (0,0) measured RGB 173, 125, 163, (540,5) measured RGB 236, 130, 222, and (540,1075) measured RGB 254, 129, 246 with no white bars. From geometry (3000 divided by 4000), Cover keeps 75% of the 4:3 width and 100% of height.
-- Vertical-banded 1600×1200 verification in Cover at 1080×1080: left middle pixel (5,540) read RGB 40, 200, 40 (Green) and right middle pixel (1075,540) read RGB 40, 41, 220 (Blue), confirming the outer 12.5% red strip and 12.5% yellow strip (25% of total width) were cropped off.
+- Vertical-banded 1600×1200 verification in Cover at 1080×1080: left middle pixel (5,540) read RGB 40, 200, 40 (Green) and right middle pixel (1075,540) read RGB 40, 41, 220 (Blue), confirming the outer 12.5% red band and 12.5% yellow band (25% of total width) were cropped off.
 - "Stretch (ignore ratio)" at 1080×1080: saved 94,148 bytes at 1080×1080 pixels with no white bars, keeping 100% of the picture by squeezing 4000 width down unevenly against 3000 height.
 - [Crop](https://www.freeeimageresizer.com/crop) 1:1 preset on the same 4000×3000 photo: exported 3000×3000 PNG (cropped-image.png) at 4,713,869 bytes.
 
@@ -54,4 +54,4 @@ Two reasons: Crop keeps the full 3000×3000 pixels instead of shrinking to 1080�
 
 ### Are my photos sent over the internet when using Fit or Cover?
 
-No. Resizing and cropping execute in your browser memory using Canvas without uploading images to a server.
+No. Resizing and cropping run locally in your browser using Canvas without uploading images to a server.

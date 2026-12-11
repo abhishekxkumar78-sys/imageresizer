@@ -32,7 +32,7 @@ Nous avons d'abord créé un PDF de 3 pages avec cet outil à partir de trois im
 - Clic sur "Convertir en PDF et télécharger" après import du PDF de 3 pages : fichier converted-images.pdf complet à 3 pages pesant 97 281 octets.
 - Grande page de 3000×2000 pt exportée en PNG : le côté long est plafonné à 4096 pixels, soit 4096×2730 pixels pour 244 372 octets.
 
-Sur les pages classiques sous 2048 pt, l'outil double la résolution (595,28×841,89 pt donnent 1190×1683 pixels). Sur la feuille de 3000×2000 pt, le plafond à 4096 pixels évite de saturer la mémoire du navigateur.
+Lors de notre test, la page de 595,28×841,89 pt a été enregistrée en 1190×1683 pixels (environ le double de la taille en pt). Pour les pages dont le grand côté dépasserait 4096 pixels à l'échelle 2x, le grand côté est limité à 4096 pixels, ce qui a donné 4096×2730 pixels pour 3000×2000 pt.
 
 ## JPG ou PNG et limites à connaître
 
@@ -44,11 +44,11 @@ Notez qu'une image JPG ou PNG ne contient plus de couche de texte sélectionnabl
 
 ### "Télécharger cette page en image" modifie-t-il mon PDF d'origine ?
 
-Non. Le navigateur génère l'image en mémoire locale à partir de la page choisie et laisse le PDF source inchangé sur votre appareil.
+Non. Le navigateur génère l'image localement à partir de la page choisie et laisse le PDF source inchangé sur votre appareil.
 
 ### Pourquoi une page de 3000×2000 pt sort-elle en 4096×2730 pixels ?
 
-Les pages standard sont rendues à l'échelle 2x (595,28×841,89 pt deviennent 1190×1683 pixels). Quand un côté dépasse 2048 pt, le rendu limite le bord le plus long à 4096 pixels afin de préserver la mémoire vive.
+Lors de notre test, la page de 595,28×841,89 pt a été exportée en 1190×1683 pixels (environ deux fois sa mesure en pt). Lorsque doubler ferait dépasser 4096 pixels sur le bord le plus long, ce bord reste plafonné à 4096 pixels, d'où le format 4096×2730 pixels.
 
 ### Puis-je encore exporter tout le document en PDF après avoir extrait une page ?
 

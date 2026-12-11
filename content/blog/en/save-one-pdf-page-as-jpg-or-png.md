@@ -32,7 +32,7 @@ We generated a 3-page sample PDF right inside the tool from three differently si
 - Clicking "Convert to PDF & Download" after uploading the 3-page PDF: produced converted-images.pdf with all 3 pages intact at 97,281 bytes.
 - Oversized 3000×2000 pt page extracted as PNG: scaled so the long side hit the 4096-pixel cap, outputting 4096×2730 pixels at 244,372 bytes.
 
-Notice the pixel multiplier on standard pages: 595.28×841.89 pt rendered cleanly at 2x resolution into 1190×1683 pixels. On the 3000×2000 pt sheet, doubling would have asked for 6000×4000 pixels, so the renderer capped the long edge at 4096 pixels to protect browser memory.
+In our test, the 595.28×841.89 pt page was saved at 1190×1683 pixels (about twice the pt size). Pages whose long side would exceed 4096 pixels at 2x scale are saved with the long side capped at 4096 pixels, so the 3000×2000 pt sheet gave 4096×2730 pixels.
 
 ## JPG vs PNG and what to watch out for
 
@@ -44,11 +44,11 @@ Keep one structural limit in mind before exporting: a JPG or PNG image has no se
 
 ### Does "Download this page as image" change the original PDF file?
 
-No. Your browser reads the selected PDF pages locally in memory and saves a separate JPG or PNG copy, leaving your original document untouched on disk.
+No. Your browser processes the selected PDF pages locally and saves a separate JPG or PNG copy, leaving your original document untouched on disk.
 
 ### Why did my large PDF export at 4096 pixels wide instead of double the point size?
 
-Standard pages under 2048 pt render at 2x scale, such as 595.28×841.89 pt becoming 1190×1683 pixels. For larger sheets like 3000×2000 pt, the exporter caps the longer side at 4096 pixels (producing 4096×2730) so large canvases do not crash mobile or desktop tabs.
+In our test, the 595.28×841.89 pt page was saved at 1190×1683 pixels (about twice the pt size). When doubling would exceed 4096 pixels on the longer side, the exporter caps that long side at 4096 pixels, so 3000×2000 pt exported at 4096×2730 pixels.
 
 ### Can I still save the whole document as a single PDF after extracting one page?
 

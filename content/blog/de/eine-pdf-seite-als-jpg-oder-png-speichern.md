@@ -32,7 +32,7 @@ Wir haben zuerst ein dreiseitiges PDF direkt mit diesem Werkzeug aus drei versch
 - Klick auf "In PDF umwandeln und herunterladen" nach dem Hochladen des 3-Seiten-PDFs: erzeugte converted-images.pdf mit allen 3 Seiten und 97.281 Bytes.
 - Großes 3000×2000-pt-Blatt als PNG exportiert: Die längere Seite wurde auf 4096 Pixel begrenzt und ergab 4096×2730 Pixel mit 244.372 Bytes.
 
-Normale Seiten unter 2048 pt werden mit zweifacher Punktzahl gerendert (aus 595,28×841,89 pt werden 1190×1683 Pixel). Bei 3000×2000 pt verhindert das 4096-Pixel-Limit zu großen Speicherbedarf im Browser.
+In unserem Test wurde die Seite mit 595,28×841,89 pt mit 1190×1683 Pixeln gesichert (etwa dem Doppelten der pt-Angabe). Seiten, deren längere Seite bei zweifacher Größe über 4096 Pixel läge, werden mit einer langen Seite von höchstens 4096 Pixeln ausgegeben, sodass 3000×2000 pt genau 4096×2730 Pixel ergaben.
 
 ## JPG oder PNG wählen und praktische Hinweise
 
@@ -44,11 +44,11 @@ Bedenken Sie außerdem, dass ein JPG- oder PNG-Bild keine markierbare Textebene 
 
 ### Verändert "Diese Seite als Bild herunterladen" meine ursprüngliche PDF-Datei?
 
-Nein. Ihr Browser rendert nur die gewählte Seite lokal im Speicher und lädt sie als eigenständige JPG- oder PNG-Datei herunter.
+Nein. Ihr Browser verarbeitet nur die gewählte Seite lokal und lädt sie als eigenständige JPG- oder PNG-Datei herunter.
 
 ### Warum wurde eine 3000×2000-pt-Seite mit 4096×2730 Pixeln ausgegeben?
 
-Seiten bis 2048 pt werden zweifach skaliert, sodass etwa 595,28×841,89 pt als 1190×1683 Pixel erscheinen. Größere Seiten begrenzt der Exporter auf maximal 4096 Pixel an der langen Kante, damit der Arbeitsspeicher im Browser stabil bleibt.
+In unserem Test wurde eine Seite von 595,28×841,89 pt als 1190×1683 Pixel exportiert (ungefähr das Doppelte der pt-Werte). Würde sich beim Verdoppeln eine Kante über 4096 Pixel ergeben, bleibt die lange Kante auf 4096 Pixel begrenzt, was bei 3000×2000 pt zu 4096×2730 Pixeln führte.
 
 ### Kann ich nach dem Bild-Export trotzdem wieder ein komplettes PDF erstellen?
 

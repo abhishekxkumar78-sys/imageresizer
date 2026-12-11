@@ -221,15 +221,15 @@
 <li>Mengklik "Konversi ke PDF & Unduh" setelah mengunggah PDF 3 halaman: menghasilkan converted-images.pdf utuh dengan 3 halaman sebesar 97.281 byte.</li>
 <li>Halaman besar 3000×2000 pt yang diekspor ke PNG: sisi panjang ditahan pada batas 4096 piksel sehingga menjadi 4096×2730 piksel (244.372 byte).</li>
 </ul>
-<p>Halaman normal di bawah 2048 pt digandakan skalanya menjadi 2x, terlihat pada 595,28×841,89 pt yang berubah menjadi 1190×1683 piksel. Untuk lembar 3000×2000 pt, batas 4096 piksel menjaga penggunaan memori browser tetap aman.</p>
+<p>Pada pengujian kami, halaman 595,28×841,89 pt disimpan sebesar 1190×1683 piksel (sekitar dua kali ukuran pt). Halaman yang sisi panjangnya melampaui 4096 piksel pada skala 2x disimpan dengan sisi panjang 4096 piksel, sehingga lembar 3000×2000 pt menghasilkan 4096×2730 piksel.</p>
 <h2>Memilih JPG atau PNG serta batasannya</h2>
 <p>Gunakan JPG bila halaman berisi foto pindaian agar ukuran file lebih ringan (16.695 byte berbanding 45.749 byte di Halaman 2). Gunakan PNG untuk halaman berisi tabel, tulisan kecil, atau diagram karena PNG memakai kompresi tanpa penurunan piksel, sedangkan JPG memakai kompresi lossy yang dapat meninggalkan sedikit artefak di tepi huruf tipis.</p>
 <p>Perlu dicatat bahwa file JPG maupun PNG tidak memiliki lapisan teks yang bisa diseleksi. Kata di dalam gambar hasil ekspor tidak dapat disalin atau dicari, jadi simpan PDF sumber bila Anda masih memerlukan teks aktif. Untuk menggabungkan beberapa foto menjadi satu dokumen, baca panduan <a href="https://www.freeeimageresizer.com/id/blog/cara-menggabungkan-foto-jpg-menjadi-satu-pdf">cara menggabungkan foto JPG menjadi satu PDF</a>. Bila ada syarat unggahan khusus, periksa ketentuan pada formulir tujuan Anda.</p>
 <h2>Pertanyaan umum</h2>
 <h3>Apakah "Unduh halaman ini sebagai gambar" mengubah file PDF asli saya?</h3>
-<p>Tidak. Browser hanya membaca halaman pilihan di memori lokal lalu mengunduh file JPG atau PNG baru tanpa menyentuh file PDF asli.</p>
+<p>Tidak. Browser hanya memproses halaman pilihan secara lokal lalu mengunduh file JPG atau PNG baru tanpa menyentuh file PDF asli.</p>
 <h3>Mengapa halaman 3000×2000 pt keluar pada ukuran 4096×2730 piksel?</h3>
-<p>Halaman berukuran standar di bawah 2048 pt dirender 2x lipat, sedangkan halaman yang lebih besar dibatasi maksimal 4096 piksel pada sisi terpanjang agar tab browser tidak kehabisan memori.</p>
+<p>Dalam uji kami, halaman 595,28×841,89 pt diekspor ke 1190×1683 piksel (sekitar dua kali ukuran pt). Bila penggandaan 2x melampaui 4096 piksel, sisi terpanjang ditahan di 4096 piksel, menghasilkan 4096×2730 piksel dari 3000×2000 pt.</p>
 <h3>Bisakah saya tetap mengunduh PDF utuh setelah mengambil satu halaman?</h3>
 <p>Bisa. Menyimpan satu baris gambar tidak menghapus daftar halaman. Klik "Konversi ke PDF & Unduh" untuk menggabungkan kembali seluruh 3 halaman menjadi satu file PDF.</p>
 <h3>Apakah teks di dalam gambar JPG atau PNG masih bisa disalin?</h3>

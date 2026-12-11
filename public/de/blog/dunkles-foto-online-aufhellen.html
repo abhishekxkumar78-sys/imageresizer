@@ -202,13 +202,13 @@
             </header>
 
             <div class="blog-post-body">
-<p>Ist eine Aufnahme in Innenräumen zu dunkel geraten, macht der falsche Regler aus tiefem Schwarz ein flaches Grau oder brennt helle Fensterflächen weiß aus. Öffnen Sie das Werkzeug <a href="https://www.freeeimageresizer.com/de/edit">Bearbeiten</a> von ImageResizer, laden Sie Ihr Foto, testen "Gamma" bei 1.5 bis 2.0 (oder kombinieren "Belichtung" +0.5 mit "Gamma" 1.4) und speichern das Ergebnis lokal im Browser ohne Server-Upload.</p>
+<p>Ist eine Aufnahme in Innenräumen zu dunkel geraten, macht der falsche Regler aus tiefem Schwarz ein flaches Grau oder brennt helle Fensterflächen weiß aus. Öffnen Sie das Werkzeug <a href="https://www.freeeimageresizer.com/de/edit">Bearbeiten</a> von ImageResizer, laden Sie Ihr Foto, testen "Gamma" bei 1,5 bis 2,0 (oder kombinieren "Belichtung" +0,5 mit "Gamma" 1,4) und speichern das Ergebnis lokal im Browser ohne Server-Upload.</p>
 <p>Obwohl "Helligkeit", "Belichtung" und "Gamma" das Bild heller erscheinen lassen, verschiebt die jeweilige Funktion dunkle und helle Tonwerte unterschiedlich. Konkrete Pixelwerte auf einem abgedunkelten Testfoto zeigen diesen Unterschied deutlich.</p>
 <h2>So hellen Sie ein dunkles Foto schrittweise auf</h2>
 <ol>
 <li>Öffnen Sie <a href="https://www.freeeimageresizer.com/de/edit">Bearbeiten</a> und klicken auf "Bild auswählen" oder legen das dunkle Foto im Vorschaufeld ab.</li>
-<li>Lassen Sie "Helligkeit" bei 0, wenn dunkle Bereiche nicht grau wirken sollen, und ziehen zuerst "Gamma" auf 1.5 oder 2.0.</li>
-<li>Ist das gesamte Motiv gleichmäßig unterbelichtet, erhöhen Sie zusätzlich vorsichtig "Belichtung" (etwa +0.5) statt nur eines Reglers allein.</li>
+<li>Lassen Sie "Helligkeit" bei 0, wenn dunkle Bereiche nicht grau wirken sollen, und ziehen zuerst "Gamma" auf 1,5 oder 2,0.</li>
+<li>Ist das gesamte Motiv gleichmäßig unterbelichtet, erhöhen Sie zusätzlich vorsichtig "Belichtung" (etwa +0,5) statt nur eines Reglers allein.</li>
 <li>Halten Sie "Zum Vergleichen halten" gedrückt, um den Vorher-Nachher-Unterschied zu prüfen, oder nutzen "Zurücksetzen".</li>
 <li>Wählen Sie bei "Ausgabeformat" "JPG", "PNG" oder "WebP" und klicken auf "Herunterladen".</li>
 </ol>
@@ -218,25 +218,25 @@
 <li>Ausgangsbild (abgedunkelte Kopie des Testfotos): mittlere Luminanz 37,82; 0 % geclippte Pixel bei 255; und 58,308 % reine Schwarzpixel bei 0.</li>
 <li>"Helligkeit" +30: PNG 634.663 Bytes, mittlere Luminanz 67,8, 0 % bei 255, 0 % bei 0.</li>
 <li>"Helligkeit" +60: PNG 634.616 Bytes, mittlere Luminanz 97,8, 0 % bei 255, 0 % bei 0.</li>
-<li>"Belichtung" +0.5: PNG 786.124 Bytes, mittlere Luminanz 53,61, 0 % bei 255, 46,901 % bei 0.</li>
-<li>"Belichtung" +1.0: PNG 907.504 Bytes, mittlere Luminanz 75,68, 0,64 % geclippt bei 255, 45,696 % bei 0.</li>
-<li>"Gamma" 1.5: PNG 842.144 Bytes, mittlere Luminanz 58,87, 0 % bei 255, 46,049 % bei 0.</li>
-<li>"Gamma" 2.0: PNG 1.029.807 Bytes, mittlere Luminanz 74,71, 0 % bei 255, 42,325 % bei 0.</li>
-<li>Kombiniert ("Belichtung" +0.5 und "Gamma" 1.4): PNG 908.619 Bytes, mittlere Luminanz 70,52, 0 % bei 255, 46,242 % bei 0.</li>
+<li>"Belichtung" +0,5: PNG 786.124 Bytes, mittlere Luminanz 53,61, 0 % bei 255, 46,901 % bei 0.</li>
+<li>"Belichtung" +1,0: PNG 907.504 Bytes, mittlere Luminanz 75,68, 0,64 % geclippt bei 255, 45,696 % bei 0.</li>
+<li>"Gamma" 1,5: PNG 842.144 Bytes, mittlere Luminanz 58,87, 0 % bei 255, 46,049 % bei 0.</li>
+<li>"Gamma" 2,0: PNG 1.029.807 Bytes, mittlere Luminanz 74,71, 0 % bei 255, 42,325 % bei 0.</li>
+<li>Kombiniert ("Belichtung" +0,5 und "Gamma" 1,4): PNG 908.619 Bytes, mittlere Luminanz 70,52, 0 % bei 255, 46,242 % bei 0.</li>
 </ul>
-<p>Aus den Messwerten folgt: "Gamma" hebt Schatten stark an, ohne helle Flächen zu beschneiden und ohne tiefes Schwarz in Grau zu verwandeln. Mit "Gamma" 2.0 stieg die Luminanz auf 74,71 (nahe an "Belichtung" +1.0 mit 75,68) bei weiterhin 0 % Clipping bei 255 statt 0,64 % und erhaltenen 42,325 % Schwarzpixeln bei 0. "Helligkeit" +30 ließ den Nullwert-Anteil hingegen von 58,308 % auf 0 % abfallen.</p>
+<p>In diesem Test hob "Gamma" die Mitteltöne mit weniger Weiß-Clipping als starke Belichtung: Bei "Gamma" 2,0 stieg die mittlere Luminanz auf 74,71 bei 0 % auf 255, während "Belichtung" +1,0 auf 75,68 mit 0,64 % auf 255 kam. Die abgedunkelte Vorlage hatte 58,308 % Pixel mit einem Kanal auf 0; nach "Helligkeit" +30 sank das auf 0 %, nach "Gamma" 2,0 lag es bei 42,325 % und nach "Belichtung" +1,0 bei 45,696 %. In unserem Test war "Helligkeit" der Regler, der reines Schwarz entfernte.</p>
 <h2>Praxisempfehlung für Gamma, Belichtung und Helligkeit</h2>
-<p>Starten Sie bei Gesichtern im Schatten mit "Gamma", sobald im Hintergrund bereits helle Bereiche vorhanden sind. Eine moderate "Belichtung" (+0.5 blieb bei 0 % Clipping) hilft bei insgesamt zu dunklen Motiven; kombiniert mit "Gamma" 1.4 erreichte das Foto 70,52 mittlere Luminanz ohne weißen Abriss.</p>
-<p>Nutzen Sie "Helligkeit" höchstens fein dosiert. Bedenken Sie beim Download, dass JPG verlustbehaftet speichert und exportierte Bilder EXIF-Daten entfernen. Hinweise zur sauberen Skalierung finden Sie unter <a href="https://www.freeeimageresizer.com/de/blog/bild-verkleinern-ohne-qualitaetsverlust">Bild verkleinern ohne Qualitätsverlust</a>, und prüfen Sie bei Portalen den Hinweis Ihres Formulars.</p>
+<p>Starten Sie bei Gesichtern im Schatten mit "Gamma", sobald im Hintergrund bereits helle Bereiche vorhanden sind. Eine moderate "Belichtung" (+0,5 blieb in diesem Test bei 0 % auf 255) hilft bei insgesamt zu dunklen Motiven; kombiniert mit "Gamma" 1,4 erreichte das Foto in diesem Test 70,52 mittlere Luminanz bei 0 % auf 255.</p>
+<p>Nutzen Sie "Helligkeit" höchstens für kleine Korrekturen. Bedenken Sie beim Download, dass JPG verlustbehaftet speichert; in unserem Test enthielten die exportierten JPG-, PNG- und WebP-Dateien keine EXIF-Daten des Originals. Hinweise zur sauberen Skalierung finden Sie unter <a href="https://www.freeeimageresizer.com/de/blog/bild-verkleinern-ohne-qualitaetsverlust">Bild verkleinern ohne Qualitätsverlust</a>, und prüfen Sie bei Portalen den Hinweis Ihres Formulars.</p>
 <h2>Häufig gestellte Fragen</h2>
 <h3>Welcher Regler hellt dunkle Schatten auf, ohne helle Stellen auszubrennen?</h3>
-<p>In unserem Test erreichte "Gamma" 2.0 eine mittlere Luminanz von 74,71 bei 0 % Clipping auf Wert 255, während "Belichtung" +1.0 bei 75,68 bereits 0,64 % der Pixel auf reines Weiß beschnitt.</p>
+<p>In diesem Test erreichte "Gamma" 2,0 eine mittlere Luminanz von 74,71 bei 0 % Clipping auf Wert 255, während "Belichtung" +1,0 bei 75,68 bereits 0,64 % der Pixel auf 255 beschnitt.</p>
 <h3>Warum fiel der Schwarzanteil bei "Helligkeit" +30 von 58,308 % auf 0 %?</h3>
 <p>Weil "Helligkeit" zu allen Kanälen einen konstanten Wert addiert. Damit wird der Wert 0 auf 30 angehoben, sodass echtes Schwarz zu Grau wird.</p>
 <h3>Kann ich meine Änderungen vor dem Speichern mit dem Original vergleichen?</h3>
 <p>Ja. Halten Sie "Zum Vergleichen halten" gedrückt, um kurz das unveränderte dunkle Foto zu sehen, und lassen Sie zum Zurückwechseln wieder los.</p>
 <h3>Werden meine Bilder beim Aufhellen hochgeladen oder bleiben EXIF-Daten erhalten?</h3>
-<p>Es findet kein Upload statt; alles läuft im Browser. Die gespeicherte Bilddatei entfernt allerdings die ursprünglichen EXIF-Metadaten.</p>
+<p>Es findet kein Upload statt; alles läuft im Browser. In unserem Test enthielten die exportierten JPG-, PNG- und WebP-Dateien keine EXIF-Daten des Originals.</p>
             </div>
 
 

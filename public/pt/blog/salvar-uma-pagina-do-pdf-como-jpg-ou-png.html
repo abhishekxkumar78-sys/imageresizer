@@ -221,15 +221,15 @@
 <li>Clique em "Converter para PDF e baixar" após enviar o PDF de 3 páginas: gerou converted-images.pdf mantendo as 3 páginas com 97.281 bytes.</li>
 <li>Página grande de 3000×2000 pt exportada em PNG: o lado maior respeitou o teto de 4096 pixels, resultando em 4096×2730 pixels e 244.372 bytes.</li>
 </ul>
-<p>Folhas comuns abaixo de 2048 pt são renderizadas em escala 2x (595,28×841,89 pt viraram 1190×1683 pixels). Já na folha de 3000×2000 pt, dobrar pediria 6000 pixels de largura, então o teto de 4096 protege a memória da aba.</p>
+<p>No nosso teste, a folha de 595,28×841,89 pt foi salva em 1190×1683 pixels (cerca de duas vezes o tamanho em pt). Em páginas cujo lado maior passaria de 4096 pixels na escala 2x, o resultado sai com o lado maior em 4096 pixels, como na folha de 3000×2000 pt que gerou 4096×2730 pixels.</p>
 <h2>Escolhendo JPG ou PNG e limites importantes</h2>
 <p>Use JPG quando a folha tiver fotos digitalizadas e você precisar economizar espaço (16.695 bytes contra 45.749 bytes na página 2). Prefira PNG em páginas com gráficos, planilhas e textos pequenos, porque PNG usa compressão sem perda, ao contrário do JPG que usa compressão com perda e pode criar borrões leves ao redor das letras.</p>
 <p>Vale lembrar que uma imagem JPG ou PNG não possui camada de texto selecionável. Não dá para selecionar frases ou pesquisar palavras dentro da foto exportada, então guarde o PDF original caso precise copiar texto depois. Se o seu caso for o caminho inverso, veja o guia para <a href="https://www.freeeimageresizer.com/pt/blog/juntar-imagens-jpg-em-um-pdf">juntar imagens JPG em um PDF</a>. E quando houver regra de tamanho para envio, confira o aviso do formulário antes de mandar o arquivo.</p>
 <h2>Perguntas frequentes</h2>
 <h3>O botão "Baixar esta página como imagem" altera o meu PDF original?</h3>
-<p>Não. O navegador renderiza apenas a folha selecionada na memória local e salva um arquivo JPG ou PNG separado, mantendo o PDF original intacto no dispositivo.</p>
+<p>Não. O navegador processa apenas a folha selecionada localmente e salva um arquivo JPG ou PNG separado, mantendo o PDF original intacto no dispositivo.</p>
 <h3>Por que uma folha de 3000×2000 pt foi salva com 4096×2730 pixels?</h3>
-<p>Páginas comuns são renderizadas em 2x (como 595,28×841,89 pt virando 1190×1683 pixels). Quando o lado maior passa de 2048 pt, a exportação limita o lado maior a 4096 pixels para evitar falta de memória em celulares e computadores.</p>
+<p>No nosso teste, a folha de 595,28×841,89 pt foi salva com 1190×1683 pixels (perto do dobro da medida em pt). Quando dobrar passaria de 4096 pixels no lado maior, o exportador limita esse lado a 4096 pixels, gerando 4096×2730 pixels na folha de 3000×2000 pt.</p>
 <h3>Ainda consigo baixar o PDF inteiro depois de salvar uma página avulsa?</h3>
 <p>Sim. A extração por linha não remove nenhuma página da fila. Clicar em "Converter para PDF e baixar" gera novamente um único arquivo PDF com as páginas restantes da lista (3 páginas no nosso teste).</p>
 <h3>Dá para selecionar ou copiar texto na imagem gerada?</h3>

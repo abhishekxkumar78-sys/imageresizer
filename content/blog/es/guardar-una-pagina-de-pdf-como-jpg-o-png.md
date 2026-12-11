@@ -32,7 +32,7 @@ Creamos primero un PDF de 3 páginas con esta misma herramienta usando tres imá
 - Pulsar "Convertir a PDF y descargar" tras subir el PDF de 3 páginas: generó converted-images.pdf manteniendo las 3 páginas en 97.281 bytes.
 - Hoja grande de 3000×2000 pt exportada en PNG: el lado largo quedó limitado al tope de 4096 píxeles, entregando 4096×2730 píxeles en 244.372 bytes.
 
-Las hojas normales por debajo de 2048 pt se renderizan al doble (595,28×841,89 pt pasaron a 1190×1683 píxeles). En la hoja de 3000×2000 pt, duplicar habría exigido 6000 píxeles de ancho, por lo que el límite de 4096 evita sobrecargar la memoria del navegador.
+En nuestra prueba, la página de 595,28×841,89 pt se guardó en 1190×1683 píxeles (aproximadamente el doble de su medida en pt). Cuando duplicar superaría los 4096 píxeles en el lado largo, ese lado largo queda en 4096 píxeles, por lo que la hoja de 3000×2000 pt salió en 4096×2730 píxeles.
 
 ## Cuándo elegir JPG o PNG y qué tener en cuenta
 
@@ -44,11 +44,11 @@ Recuerda una limitación práctica del formato de imagen: ni JPG ni PNG conserva
 
 ### ¿"Descargar esta página como imagen" modifica mi archivo PDF original?
 
-No. El navegador dibuja la página elegida en memoria local y descarga una imagen independiente en JPG o PNG, dejando intacto el PDF original.
+No. El navegador procesa la página elegida de forma local y descarga una imagen independiente en JPG o PNG, dejando intacto el PDF original.
 
 ### ¿Por qué una página enorme de 3000×2000 pt salió a 4096×2730 píxeles?
 
-Las páginas estándar se renderizan a escala 2x (595,28×841,89 pt pasan a 1190×1683 píxeles), pero cuando el lado mayor supera 2048 pt se aplica un tope de 4096 píxeles en el lado largo para proteger la memoria del dispositivo.
+En nuestra prueba, la página de 595,28×841,89 pt se guardó en 1190×1683 píxeles (cerca del doble del tamaño en pt). En páginas cuyo lado largo pasaría de 4096 píxeles al duplicarse, la exportación fija el lado largo en 4096 píxeles, dando 4096×2730 píxeles en la hoja de 3000×2000 pt.
 
 ### ¿Puedo volver a descargar el PDF entero después de extraer una hoja?
 
