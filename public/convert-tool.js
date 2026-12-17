@@ -2,6 +2,10 @@
 // freeeimageresizer.com
 
 document.addEventListener('DOMContentLoaded', () => {
+    function trackConvertToolEvent(name, params) {
+        try { if (typeof window.gtag !== 'function') return; if (name === 'tool_file_selected') trackConvertToolEvent.processed = false; if (name === 'tool_process_complete') { if (trackConvertToolEvent.processed) return; trackConvertToolEvent.processed = true; } if (name === 'tool_file_download') trackConvertToolEvent.processed = false; window.gtag('event', name, params); }
+        catch (e) {}
+    }
     const uploadHero = document.getElementById('uploadHero');
     const uploadDropzone = document.getElementById('uploadDropzone');
     const selectImagesBtn = document.getElementById('selectImagesBtn');
@@ -471,6 +475,7 @@ document.addEventListener('DOMContentLoaded', () => {
             reader.onload = (e) => {
                 imgElement = new Image();
                 imgElement.onload = () => {
+                    trackConvertToolEvent('tool_file_selected', { tool: 'converter', file_type: 'image', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                     uploadHero.style.display = 'none';
                     settingsSection.style.display = 'block';
                     processImageConversion();
@@ -484,6 +489,7 @@ document.addEventListener('DOMContentLoaded', () => {
             settingsSection.style.display = 'block';
             loadAndProcessAudio(file);
         } else if (mediaType === 'video') {
+            trackConvertToolEvent('tool_file_selected', { tool: 'converter', file_type: 'video', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             setupVideoUI();
             uploadHero.style.display = 'none';
             settingsSection.style.display = 'block';
@@ -743,6 +749,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Resample or downmix if necessary before encoding
             currentAudioBuffer = await prepareAudioBuffer(decoded);
+            trackConvertToolEvent('tool_file_selected', { tool: 'converter', file_type: 'audio', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             processAudioConversion();
         } catch (err) {
             console.error('Audio decode error:', err);
@@ -918,6 +925,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 currentBlob = blob;
                 currentConvertedBlob = blob;
+                trackConvertToolEvent('tool_process_complete', { tool: 'converter', file_type: 'audio', output_format: blob.type === 'audio/mpeg' ? 'mp3' : 'wav', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 convertedSizeEl.textContent = formatBytes(blob.size);
 
                 if (audioOutputPreview) {
@@ -1176,6 +1184,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const blob = new Blob([outData.buffer], { type: mime });
             currentConvertedBlob = blob;
             currentBlob = blob;
+            trackConvertToolEvent('tool_process_complete', { tool: 'converter', file_type: 'video', output_format: mime === 'video/webm' ? 'webm' : 'mp4', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
 
             convertedSizeEl.textContent = formatBytes(blob.size);
 
@@ -1263,6 +1272,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (!blob) return;
         currentBlob = blob;
+        trackConvertToolEvent('tool_process_complete', { tool: 'converter', file_type: 'image', output_format: mimeType === 'image/jpeg' ? 'jpg' : mimeType.split('/').pop(), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
 
         if (imagePreview.src && imagePreview.src.startsWith('blob:')) {
             URL.revokeObjectURL(imagePreview.src);
@@ -1325,6 +1335,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         a.click();
                         document.body.removeChild(a);
                     }
+                    trackConvertToolEvent('tool_file_download', { tool: 'converter', file_type: 'video', output_format: ext.slice(1), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 } else {
                     // No result yet: trigger video conversion
                     startVideoConversion();
@@ -1359,6 +1370,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 a.click();
                 document.body.removeChild(a);
             }
+            trackConvertToolEvent('tool_file_download', { tool: 'converter', file_type: currentMediaType, output_format: ext.slice(1), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
         });
     }
 

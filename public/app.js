@@ -5,6 +5,11 @@
 (function () {
     'use strict';
 
+    function trackCropToolEvent(name, params) {
+        try { if (typeof window.gtag !== 'function') return; if (name === 'tool_file_selected') trackCropToolEvent.processed = false; if (name === 'tool_process_complete') { if (trackCropToolEvent.processed) return; trackCropToolEvent.processed = true; } if (name === 'tool_file_download') trackCropToolEvent.processed = false; window.gtag('event', name, params); }
+        catch (e) {}
+    }
+
     // ── DOM Elements ──
     const uploadHero = document.getElementById('uploadHero');
     const cropToolSection = document.getElementById('cropToolSection');
@@ -140,6 +145,7 @@
         reader.onload = (e) => {
             const img = new Image();
             img.onload = () => {
+                trackCropToolEvent('tool_file_selected', { tool: 'crop', file_type: 'image', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 originalImage = img;
                 imgWidth = img.naturalWidth;
                 imgHeight = img.naturalHeight;
@@ -499,6 +505,8 @@
                 link.href = URL.createObjectURL(blob);
                 document.body.appendChild(link);
                 link.click();
+                if (blob && blob.size > 0) trackCropToolEvent('tool_process_complete', { tool: 'crop', file_type: 'image', output_format: 'png', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
+                if (blob && blob.size > 0) trackCropToolEvent('tool_file_download', { tool: 'crop', file_type: 'image', output_format: 'png', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 link.remove();
                 setTimeout(() => URL.revokeObjectURL(link.href), 1000);
             });
@@ -510,6 +518,8 @@
         link.download = 'cropped-image.png';
         link.href = outCanvas.toDataURL('image/png');
         link.click();
+        if (link.href.startsWith('data:image/png')) trackCropToolEvent('tool_process_complete', { tool: 'crop', file_type: 'image', output_format: 'png', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
+        if (link.href.startsWith('data:image/png')) trackCropToolEvent('tool_file_download', { tool: 'crop', file_type: 'image', output_format: 'png', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
     }
 
     function getTargetBytes() {

@@ -1,4 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
+    function trackEditToolEvent(name, params) {
+        try { if (typeof window.gtag !== 'function') return; if (name === 'tool_file_selected') trackEditToolEvent.processed = false; if (name === 'tool_process_complete') { if (trackEditToolEvent.processed) return; trackEditToolEvent.processed = true; } if (name === 'tool_file_download') trackEditToolEvent.processed = false; window.gtag('event', name, params); }
+        catch (e) {}
+    }
     const copy = window.EDIT_COPY || {};
     const fileInput = document.getElementById('editFileInput');
     const dropZone = document.getElementById('editDropZone');
@@ -190,6 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const nextUrl = URL.createObjectURL(file);
         const image = new Image();
         image.onload = () => {
+            trackEditToolEvent('tool_file_selected', { tool: 'edit', file_type: 'image', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             if (originalUrl) URL.revokeObjectURL(originalUrl);
             originalUrl = nextUrl;
             originalImage = image;
@@ -308,6 +313,8 @@ document.addEventListener('DOMContentLoaded', () => {
             anchor.download = filename;
             document.body.appendChild(anchor);
             anchor.click();
+            trackEditToolEvent('tool_process_complete', { tool: 'edit', file_type: 'image', output_format: extension, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
+            trackEditToolEvent('tool_file_download', { tool: 'edit', file_type: 'image', output_format: extension, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             anchor.remove();
             setTimeout(() => URL.revokeObjectURL(url), 60000);
             outputSize.textContent = formatOutputSize(size.width, size.height, blob.size);

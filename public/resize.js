@@ -5,6 +5,11 @@
 (function () {
     'use strict';
 
+    function trackResizeToolEvent(name, params) {
+        try { if (typeof window.gtag !== 'function') return; if (name === 'tool_file_selected') trackResizeToolEvent.processed = false; if (name === 'tool_process_complete') { if (trackResizeToolEvent.processed) return; trackResizeToolEvent.processed = true; } if (name === 'tool_file_download') trackResizeToolEvent.processed = false; window.gtag('event', name, params); }
+        catch (e) {}
+    }
+
     // ── DOM Elements ──
     const uploadHero = document.getElementById('uploadHero');
     const settingsSection = document.getElementById('settingsSection');
@@ -75,6 +80,8 @@
         fileInput.addEventListener('change', (e) => {
             if (!e.target.files || !e.target.files.length) return;
             selectedFiles = Array.from(e.target.files);
+            const acceptedCount = selectedFiles.filter(file => file.type.startsWith('image/')).length;
+            if (acceptedCount) trackResizeToolEvent('tool_file_selected', { tool: 'resize', file_type: 'image', file_count: acceptedCount, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             panX = 0;
             panY = 0;
             renderImageList();
@@ -122,6 +129,8 @@
             changeImageInput.addEventListener('change', (e) => {
                 if (e.target.files && e.target.files.length > 0) {
                     selectedFiles = Array.from(e.target.files);
+                    const acceptedCount = selectedFiles.filter(file => file.type.startsWith('image/')).length;
+                    if (acceptedCount) trackResizeToolEvent('tool_file_selected', { tool: 'resize', file_type: 'image', file_count: acceptedCount, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                     panX = 0;
                     panY = 0;
                     renderImageList();
@@ -142,6 +151,8 @@
             uploadDropzone.classList.remove('drag-over');
             if (e.dataTransfer?.files?.length) {
                 selectedFiles = Array.from(e.dataTransfer.files);
+                const acceptedCount = selectedFiles.filter(file => file.type.startsWith('image/')).length;
+                if (acceptedCount) trackResizeToolEvent('tool_file_selected', { tool: 'resize', file_type: 'image', file_count: acceptedCount, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 panX = 0;
                 panY = 0;
                 renderImageList();
@@ -363,6 +374,7 @@
             job.outputBlob = blob;
             job.outputUrl = url;
             job.outputExt = outExt;
+            trackResizeToolEvent('tool_process_complete', { tool: 'resize', file_type: 'image', output_format: outExt.toLowerCase(), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
 
             const sizeLabel = formatBytes(blob.size);
             setItemStatus(idx, `Done (${sizeLabel})`, true);
@@ -412,6 +424,7 @@
         document.body.appendChild(a);
         a.click();
         a.remove();
+        trackResizeToolEvent('tool_file_download', { tool: 'resize', file_type: 'image', output_format: ext, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
     }
 
     function getDefaultExt() {

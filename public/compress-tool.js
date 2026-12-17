@@ -1,4 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
+    function trackCompressToolEvent(name, params) {
+        try { if (typeof window.gtag !== 'function') return; if (name === 'tool_file_selected') trackCompressToolEvent.processed = false; if (name === 'tool_process_complete') { if (trackCompressToolEvent.processed) return; trackCompressToolEvent.processed = true; } if (name === 'tool_file_download') trackCompressToolEvent.processed = false; window.gtag('event', name, params); }
+        catch (e) {}
+    }
     const uploadHero = document.getElementById('uploadHero');
     const uploadDropzone = document.getElementById('uploadDropzone');
     const selectImagesBtn = document.getElementById('selectImagesBtn');
@@ -479,6 +483,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isCompressingVideo = false;
             currentCompressedVideoBlob = result.blob;
             currentBlob = result.blob;
+            trackCompressToolEvent('tool_process_complete', { tool: 'compress', file_type: 'video', output_format: 'mp4', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
 
             if (compressedSizeEl) compressedSizeEl.textContent = formatBytes(result.size);
 
@@ -773,6 +778,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             currentFile = file;
             currentFileType = 'video';
+            trackCompressToolEvent('tool_file_selected', { tool: 'compress', file_type: 'video', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             currentVideoMetadata = meta;
             currentCompressedVideoBlob = null;
 
@@ -854,6 +860,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (isAudioFile) {
             currentFileType = 'audio';
+            trackCompressToolEvent('tool_file_selected', { tool: 'compress', file_type: 'audio', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             setUIMode('audio');
             originalSizeEl.textContent = formatBytes(file.size);
             compressedSizeEl.textContent = '...';
@@ -871,6 +878,7 @@ document.addEventListener('DOMContentLoaded', () => {
         reader.onload = (e) => {
             imgElement = new Image();
             imgElement.onload = () => {
+                trackCompressToolEvent('tool_file_selected', { tool: 'compress', file_type: 'image', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 uploadHero.style.display = 'none';
                 settingsSection.style.display = 'block';
                 processCompression();
@@ -911,6 +919,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             setUIMode('pdf');
             await renderPdfPagesPreview();
+            trackCompressToolEvent('tool_file_selected', { tool: 'compress', file_type: 'pdf', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
         } catch (err) {
             console.error('Error loading PDF:', err);
             const errMsg = 'Could not load the PDF file: ' + (err && err.message ? err.message : 'Unknown error') + '. Please ensure it is a valid, uncorrupted PDF.';
@@ -1134,6 +1143,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 const blob = new Blob([msg.buffer], { type: msg.mimeType || 'audio/mpeg' });
                 currentCompressedAudioBlob = blob;
+                trackCompressToolEvent('tool_process_complete', { tool: 'compress', file_type: 'audio', output_format: 'mp3', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
 
                 compressedSizeEl.textContent = formatBytes(blob.size);
 
@@ -1544,6 +1554,8 @@ document.addEventListener('DOMContentLoaded', () => {
             a.click();
             document.body.removeChild(a);
             setTimeout(() => URL.revokeObjectURL(url), 1000);
+            trackCompressToolEvent('tool_process_complete', { tool: 'compress', file_type: 'pdf', output_format: 'pdf', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
+            trackCompressToolEvent('tool_file_download', { tool: 'compress', file_type: 'pdf', output_format: 'pdf', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
         } catch (err) {
             console.error('Error compressing PDF:', err);
             alert('Could not compress the PDF: ' + (err && err.message ? err.message : 'Unknown error') + '. Please try a different PDF or contact support.');
@@ -1639,6 +1651,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!blob || seq !== compressionSeq) return;
 
         currentBlob = blob;
+        trackCompressToolEvent('tool_process_complete', { tool: 'compress', file_type: 'image', output_format: formatSelect.value === 'image/jpeg' ? 'jpg' : formatSelect.value.split('/').pop(), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
 
         if (imagePreview.src && imagePreview.src.startsWith('blob:')) {
             URL.revokeObjectURL(imagePreview.src);
@@ -1727,6 +1740,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         document.body.removeChild(a);
                         setTimeout(() => URL.revokeObjectURL(url), 1000);
                     }
+                    trackCompressToolEvent('tool_file_download', { tool: 'compress', file_type: 'video', output_format: 'mp4', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 } else {
                     await processVideoCompression();
                 }
@@ -1749,6 +1763,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     document.body.removeChild(a);
                     setTimeout(() => URL.revokeObjectURL(url), 1000);
                 }
+                trackCompressToolEvent('tool_file_download', { tool: 'compress', file_type: 'audio', output_format: 'mp3', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 return;
             }
 
@@ -1798,6 +1813,8 @@ document.addEventListener('DOMContentLoaded', () => {
             a.download = fileName;
             document.body.appendChild(a);
             a.click();
+            trackCompressToolEvent('tool_process_complete', { tool: 'compress', file_type: 'image', output_format: ext.slice(1), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
+            trackCompressToolEvent('tool_file_download', { tool: 'compress', file_type: 'image', output_format: ext.slice(1), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             document.body.removeChild(a);
             setTimeout(() => URL.revokeObjectURL(url), 1000);
         });

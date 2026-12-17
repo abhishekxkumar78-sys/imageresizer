@@ -1,4 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
+    function trackWatermarkToolEvent(name, params) {
+        try { if (typeof window.gtag !== 'function') return; if (name === 'tool_file_selected') trackWatermarkToolEvent.processed = false; if (name === 'tool_process_complete') { if (trackWatermarkToolEvent.processed) return; trackWatermarkToolEvent.processed = true; } if (name === 'tool_file_download') trackWatermarkToolEvent.processed = false; window.gtag('event', name, params); }
+        catch (e) {}
+    }
     const uploadHero = document.getElementById('uploadHero');
     const uploadDropzone = document.getElementById('uploadDropzone');
     const selectImagesBtn = document.getElementById('selectImagesBtn');
@@ -662,6 +666,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             currentFile = file;
             currentFileType = 'video';
+            trackWatermarkToolEvent('tool_file_selected', { tool: 'watermark', file_type: 'video', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             currentVideoMetadata = meta;
             currentWatermarkedVideoBlob = null;
 
@@ -714,6 +719,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 setUIMode('pdf');
                 await renderPdfPagesPreview();
+                trackWatermarkToolEvent('tool_file_selected', { tool: 'watermark', file_type: 'pdf', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             } catch (err) {
                 console.error('Error loading PDF:', err);
                 alert('Could not load the PDF file. Please ensure it is a valid, uncorrupted PDF.');
@@ -725,6 +731,7 @@ document.addEventListener('DOMContentLoaded', () => {
             reader.onload = (e) => {
                 imgElement = new Image();
                 imgElement.onload = () => {
+                    trackWatermarkToolEvent('tool_file_selected', { tool: 'watermark', file_type: 'image', file_count: 1, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                     uploadHero.style.display = 'none';
                     settingsSection.style.display = 'block';
                     renderWatermark();
@@ -1055,6 +1062,8 @@ document.addEventListener('DOMContentLoaded', () => {
             a.download = fileName;
             document.body.appendChild(a);
             a.click();
+            trackWatermarkToolEvent('tool_process_complete', { tool: 'watermark', file_type: 'pdf', output_format: 'pdf', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
+            trackWatermarkToolEvent('tool_file_download', { tool: 'watermark', file_type: 'pdf', output_format: 'pdf', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             document.body.removeChild(a);
             setTimeout(() => URL.revokeObjectURL(url), 1000);
         } catch (err) {
@@ -1099,6 +1108,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             isWatermarkingVideo = false;
             currentWatermarkedVideoBlob = result.blob;
+            trackWatermarkToolEvent('tool_process_complete', { tool: 'watermark', file_type: 'video', output_format: 'mp4', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
 
             if (videoOriginalSize) videoOriginalSize.textContent = formatBytes(currentFile.size);
             if (videoWatermarkedSize) videoWatermarkedSize.textContent = formatBytes(result.size);
@@ -1159,6 +1169,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         document.body.removeChild(a);
                         setTimeout(() => URL.revokeObjectURL(url), 1000);
                     }
+                    trackWatermarkToolEvent('tool_file_download', { tool: 'watermark', file_type: 'video', output_format: 'mp4', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
                 } else {
                     await processVideoWatermark();
                 }
@@ -1186,6 +1197,8 @@ document.addEventListener('DOMContentLoaded', () => {
             a.download = fileName;
             document.body.appendChild(a);
             a.click();
+            trackWatermarkToolEvent('tool_process_complete', { tool: 'watermark', file_type: 'image', output_format: 'png', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
+            trackWatermarkToolEvent('tool_file_download', { tool: 'watermark', file_type: 'image', output_format: 'png', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             document.body.removeChild(a);
             setTimeout(() => URL.revokeObjectURL(url), 1000);
         });

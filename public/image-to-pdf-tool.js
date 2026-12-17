@@ -1,4 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
+    function trackImageToPdfToolEvent(name, params) {
+        try { if (typeof window.gtag !== 'function') return; if (name === 'tool_file_selected') trackImageToPdfToolEvent.processed = false; if (name === 'tool_process_complete') { if (trackImageToPdfToolEvent.processed) return; trackImageToPdfToolEvent.processed = true; } if (name === 'tool_file_download') trackImageToPdfToolEvent.processed = false; window.gtag('event', name, params); }
+        catch (e) {}
+    }
     const uploadHero = document.getElementById('uploadHero');
     const uploadDropzone = document.getElementById('uploadDropzone');
     const selectImagesBtn = document.getElementById('selectImagesBtn');
@@ -377,6 +381,9 @@ document.addEventListener('DOMContentLoaded', () => {
         for (const pdfFile of pdfFiles) {
             await expandPdfIntoQueue(pdfFile);
         }
+
+        if (imageFiles.length && !pdfFiles.length && imageList.filter(item => files.includes(item.file)).length) trackImageToPdfToolEvent('tool_file_selected', { tool: 'image_to_pdf', file_type: 'image', file_count: imageList.filter(item => files.includes(item.file)).length, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
+        else if (pdfFiles.length && !imageFiles.length && pdfFiles.filter(file => imageList.some(item => item.type === 'pdf-page' && sourcePdfs.get(item.sourceId)?.name === file.name)).length) trackImageToPdfToolEvent('tool_file_selected', { tool: 'image_to_pdf', file_type: 'pdf', file_count: pdfFiles.filter(file => imageList.some(item => item.type === 'pdf-page' && sourcePdfs.get(item.sourceId)?.name === file.name)).length, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
 
         uploadHero.style.display = 'none';
         settingsSection.style.display = 'block';
@@ -994,6 +1001,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             const blob = await new Promise((resolve, reject) => canvas.toBlob(result => result ? resolve(result) : reject(new Error('Image encoding failed.')), mime, format === 'jpg' ? 0.92 : undefined));
             const pageSuffix = item.type === 'pdf-page' ? `-page-${item.pageIndex + 1}` : '';
+            trackImageToPdfToolEvent('tool_process_complete', { tool: 'image_to_pdf', file_type: item.type === 'pdf-page' ? 'pdf' : 'image', output_format: format, language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
             downloadBlob(blob, `${sourceName}${pageSuffix}.${format}`);
         } finally {
             canvas.width = 0;
@@ -1025,6 +1033,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (!targetBytes) {
                         const doc = await createPdfDoc(null, 1.0);
                         if (doc) doc.save('converted-images.pdf');
+                        if (doc) { trackImageToPdfToolEvent('tool_process_complete', { tool: 'image_to_pdf', file_type: 'image', output_format: 'pdf', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' }); trackImageToPdfToolEvent('tool_file_download', { tool: 'image_to_pdf', file_type: 'image', output_format: 'pdf', language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' }); }
                         return;
                     }
 
@@ -1166,12 +1175,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function downloadBlob(blob, filename) {
+        trackImageToPdfToolEvent('tool_process_complete', { tool: 'image_to_pdf', file_type: imageList.some(item => item.type === 'pdf-page') ? 'pdf' : 'image', output_format: blob.type === 'application/pdf' ? 'pdf' : (blob.type === 'image/jpeg' ? 'jpg' : blob.type.split('/').pop()), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
         a.download = filename;
         document.body.appendChild(a);
         a.click();
+        trackImageToPdfToolEvent('tool_file_download', { tool: 'image_to_pdf', file_type: imageList.some(item => item.type === 'pdf-page') ? 'pdf' : 'image', output_format: blob.type === 'application/pdf' ? 'pdf' : (blob.type === 'image/jpeg' ? 'jpg' : blob.type.split('/').pop()), language: document.documentElement.lang || location.pathname.split('/')[1] || 'en' });
         document.body.removeChild(a);
         setTimeout(() => URL.revokeObjectURL(url), 60000);
     }
