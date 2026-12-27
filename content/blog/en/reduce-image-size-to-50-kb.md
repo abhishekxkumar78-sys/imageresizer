@@ -49,6 +49,8 @@ If you already have a photo or a PDF file, you can also use our [Image Compresso
 
 If your portal allows a slightly higher file weight, the 100 KB guide linked above shows how to preserve noticeably more visual detail.
 
+If you are unsure whether to adjust the slider manually or enter a byte goal, read our comparison of [quality slider vs target size](https://www.freeeimageresizer.com/blog/compress-image-quality-slider-vs-target-size).
+
 ## Browser privacy protection
 
 All image calculations and conversions take place strictly in your local browser memory. Your personal documents are never transmitted to external servers. To learn more about how our utilities work, visit our [welcome guide](https://www.freeeimageresizer.com/blog/welcome-to-freeeimageresizer).

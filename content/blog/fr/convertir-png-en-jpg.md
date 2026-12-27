@@ -29,6 +29,8 @@ Conservez le PNG d'origine quand :
 
 Pour une comparaison complète entre formats, découvrez notre guide [JPG vs PNG vs WebP](https://www.freeeimageresizer.com/fr/blog/jpg-vs-png-vs-webp-quel-format-choisir).
 
+Si vous souhaitez changer de format tout en conservant la transparence, consultez notre guide [comment convertir PNG en WebP](https://www.freeeimageresizer.com/fr/blog/convertir-png-en-webp).
+
 ## Comment convertir un PNG en JPG
 
 Voici les 5 étapes pour convertir votre PNG en JPG avec [l'outil Convertir](https://www.freeeimageresizer.com/fr/convert) :

@@ -72,6 +72,8 @@ To convert an image between formats directly in your browser, use our [Format Co
 
 To set exact dimensions or fine-tune quality with a slider, open our [Image Resizer](https://www.freeeimageresizer.com/). Under the Output column you find Format and Quality; the Quality slider works for JPG and WebP, PNG ignores it.
 
+For a walkthrough focused specifically on moving PNG graphics to WebP, read [how to convert PNG to WebP](https://www.freeeimageresizer.com/blog/convert-png-to-webp).
+
 ## Common mistakes to avoid
 
 * Converting a JPG to PNG does not restore lost detail. Once compression artifacts exist in a JPG, saving as PNG merely places those same pixels in a heavier file without improving clarity.

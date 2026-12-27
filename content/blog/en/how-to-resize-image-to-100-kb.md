@@ -57,6 +57,8 @@ PNG works differently because web browsers do not support quality compression on
 
 If an image has intricate textures or high contrast, it may not land on exactly 100.0 KB. In that situation, the tool selects the version with the smallest difference from your target bytes and provides the closest possible result, without failing or stopping your download.
 
+To compare manual quality adjustments with entering a target size on the compressor tool, see [quality slider vs target size](https://www.freeeimageresizer.com/blog/compress-image-quality-slider-vs-target-size).
+
 ## What to do if the image looks too soft or blurry
 
 Taking a high-resolution photograph and compressing it down to 100 KB means removing digital data. Fine textures and tiny background details will inevitably soften. If your final image looks blurry or faces lose definition, try these practical adjustments:

@@ -59,6 +59,8 @@ Nossa ferramenta conta com o campo Target PDF Size (Optional) com unidades em KB
 
 Para tratar fotos antes da união, utilize nosso [Redimensionador de imagens](https://www.freeeimageresizer.com/pt/) ou leia nossos tutoriais sobre [como redimensionar imagem para 100 KB](https://www.freeeimageresizer.com/pt/blog/como-redimensionar-imagem-para-100-kb) e [como redimensionar várias imagens ao mesmo tempo](https://www.freeeimageresizer.com/pt/blog/redimensionar-varias-imagens-ao-mesmo-tempo).
 
+Para ver passo a passo como usar o campo de tamanho alvo ao juntar imagens, confira o guia sobre [imagens para PDF com tamanho alvo](https://www.freeeimageresizer.com/pt/blog/converter-imagens-para-pdf-com-tamanho-alvo).
+
 ## Informações importantes
 
 Alguns detalhes práticos ajudam você a obter um arquivo adequado:
@@ -68,3 +70,5 @@ Alguns detalhes práticos ajudam você a obter um arquivo adequado:
 * Privacidade: A operação acontece totalmente no seu navegador. Nossa ferramenta não envia suas imagens para um servidor, mantendo protegidos documentos pessoais, contratos e recibos.
 
 Acesse [Imagem para PDF](https://www.freeeimageresizer.com/pt/image-to-pdf) para começar. Para ajustar medidas antes da junção, use o [Redimensionador de imagens](https://www.freeeimageresizer.com/pt/) e confira os tutoriais sobre [como redimensionar imagem para 100 KB](https://www.freeeimageresizer.com/pt/blog/como-redimensionar-imagem-para-100-kb) e [como reduzir o tamanho da imagem para 50 KB](https://www.freeeimageresizer.com/pt/blog/reduzir-tamanho-imagem-para-50-kb). Veja mais no nosso [guia de boas-vindas](https://www.freeeimageresizer.com/pt/blog/bem-vindos-ao-freeeimageresizer).
+
+Se você já tem um PDF pronto e deseja diminuir o tamanho localmente, confira o guia para [comprimir PDF online sem enviar o arquivo](https://www.freeeimageresizer.com/pt/blog/comprimir-pdf-online-sem-enviar-arquivo).

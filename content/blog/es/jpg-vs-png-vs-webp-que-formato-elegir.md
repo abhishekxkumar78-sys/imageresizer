@@ -72,6 +72,8 @@ Para cambiar de formato directamente en tu navegador, sigue estos pasos con la h
 
 Para definir dimensiones exactas o ajustar la calidad con un control deslizante, abre [Redimensionar imagen](https://www.freeeimageresizer.com/es/). Bajo la columna Salida encontrarás Formato y Calidad; el control de Calidad funciona para JPG y WebP, PNG lo ignora.
 
+Para una guía centrada específicamente en pasar imágenes PNG a WebP, lee [cómo convertir PNG a WebP](https://www.freeeimageresizer.com/es/blog/convertir-png-a-webp).
+
 ## Errores comunes que debes evitar
 
 * Convertir un JPG a PNG no recupera la calidad perdida. Guardar un JPG como PNG solo coloca esos mismos píxeles en un archivo más pesado, sin devolver nitidez.

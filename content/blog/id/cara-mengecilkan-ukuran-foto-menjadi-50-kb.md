@@ -49,6 +49,8 @@ Pada versi bahasa Inggris dari [Kompres Gambar](https://www.freeeimageresizer.co
 
 Apabila portal Anda memperbolehkan ukuran berkas yang sedikit lebih besar, panduan 100 KB yang ditautkan di atas menjelaskan cara mempertahankan detail gambar yang jauh lebih tajam.
 
+Jika Anda bingung memilih antara slider kualitas manual atau target ukuran, baca perbandingan [slider kualitas vs ukuran target](https://www.freeeimageresizer.com/id/blog/kompres-gambar-slider-kualitas-vs-ukuran-target).
+
 ## Jaminan privasi lokal di peramban
 
 Semua pengolahan citra dan penyesuaian format diproses langsung di memori perangkat Anda. Berkas pribadi Anda tidak pernah dikirimkan ke server luar. Untuk melihat semua sarana yang ada di situs ini, silakan baca [panduan selamat datang](https://www.freeeimageresizer.com/id/blog/selamat-datang-di-freeeimageresizer) kami.

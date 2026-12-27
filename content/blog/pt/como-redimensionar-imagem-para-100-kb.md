@@ -57,6 +57,8 @@ O formato PNG funciona de maneira diferente, uma vez que os navegadores web não
 
 Se uma fotografia contiver texturas muito complexas, o resultado pode não coincidir exatamente com 100,0 KB. Nessas situações, o programa escolhe a versão cuja diferença matemática em relação ao valor pedido seja menor e disponibiliza o download sem falhas.
 
+Para comparar o ajuste manual de qualidade com o campo de tamanho alvo no compressor, veja [qualidade vs tamanho alvo](https://www.freeeimageresizer.com/pt/blog/compressao-imagem-qualidade-vs-tamanho-alvo).
+
 ## O que fazer se a imagem ficar suave ou desfocada
 
 Converter uma fotografia de alta resolução num arquivo de 100 KB significa abdicar de dados digitais. Texturas finas perderão inevitavelmente detalhe. Se o resultado final parecer demasiado suave, aplique estas duas soluções práticas:

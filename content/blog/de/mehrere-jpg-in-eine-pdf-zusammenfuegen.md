@@ -61,6 +61,8 @@ Unser Werkzeug bietet das optionale Feld Target PDF Size (Optional) mit den Einh
 
 Sie können Fotos auch vorab verkleinern. Nutzen Sie unseren [Bildverkleinerer](https://www.freeeimageresizer.com/de/) für geringere Pixelmaße oder lesen Sie unsere Anleitungen [Bild auf 100 KB verkleinern](https://www.freeeimageresizer.com/de/blog/bild-auf-100-kb-verkleinern) und [mehrere Bilder gleichzeitig verkleinern](https://www.freeeimageresizer.com/de/blog/mehrere-bilder-gleichzeitig-verkleinern).
 
+Eine Schritt-für-Schritt-Erklärung zum Zielgrößenfeld beim Zusammenführen von Bildern finden Sie im Ratgeber [Bilder mit Ziel-Dateigröße in PDF umwandeln](https://www.freeeimageresizer.com/de/blog/bilder-mit-ziel-dateigroesse-in-pdf-umwandeln).
+
 ## Wissenswertes für die Praxis
 
 Einige Hinweise erleichtern Ihnen die Arbeit mit dem Dokument:
@@ -70,3 +72,5 @@ Einige Hinweise erleichtern Ihnen die Arbeit mit dem Dokument:
 * Datenschutz: Die Verarbeitung findet in Ihrem Browser statt und unser Werkzeug lädt Ihre Bilder nicht auf einen Server hoch.
 
 Öffnen Sie jetzt das Werkzeug [Bild zu PDF](https://www.freeeimageresizer.com/de/image-to-pdf) und wählen Sie Ihre Aufnahmen aus. Möchten Sie Maße oder Dateigrößen vorab anpassen, besuchen Sie unseren [Bildverkleinerer](https://www.freeeimageresizer.com/de/) und lesen Sie die Leitfäden [Bild auf 100 KB verkleinern](https://www.freeeimageresizer.com/de/blog/bild-auf-100-kb-verkleinern) und [Bildgröße auf 50 KB reduzieren](https://www.freeeimageresizer.com/de/blog/bildgroesse-auf-50-kb-reduzieren). Einen vollständigen Überblick aller Funktionen bietet Ihnen der [Einführungsartikel](https://www.freeeimageresizer.com/de/blog/willkommen-bei-freeeimageresizer).
+
+Falls bereits eine fertige PDF-Datei vorliegt, die Sie lokal verkleinern möchten, hilft [PDF online komprimieren ohne Hochladen](https://www.freeeimageresizer.com/de/blog/pdf-online-komprimieren-ohne-hochladen).

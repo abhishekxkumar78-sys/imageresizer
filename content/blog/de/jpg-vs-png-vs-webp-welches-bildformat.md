@@ -72,6 +72,8 @@ Um ein Bild direkt im Browser zu konvertieren, nutzen Sie das Werkzeug [Konverti
 
 Um exakte Abmessungen festzulegen oder die Qualität mit einem Schieberegler abzustimmen, öffnen Sie [Bildgröße ändern](https://www.freeeimageresizer.com/de/). Unter der Spalte Ausgabe finden Sie Format und Qualität; der Schieberegler Qualität greift bei JPG und WebP, PNG ignoriert ihn.
 
+Eine eigene Anleitung speziell für den Wechsel von PNG zu WebP finden Sie unter [PNG in WebP umwandeln](https://www.freeeimageresizer.com/de/blog/png-in-webp-umwandeln).
+
 ## Häufige Fehler vermeiden
 
 * JPG in PNG umwandeln bringt keine verlorenen Details zurück. Wurde ein Bild als JPG komprimiert, lassen sich verlorene Feinheiten nicht wiederherstellen. Die Speicherung als PNG packt dieselben Pixel nur in eine schwerere Datei.

@@ -29,6 +29,8 @@ Pertahankan file PNG asli jika:
 
 Untuk perbandingan lengkap mengenai format gambar, baca panduan kami tentang [JPG vs PNG vs WebP](https://www.freeeimageresizer.com/id/blog/jpg-vs-png-vs-webp-format-gambar-mana).
 
+Jika Anda ingin mengganti format sambil tetap menjaga transparansi, baca panduan [cara mengubah PNG ke WebP](https://www.freeeimageresizer.com/id/blog/mengubah-png-menjadi-webp).
+
 ## Cara Mengubah PNG ke JPG
 
 Ikuti 5 langkah berikut untuk mengubah gambar PNG menjadi JPG menggunakan [alat Konversi](https://www.freeeimageresizer.com/id/convert) kami:

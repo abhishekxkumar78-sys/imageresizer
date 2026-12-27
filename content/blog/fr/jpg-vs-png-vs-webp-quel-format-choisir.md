@@ -72,6 +72,8 @@ Pour convertir une image directement dans votre navigateur, suivez ces étapes s
 
 Pour définir des dimensions exactes ou ajuster la qualité à l'aide d'une réglette, utilisez [Redimensionner une image](https://www.freeeimageresizer.com/fr/). Sous la colonne Sortie, vous trouverez Format et Qualité ; la réglette Qualité agit sur le JPG et le WebP, le PNG l'ignore.
 
+Pour un guide dédié au passage des images PNG vers WebP, lisez [comment convertir PNG en WebP](https://www.freeeimageresizer.com/fr/blog/convertir-png-en-webp).
+
 ## Erreurs fréquentes à éviter
 
 * Convertir un JPG en PNG ne fait pas réapparaître les détails perdus. Enregistrer en PNG place seulement ces mêmes pixels dans un fichier plus lourd, sans améliorer la netteté.

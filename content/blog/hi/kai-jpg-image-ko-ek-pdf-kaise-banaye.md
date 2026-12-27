@@ -59,6 +59,8 @@ readingTime: "4"
 
 आप पहले भी फोटो का साइज कम कर सकते हैं। पिक्सल घटाने के लिए [इमेज रिसाइजर](https://www.freeeimageresizer.com/hi/) का उपयोग करें, या हमारे गाइड [फोटो को 100 KB में कैसे बदलें](https://www.freeeimageresizer.com/hi/blog/image-ko-100-kb-kaise-kare) और [एक साथ कई इमेज का साइज कैसे बदलें](https://www.freeeimageresizer.com/hi/blog/ek-saath-kai-image-resize-kaise-kare) पढ़ें।
 
+फोटो जोड़ते समय टारगेट साइज बॉक्स का इस्तेमाल समझने के लिए हमारा गाइड [टारगेट साइज के साथ फोटो को PDF में बदलें](https://www.freeeimageresizer.com/hi/blog/photo-ko-pdf-me-badle-target-size-ke-saath) पढ़ें।
+
 ## ध्यान रखने योग्य बातें
 
 कुछ जरूरी बातें जो आपको सही परिणाम पाने में मदद करेंगी:
@@ -68,3 +70,5 @@ readingTime: "4"
 * प्राइवेसी: प्रोसेसिंग आपके ब्राउज़र के अंदर होती है और हमारा टूल आपकी तस्वीरों को किसी सर्वर पर अपलोड नहीं करता है।
 
 फाइल तैयार करने के लिए [इमेज से पीडीएफ](https://www.freeeimageresizer.com/hi/image-to-pdf) में फोटो चुनें। साइज बदलने के लिए [इमेज रिसाइजर](https://www.freeeimageresizer.com/hi/) देखें और हमारे गाइड [फोटो को 100 KB में कैसे बदलें](https://www.freeeimageresizer.com/hi/blog/image-ko-100-kb-kaise-kare) व [फोटो का साइज 50 KB कैसे करें](https://www.freeeimageresizer.com/hi/blog/image-size-50-kb-kaise-kare) पढ़ें। अन्य जानकारी के लिए [परिचय गाइड](https://www.freeeimageresizer.com/hi/blog/freeeimageresizer-parichay) देखें।
+
+यदि आपके पास पहले से कोई PDF है और उसे लोकल रूप से छोटा करना चाहते हैं, तो [बिना अपलोड किए PDF कंप्रेस करें](https://www.freeeimageresizer.com/hi/blog/pdf-ko-compress-kaise-kare-bina-upload-kiye) देखें।

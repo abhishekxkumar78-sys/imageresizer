@@ -49,6 +49,8 @@ En la versión en inglés de nuestro [Compresor de imágenes](https://www.freeei
 
 Si tu trámite admite un límite de peso más holgado, la guía de 100 KB enlazada arriba muestra cómo conservar un nivel de detalle apreciablemente mayor.
 
+Si dudas entre ajustar el deslizador manualmente o indicar un peso objetivo, consulta la comparativa entre [calidad y tamaño objetivo](https://www.freeeimageresizer.com/es/blog/compresion-imagen-calidad-vs-tamano-objetivo).
+
 ## Privacidad en el navegador
 
 Todo el procesamiento gráfico se ejecuta íntegramente en la memoria de tu navegador. Tus documentos personales nunca se transmiten a servidores externos. Para conocer todas las utilidades disponibles en este sitio web, visita nuestra [guía de bienvenida](https://www.freeeimageresizer.com/es/blog/bienvenidos-a-freeeimageresizer).

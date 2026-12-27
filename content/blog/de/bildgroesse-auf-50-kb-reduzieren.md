@@ -49,6 +49,8 @@ Auf der englischen Version unseres [Bildkomprimierers](https://www.freeeimageres
 
 Erlaubt Ihr Portal ein etwas höheres Dateigewicht, zeigt die oben verlinkte 100-KB-Anleitung, wie merklich mehr Details erhalten bleiben.
 
+Wenn Sie zwischen dem manuellen Regler und einer Zielgröße abwägen, hilft unser Vergleich [Qualität vs. Zielgröße](https://www.freeeimageresizer.com/de/blog/bild-komprimieren-qualitaet-vs-zielgroesse).
+
 ## Datenschutz direkt im Browser
 
 Alle Umrechnungen und Skalierungen erfolgen ausschließlich im lokalen Arbeitsspeicher Ihres Geräts. Ihre persönlichen Unterlagen werden zu keinem Zeitpunkt an fremde Server übertragen. Wenn Sie mehr über unsere Werkzeuge erfahren möchten, werfen Sie einen Blick in unseren [Einführungsartikel](https://www.freeeimageresizer.com/de/blog/willkommen-bei-freeeimageresizer).

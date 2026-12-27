@@ -57,6 +57,8 @@ Le format PNG réagit différemment, car les navigateurs web ne proposent pas de
 
 Si une photographie possède une texture particulièrement complexe, le résultat peut ne pas tomber exactement sur 100,0 Ko. Dans ce cas, l'algorithme sélectionne la version dont l'écart mathématique avec la cible est le plus faible et vous permet de la télécharger normalement.
 
+Pour comparer le réglage manuel de la qualité et la saisie d'une taille cible dans le compresseur, consultez [qualité vs taille cible](https://www.freeeimageresizer.com/fr/blog/compresser-image-qualite-vs-taille-cible).
+
 ## Que faire si l'image paraît trop floue
 
 Compresser un cliché haute résolution pour atteindre 100 Ko oblige à supprimer des informations graphiques. Les détails très fins perdent inévitablement en précision. Si le résultat vous paraît trop doux, essayez deux solutions simples:

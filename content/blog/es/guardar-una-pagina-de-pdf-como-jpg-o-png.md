@@ -22,6 +22,8 @@ Muchos formularios, presentaciones o hilos de trabajo piden una imagen suelta au
 4. En la tarjeta de la hoja que necesitas, pulsa el botón "Descargar esta página como imagen". Tu navegador guardará solo esa hoja como archivo de imagen.
 5. Si tras ordenar o quitar hojas aún quieres el documento completo unido, pulsa "Convertir a PDF y descargar".
 
+Si prefieres reducir el peso de un PDF en tu navegador sin enviarlo a ningún sitio, lee nuestra guía sobre [comprimir un PDF online sin subir el archivo](https://www.freeeimageresizer.com/es/blog/comprimir-pdf-online-sin-subir-archivo).
+
 ## Lo que medimos en archivos PDF de prueba
 
 Creamos primero un PDF de 3 páginas con esta misma herramienta usando tres imágenes de distinto tamaño (800×500, 500×900 y 1000×1000), volvimos a subir ese PDF de 35.661 bytes a [Imagen a PDF](https://www.freeeimageresizer.com/es/image-to-pdf) y probamos aparte una hoja grande de 3000×2000 pt. Estos números proceden de una prueba en un navegador (Chromium) y pueden variar ligeramente con otros archivos y navegadores:
@@ -39,6 +41,8 @@ En nuestra prueba, la página de 595,28×841,89 pt se guardó en 1190×1683 píx
 Escoge JPG si la página contiene fotografías escaneadas o fondos con mucho color y necesitas poco peso (16.695 bytes frente a 45.749 bytes en nuestra página 2). Elige PNG cuando la página incluya texto pequeño, tablas o planos, ya que PNG usa compresión sin pérdida y JPG introduce compresión con pérdida alrededor de letras finas.
 
 Recuerda una limitación práctica del formato de imagen: ni JPG ni PNG conservan capa de texto seleccionable. No podrás seleccionar párrafos ni buscar palabras dentro de la imagen descargada, así que conserva el PDF original si sigues necesitando texto editable. Si en cambio partes de varias fotos sueltas para armar un documento, revisa la guía para [unir imágenes JPG en un PDF](https://www.freeeimageresizer.com/es/blog/unir-imagenes-jpg-en-un-pdf). Si un trámite impone límites de peso o tipo de archivo, revisa el aviso del formulario antes de subirlo.
+
+Si necesitas hacer el camino inverso y reunir varias fotos en un documento con un límite de peso, revisa la guía de [imágenes a PDF con tamaño objetivo](https://www.freeeimageresizer.com/es/blog/convertir-imagenes-a-pdf-con-tamano-objetivo).
 
 ## Preguntas frecuentes
 

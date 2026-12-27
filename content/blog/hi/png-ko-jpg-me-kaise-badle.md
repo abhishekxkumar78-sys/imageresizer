@@ -29,6 +29,8 @@ JPG में तब बदलें:
 
 फॉर्मेट की पूरी तुलना के लिए हमारा गाइड [JPG vs PNG vs WebP](https://www.freeeimageresizer.com/hi/blog/jpg-vs-png-vs-webp-me-kya-antar-hai) पढ़ें।
 
+अगर आप पारदर्शिता बनाए रखते हुए PNG का फॉर्मेट बदलना चाहते हैं, तो [PNG को WebP में कैसे बदलें](https://www.freeeimageresizer.com/hi/blog/png-ko-webp-me-kaise-badle) गाइड देखें।
+
 ## PNG को JPG में कैसे बदलें
 
 हमारे [कन्वर्ट करें टूल](https://www.freeeimageresizer.com/hi/convert) से PNG को JPG में बदलने के लिए इन 5 स्टेप्स का पालन करें:

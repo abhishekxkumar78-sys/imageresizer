@@ -56,6 +56,8 @@ Our tool includes an optional Target PDF Size (Optional) setting with KB and MB 
 
 You can also resize photos beforehand. Use our [Image Resizer](https://www.freeeimageresizer.com/) to scale dimensions, or read our guides on [how to resize an image to 100 KB](https://www.freeeimageresizer.com/blog/how-to-resize-image-to-100-kb) and [how to resize multiple images at once](https://www.freeeimageresizer.com/blog/resize-multiple-images-at-once).
 
+For a step-by-step walkthrough of using the target size box when bundling pictures, see our guide on [images to PDF with a target file size](https://www.freeeimageresizer.com/blog/images-to-pdf-with-a-target-file-size).
+
 ## Good to know
 
 A few practical details will help you achieve clean results:
@@ -65,3 +67,5 @@ A few practical details will help you achieve clean results:
 * Privacy: Processing takes place inside your browser and our tool does not upload your pictures to a server.
 
 To assemble your document, open the [Image to PDF](https://www.freeeimageresizer.com/image-to-pdf) tool and select your files. To adjust dimensions or reduce file weight before combining, visit our [Image Resizer](https://www.freeeimageresizer.com/) and review our guides on [how to resize an image to 100 KB](https://www.freeeimageresizer.com/blog/how-to-resize-image-to-100-kb) and [reduce image size to 50 KB](https://www.freeeimageresizer.com/blog/reduce-image-size-to-50-kb). To explore all features of the site, see our [welcome guide](https://www.freeeimageresizer.com/blog/welcome-to-freeeimageresizer).
+
+If you already have a finished PDF and want to reduce its file size locally, see our guide on [compressing a PDF online without uploading](https://www.freeeimageresizer.com/blog/compress-pdf-online-without-uploading).

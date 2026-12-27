@@ -57,6 +57,8 @@ Format PNG bekerja dengan cara yang berbeda karena peramban web tidak menyediaka
 
 Apabila foto memiliki tekstur yang sangat rapat, ukuran akhirnya mungkin tidak tepat 100,0 KB. Dalam kondisi tersebut, sistem memilih hasil yang selisihnya paling sedikit dari target dan menyediakannya untuk diunduh tanpa hambatan.
 
+Untuk membandingkan pengaturan kualitas manual dengan kolom ukuran target di alat kompres, baca [slider kualitas vs ukuran target](https://www.freeeimageresizer.com/id/blog/kompres-gambar-slider-kualitas-vs-ukuran-target).
+
 ## Solusi jika hasil foto terlihat buram
 
 Memadatkan foto beresolusi tinggi menjadi 100 KB berarti membuang sebagian data digital. Garis halus dan detail latar belakang pasti mengalami penurunan ketajaman. Jika hasil akhir terlihat kurang tegas, terapkan dua cara berikut:

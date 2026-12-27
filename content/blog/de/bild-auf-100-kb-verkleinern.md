@@ -57,6 +57,8 @@ Beim Format PNG verhält sich das System anders. Webbrowser bieten für PNG kein
 
 Enthält ein Foto sehr feine Texturen, trifft das Ergebnis eventuell nicht aufs Komma genau 100,0 KB. In solchen Fällen wählt das Programm automatisch jene Variante aus, deren Byte-Zahl am dichtesten an der Vorgabe liegt, und stellt den Download ohne Fehlermeldung bereit.
 
+Einen Vergleich zwischen manueller Qualitätseinstellung und Zielgröße im Kompressor finden Sie unter [Qualität vs. Zielgröße](https://www.freeeimageresizer.com/de/blog/bild-komprimieren-qualitaet-vs-zielgroesse).
+
 ## Was tun, wenn das Bild unscharf wirkt
 
 Ein hochauflösendes Foto auf 100 KB herunterzurechnen bedeutet, dass Bildinformationen verworfen werden müssen. Sehr feine Strukturen verlieren dabei an Schärfe. Sollte das Endresultat zu weich wirken, helfen zwei einfache Anpassungen:

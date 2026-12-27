@@ -59,6 +59,8 @@ Notre outil intègre le réglage Target PDF Size (Optional) avec unités en Ko e
 
 Pour traiter vos photos en amont, utilisez notre [Redimensionneur d'images](https://www.freeeimageresizer.com/fr/) ou parcourez nos guides expliquant [comment redimensionner une image à 100 Ko](https://www.freeeimageresizer.com/fr/blog/comment-redimensionner-une-image-a-100-ko) et [redimensionner plusieurs images en une fois](https://www.freeeimageresizer.com/fr/blog/redimensionner-plusieurs-images-en-une-fois).
 
+Pour voir étape par étape comment utiliser le champ de taille cible lors de l'assemblage d'images, consultez le guide [images en PDF avec taille cible](https://www.freeeimageresizer.com/fr/blog/convertir-images-en-pdf-avec-taille-cible).
+
 ## Bon à savoir
 
 Quelques points pratiques vous assureront une utilisation sereine :
@@ -68,3 +70,5 @@ Quelques points pratiques vous assureront une utilisation sereine :
 * Confidentialité : Le traitement s'effectue dans votre navigateur et notre outil ne téléverse pas vos images sur un serveur.
 
 Ouvrez [Image en PDF](https://www.freeeimageresizer.com/fr/image-to-pdf) pour commencer. Pour ajuster les mesures avant, visitez le [Redimensionneur d'images](https://www.freeeimageresizer.com/fr/) et consultez nos guides sur [comment redimensionner une image à 100 Ko](https://www.freeeimageresizer.com/fr/blog/comment-redimensionner-une-image-a-100-ko) et [comment réduire la taille d'une image à 50 Ko](https://www.freeeimageresizer.com/fr/blog/reduire-la-taille-d-une-image-a-50-ko). Retrouvez plus d'informations dans notre [guide de bienvenue](https://www.freeeimageresizer.com/fr/blog/bienvenue-sur-freeeimageresizer).
+
+Si vous avez déjà un PDF et souhaitez réduire sa taille localement, consultez le guide [compresser un PDF en ligne sans téléverser](https://www.freeeimageresizer.com/fr/blog/compresser-pdf-en-ligne-sans-televerser).

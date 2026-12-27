@@ -72,6 +72,8 @@ Untuk mengubah format gambar langsung di peramban web Anda, gunakan alat [Konver
 
 Untuk menentukan dimensi piksel secara presisi atau menyesuaikan kualitas menggunakan penggeser, buka alat [Ubah Ukuran Gambar](https://www.freeeimageresizer.com/id/). Di bawah kolom Output Anda akan menemukan Format dan Kualitas; penggeser Kualitas berfungsi untuk JPG dan WebP, PNG mengabaikannya.
 
+Untuk panduan khusus tentang memindahkan gambar PNG ke WebP, baca [cara mengubah PNG ke WebP](https://www.freeeimageresizer.com/id/blog/mengubah-png-menjadi-webp).
+
 ## Kesalahan umum yang harus dihindari
 
 * Mengubah JPG ke PNG tidak mengembalikan kualitas yang hilang. Begitu derau kompresi terbentuk di dalam JPG, menyimpannya sebagai PNG hanya memasukkan piksel tersebut ke dalam wadah file yang lebih berat tanpa membuatnya lebih tajam.

@@ -61,6 +61,8 @@ Alat kami menyediakan kolom Target PDF Size (Optional) dengan pilihan satuan KB 
 
 Anda juga dapat mengecilkan foto sebelum digabungkan. Gunakan alat [Ubah Ukuran Gambar](https://www.freeeimageresizer.com/id/) untuk mengecilkan dimensi piksel, atau baca panduan kami tentang [cara mengubah ukuran foto menjadi 100 KB](https://www.freeeimageresizer.com/id/blog/cara-mengubah-ukuran-foto-menjadi-100-kb) dan [cara mengubah ukuran banyak foto sekaligus](https://www.freeeimageresizer.com/id/blog/cara-mengubah-ukuran-banyak-foto-sekaligus).
 
+Untuk panduan langkah demi langkah memakai kolom ukuran target saat menggabungkan gambar, baca artikel [gambar ke PDF dengan ukuran target](https://www.freeeimageresizer.com/id/blog/ubah-gambar-ke-pdf-dengan-ukuran-target).
+
 ## Hal penting yang perlu diketahui
 
 Beberapa petunjuk praktis berikut akan membantu Anda:
@@ -70,3 +72,5 @@ Beberapa petunjuk praktis berikut akan membantu Anda:
 * Privasi: Seluruh pemrosesan berjalan di dalam peramban Anda. Alat kami tidak mengunggah gambar ke server, sehingga dokumen rahasia, surat kontrak, dan bukti pembayaran tetap aman.
 
 Untuk menyatukan dokumen Anda sekarang, buka alat [Gambar ke PDF](https://www.freeeimageresizer.com/id/image-to-pdf) dan pilih foto-foto Anda. Jika ingin menyesuaikan dimensi atau ukuran sebelum menggabungkan, kunjungi alat [Ubah Ukuran Gambar](https://www.freeeimageresizer.com/id/) serta baca panduan kami tentang [cara mengubah ukuran foto menjadi 100 KB](https://www.freeeimageresizer.com/id/blog/cara-mengubah-ukuran-foto-menjadi-100-kb) dan [cara mengecilkan ukuran foto menjadi 50 KB](https://www.freeeimageresizer.com/id/blog/cara-mengecilkan-ukuran-foto-menjadi-50-kb). Untuk mempelajari seluruh fitur situs, baca [panduan selamat datang](https://www.freeeimageresizer.com/id/blog/selamat-datang-di-freeeimageresizer) kami.
+
+Jika Anda sudah memiliki file PDF dan ingin mengecilkan ukurannya secara lokal, baca [kompres PDF online tanpa mengunggah](https://www.freeeimageresizer.com/id/blog/kompres-pdf-online-tanpa-mengunggah).

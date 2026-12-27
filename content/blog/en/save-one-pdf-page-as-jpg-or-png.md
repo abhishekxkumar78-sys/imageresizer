@@ -22,6 +22,8 @@ A multi-page file often holds dozens of pages while a form, slide deck, or chat 
 4. Click "Download this page as image" on the specific page card you want to extract. Your browser saves that page directly as a standalone image.
 5. If you still want the full document back as a single file after reordering pages, click "Convert to PDF & Download" at the bottom instead.
 
+If you want to shrink a PDF document in your browser without sending it anywhere, read our guide on [compressing a PDF online without uploading](https://www.freeeimageresizer.com/blog/compress-pdf-online-without-uploading).
+
 ## What we measured on multi-page and oversized PDFs
 
 We generated a 3-page sample PDF right inside the tool from three differently sized images (a wide 800×500 landscape graphic, a tall 500×900 portrait frame, and a 1000×1000 square), uploaded that 35,661-byte PDF back into [Image to PDF](https://www.freeeimageresizer.com/image-to-pdf), and also tested an oversized 3000×2000 pt single-page PDF. Remember these numbers come from one test in one browser (Chromium) and can differ slightly with other files and browsers:
@@ -39,6 +41,8 @@ In our test, the 595.28×841.89 pt page was saved at 1190×1683 pixels (about tw
 Choose JPG when the page holds scanned photos or color artwork and you need a small file (16,695 bytes vs 45,749 bytes on Page 2). Choose PNG when the page holds tables, small labels, diagrams, or dense text, because PNG uses lossless compression while JPG adds lossy ringing around sharp letter edges.
 
 Keep one structural limit in mind before exporting: a JPG or PNG image has no selectable text layer. Viewers cannot highlight sentences or search words inside the exported image, so keep your source PDF if you still need editable or searchable text later. On the other hand, if you originally started with loose photos and want to bundle them into one document, read our guide on [combining JPG images into one PDF](https://www.freeeimageresizer.com/blog/combine-jpg-into-one-pdf). If a portal sets strict upload limits, check your form's notice for allowed format and size rules.
+
+If you are going the other way and want to bundle photos into a document with a size goal, see our guide on [images to PDF with a target file size](https://www.freeeimageresizer.com/blog/images-to-pdf-with-a-target-file-size).
 
 ## Frequently asked questions
 

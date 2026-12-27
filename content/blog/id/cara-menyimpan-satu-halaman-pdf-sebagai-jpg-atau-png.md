@@ -22,6 +22,8 @@ Karena tiap halaman tampil sebagai kartu bernomor dengan tombol panah urut dan t
 4. Klik tombol "Unduh halaman ini sebagai gambar" pada kartu halaman yang hendak disimpan.
 5. Jika setelah mengatur urutan Anda tetap butuh satu file PDF utuh, klik "Konversi ke PDF & Unduh".
 
+Jika Anda ingin memperkecil ukuran PDF langsung di browser tanpa mengirimnya ke server, baca panduan [kompres PDF online tanpa mengunggah](https://www.freeeimageresizer.com/id/blog/kompres-pdf-online-tanpa-mengunggah).
+
 ## Hasil pengukuran dari uji file PDF
 
 Kami membuat PDF contoh 3 halaman langsung di alat ini dari tiga gambar berukuran berbeda (800×500, 500×900, dan 1000×1000), mengunggah PDF 35.661 byte itu ke [Gambar ke PDF](https://www.freeeimageresizer.com/id/image-to-pdf), serta menguji halaman besar 3000×2000 pt. Angka berikut berasal dari satu pengujian di satu browser (Chromium) dan dapat sedikit berbeda pada file serta browser lain:
@@ -39,6 +41,8 @@ Pada pengujian kami, halaman 595,28×841,89 pt disimpan sebesar 1190×1683 pikse
 Gunakan JPG bila halaman berisi foto pindaian agar ukuran file lebih ringan (16.695 byte berbanding 45.749 byte di Halaman 2). Gunakan PNG untuk halaman berisi tabel, tulisan kecil, atau diagram karena PNG memakai kompresi tanpa penurunan piksel, sedangkan JPG memakai kompresi lossy yang dapat meninggalkan sedikit artefak di tepi huruf tipis.
 
 Perlu dicatat bahwa file JPG maupun PNG tidak memiliki lapisan teks yang bisa diseleksi. Kata di dalam gambar hasil ekspor tidak dapat disalin atau dicari, jadi simpan PDF sumber bila Anda masih memerlukan teks aktif. Untuk menggabungkan beberapa foto menjadi satu dokumen, baca panduan [cara menggabungkan foto JPG menjadi satu PDF](https://www.freeeimageresizer.com/id/blog/cara-menggabungkan-foto-jpg-menjadi-satu-pdf). Bila ada syarat unggahan khusus, periksa ketentuan pada formulir tujuan Anda.
+
+Jika Anda ingin melakukan kebalikannya dan menyatukan beberapa foto ke dokumen dengan target ukuran, baca [gambar ke PDF dengan ukuran target](https://www.freeeimageresizer.com/id/blog/ubah-gambar-ke-pdf-dengan-ukuran-target).
 
 ## Pertanyaan umum
 

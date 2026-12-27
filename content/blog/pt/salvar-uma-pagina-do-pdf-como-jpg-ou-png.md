@@ -22,6 +22,8 @@ Em muitas situações, portais de envio ou apresentações pedem uma foto avulsa
 4. No cartão da página que você quer extrair, clique em "Baixar esta página como imagem". O navegador salva só aquela folha como JPG ou PNG.
 5. Se depois de organizar as páginas você quiser o documento completo em PDF, clique em "Converter para PDF e baixar".
 
+Se você quiser reduzir o tamanho de um PDF no navegador sem enviá-lo para fora, leia o guia sobre [comprimir PDF online sem enviar o arquivo](https://www.freeeimageresizer.com/pt/blog/comprimir-pdf-online-sem-enviar-arquivo).
+
 ## O que medimos em PDFs reais de teste
 
 Montamos um PDF de 3 páginas na própria ferramenta a partir de três imagens de dimensões diferentes (800×500, 500×900 e 1000×1000), carregamos esse PDF de 35.661 bytes de volta em [Imagem para PDF](https://www.freeeimageresizer.com/pt/image-to-pdf) e testamos também uma folha grande de 3000×2000 pt. Esses números vêm de um teste em um navegador (Chromium) e podem variar levemente com outros arquivos e navegadores:
@@ -39,6 +41,8 @@ No nosso teste, a folha de 595,28×841,89 pt foi salva em 1190×1683 pixels (cer
 Use JPG quando a folha tiver fotos digitalizadas e você precisar economizar espaço (16.695 bytes contra 45.749 bytes na página 2). Prefira PNG em páginas com gráficos, planilhas e textos pequenos, porque PNG usa compressão sem perda, ao contrário do JPG que usa compressão com perda e pode criar borrões leves ao redor das letras.
 
 Vale lembrar que uma imagem JPG ou PNG não possui camada de texto selecionável. Não dá para selecionar frases ou pesquisar palavras dentro da foto exportada, então guarde o PDF original caso precise copiar texto depois. Se o seu caso for o caminho inverso, veja o guia para [juntar imagens JPG em um PDF](https://www.freeeimageresizer.com/pt/blog/juntar-imagens-jpg-em-um-pdf). E quando houver regra de tamanho para envio, confira o aviso do formulário antes de mandar o arquivo.
+
+Se você quiser fazer o caminho inverso e juntar fotos em um documento com limite de tamanho, veja o guia de [imagens para PDF com tamanho alvo](https://www.freeeimageresizer.com/pt/blog/converter-imagens-para-pdf-com-tamanho-alvo).
 
 ## Perguntas frequentes
 

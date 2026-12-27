@@ -22,6 +22,8 @@ Beaucoup de formulaires ou de présentations acceptent une image unique alors qu
 4. Sur la carte de la page voulue, cliquez sur "Télécharger cette page en image". Votre navigateur enregistre uniquement cette page.
 5. Si vous souhaitez ensuite réassembler les pages restantes en un document, cliquez sur "Convertir en PDF et télécharger".
 
+Si vous souhaitez réduire le poids d'un PDF dans votre navigateur sans l'envoyer, consultez notre guide [compresser un PDF en ligne sans téléverser](https://www.freeeimageresizer.com/fr/blog/compresser-pdf-en-ligne-sans-televerser).
+
 ## Ce que nous avons mesuré sur de vrais PDF
 
 Nous avons d'abord créé un PDF de 3 pages avec cet outil à partir de trois images de formats distincts (800×500, 500×900 et 1000×1000), réimporté ce PDF de 35 661 octets dans [Image en PDF](https://www.freeeimageresizer.com/fr/image-to-pdf), puis testé une grande feuille de 3000×2000 pt. Ces chiffres proviennent d'un test dans un navigateur (Chromium) et peuvent varier légèrement selon les fichiers et les navigateurs :
@@ -39,6 +41,8 @@ Lors de notre test, la page de 595,28×841,89 pt a été enregistrée en 1190×1
 Choisissez JPG pour une page contenant une photo scannée lorsque vous voulez un fichier léger (16 695 octets contre 45 749 octets sur la page 2). Préférez PNG pour des tableaux, graphiques ou petits caractères, car PNG applique une compression sans perte alors que JPG utilise une compression avec perte pouvant flouter légèrement les lettres.
 
 Notez qu'une image JPG ou PNG ne contient plus de couche de texte sélectionnable. Vous ne pourrez ni surligner ni rechercher des mots dans l'image obtenue, alors conservez le PDF source si le texte doit rester sélectionnable. À l'inverse, pour assembler plusieurs clichés dans un même document, consultez le guide pour [fusionner des images JPG en un seul PDF](https://www.freeeimageresizer.com/fr/blog/fusionner-des-images-jpg-en-un-seul-pdf). En cas de restriction d'envoi, vérifiez les consignes de votre formulaire.
+
+Si vous souhaitez faire l'inverse et regrouper des photos dans un document avec une taille visée, consultez le guide [images en PDF avec taille cible](https://www.freeeimageresizer.com/fr/blog/convertir-images-en-pdf-avec-taille-cible).
 
 ## Questions fréquentes
 

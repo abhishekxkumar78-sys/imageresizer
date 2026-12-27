@@ -22,6 +22,8 @@ Weil die Seiten des hochgeladenen PDFs als eigene Karten mit Vorschaubild und So
 4. Klicken Sie auf der gewünschten Seitenkarte auf "Diese Seite als Bild herunterladen". Die ausgewählte Seite wird sofort als eigenes Bild gespeichert.
 5. Falls Sie das gesamte Dokument nach dem Sortieren ebenfalls als PDF brauchen, klicken Sie unten auf "In PDF umwandeln und herunterladen".
 
+Wenn Sie eine PDF-Datei direkt im Browser ohne Upload verkleinern möchten, lesen Sie unseren Ratgeber [PDF online komprimieren ohne Hochladen](https://www.freeeimageresizer.com/de/blog/pdf-online-komprimieren-ohne-hochladen).
+
 ## Unsere Messwerte aus dem PDF-Test
 
 Wir haben zuerst ein dreiseitiges PDF direkt mit diesem Werkzeug aus drei verschieden großen Bildern (800×500, 500×900 und 1000×1000 Pixel) erstellt, diese 35.661 Bytes große Datei wieder auf [Bild in PDF](https://www.freeeimageresizer.com/de/image-to-pdf) geladen und zusätzlich ein großes Blatt mit 3000×2000 pt getestet. Diese Zahlen stammen aus einem Test in einem Browser (Chromium) und können mit anderen Dateien und Browsern leicht abweichen:
@@ -39,6 +41,8 @@ In unserem Test wurde die Seite mit 595,28×841,89 pt mit 1190×1683 Pixeln gesi
 Für gescannte Farbfotos eignet sich JPG wegen der deutlich kleineren Datei (16.695 Bytes gegenüber 45.749 Bytes bei Seite 2). Bei Diagrammen, Tabellen oder kleiner Schrift lohnt sich PNG, weil PNG verlustfrei komprimiert, während JPG verlustbehaftet arbeitet und um feine Buchstaben leichte Artefakte zeigen kann.
 
 Bedenken Sie außerdem, dass ein JPG- oder PNG-Bild keine markierbare Textebene mehr enthält. Text lässt sich darin weder kopieren noch durchsuchen; bewahren Sie das Original-PDF daher bei Bedarf auf. Wenn Sie umgekehrt mehrere Einzelfotos bündeln möchten, hilft unser Ratgeber [Mehrere JPG-Bilder in ein PDF zusammenfügen](https://www.freeeimageresizer.com/de/blog/mehrere-jpg-in-eine-pdf-zusammenfuegen). Prüfen Sie bei Uploads stets den Hinweis Ihres Formulars zu Format und Dateigröße.
+
+Wenn Sie umgekehrt mehrere Bilder mit einer Zielgröße in ein Dokument zusammenführen möchten, hilft unser Ratgeber [Bilder mit Ziel-Dateigröße in PDF umwandeln](https://www.freeeimageresizer.com/de/blog/bilder-mit-ziel-dateigroesse-in-pdf-umwandeln).
 
 ## Häufig gestellte Fragen
 

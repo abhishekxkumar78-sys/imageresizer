@@ -57,6 +57,8 @@ Con el formato PNG ocurre algo distinto. Los navegadores web no admiten ajuste d
 
 Si una fotografía contiene texturas muy densas, es posible que el archivo resultante no quede exactamente en 100,0 KB. En ese caso, la herramienta selecciona la versión cuya diferencia matemática con respecto a los bytes pedidos sea la menor y te permite descargarla sin bloqueos.
 
+Para comparar el ajuste manual de calidad frente al campo de tamaño objetivo en el compresor, consulta [calidad vs tamaño objetivo](https://www.freeeimageresizer.com/es/blog/compresion-imagen-calidad-vs-tamano-objetivo).
+
 ## Qué hacer si la imagen se ve demasiado suave
 
 Reducir una fotografía de alta resolución a solo 100 KB implica prescindir de parte de la información digital original. Las texturas finas perderán nitidez de forma inevitable. Si el resultado final carece de definición, prueba estos dos ajustes prácticos:

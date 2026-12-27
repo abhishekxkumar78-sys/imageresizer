@@ -49,6 +49,8 @@ Na versão em inglês do nosso [Compressor de imagens](https://www.freeeimageres
 
 Caso o seu formulário admita um limite ligeiramente maior, o guia de 100 KB indicado acima mostra como preservar um nível superior de detalhe visual.
 
+Se tiver dúvida entre ajustar o controle manualmente ou informar um tamanho desejado, veja a comparação entre [qualidade e tamanho alvo](https://www.freeeimageresizer.com/pt/blog/compressao-imagem-qualidade-vs-tamanho-alvo).
+
 ## Privacidade no seu navegador
 
 Todo o processamento e conversão de arquivos ocorre exclusivamente na memória local do seu computador ou celular. Os seus documentos privados nunca são enviados para servidores externos. Para conhecer todas as soluções disponíveis neste site, consulte o nosso [guia de boas-vindas](https://www.freeeimageresizer.com/pt/blog/bem-vindos-ao-freeeimageresizer).

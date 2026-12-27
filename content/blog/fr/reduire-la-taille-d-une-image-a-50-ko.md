@@ -49,6 +49,8 @@ Sur la version en anglais de notre [Compresseur d'images](https://www.freeeimage
 
 Si votre portail autorise une limite de poids un peu plus généreuse, le guide à 100 Ko cité plus haut explique comment conserver un niveau de piqué bien plus élevé.
 
+Si vous hésitez entre régler le curseur manuellement ou saisir une taille visée, lisez notre comparatif [qualité vs taille cible](https://www.freeeimageresizer.com/fr/blog/compresser-image-qualite-vs-taille-cible).
+
 ## Traitement confidentiel dans le navigateur
 
 Tous les calculs graphiques et les transformations de format s'effectuent exclusivement dans la mémoire locale de votre appareil. Vos pièces justificatives ne sont jamais transférées vers des serveurs distants. Pour découvrir toutes les fonctionnalités proposées sur notre site, visitez notre [guide de bienvenue](https://www.freeeimageresizer.com/fr/blog/bienvenue-sur-freeeimageresizer).
